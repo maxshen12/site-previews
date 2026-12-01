@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wilson's Classic Barber Shop · Redlands</title>
+<meta name="description" content="Wilson's Classic Barber Shop — old-school haircuts, hot towel shaves and beard trims in downtown Redlands. 109 Cajon St.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Oswald:wght@400;500;600&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f3ebdc;--paper:#faf5ea;--navy:#1d2a3a;--red:#a8322d;--brass:#b8914d;--ink:#22201c;--muted:#6b6357}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:Lora,Georgia,serif;line-height:1.7}
+a{color:inherit}
+.preview{background:var(--ink);color:var(--cream);font:500 .78rem Oswald,sans-serif;letter-spacing:.08em;text-align:center;padding:.5rem 1rem;text-transform:uppercase}
+.pole{height:14px;background:repeating-linear-gradient(-45deg,var(--red) 0 18px,var(--paper) 18px 36px,var(--navy) 36px 54px,var(--paper) 54px 72px);background-size:102px 14px;animation:spin 3s linear infinite}
+@keyframes spin{to{background-position:102px 0}}
+nav{display:flex;justify-content:space-between;align-items:center;max-width:1150px;margin:auto;padding:1.2rem clamp(1rem,5vw,3rem)}
+.mark{font-family:Oswald,sans-serif;font-weight:600;letter-spacing:.25em;text-transform:uppercase;font-size:.95rem}
+.mark span{color:var(--red)}
+nav ul{display:flex;gap:2rem;list-style:none;font:500 .85rem Oswald,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+nav ul a{text-decoration:none} nav ul a:hover{color:var(--red)}
+.hero{background:var(--navy);color:var(--paper);text-align:center;padding:clamp(4rem,12vw,9rem) 1rem;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;inset:1.2rem;border:1px solid rgba(184,145,77,.5);pointer-events:none}
+.hero::after{inset:1.6rem;border-color:rgba(184,145,77,.25)}
+.est{font:500 .8rem Oswald,sans-serif;letter-spacing:.4em;text-transform:uppercase;color:var(--brass)}
+.hero h1{font-family:"Abril Fatface",serif;font-weight:400;font-size:clamp(3.2rem,10vw,7.5rem);line-height:.95;margin:1.2rem 0 .4rem}
+.hero h1 small{display:block;font:600 clamp(1rem,2.6vw,1.6rem) Oswald,sans-serif;letter-spacing:.5em;color:var(--brass);margin-top:1rem}
+.rule{display:flex;align-items:center;gap:1rem;justify-content:center;margin:2rem auto;max-width:420px;color:var(--brass)}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:currentColor}
+.hero p{font-style:italic;font-size:1.15rem;max-width:34rem;margin:auto;opacity:.9}
+.btn{display:inline-block;margin-top:2.4rem;padding:1rem 2.4rem;background:var(--red);color:#fff;text-decoration:none;font:500 .9rem Oswald,sans-serif;letter-spacing:.2em;text-transform:uppercase;transition:.25s;border:1px solid var(--red)}
+.btn:hover{background:transparent;color:var(--paper);border-color:var(--paper)}
+section{max-width:1150px;margin:auto;padding:clamp(3.5rem,9vw,6.5rem) clamp(1rem,5vw,3rem)}
+.head{text-align:center;margin-bottom:3rem}
+.head .est{color:var(--red)}
+h2{font-family:"Abril Fatface",serif;font-weight:400;font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.05;margin-top:.5rem}
+.menu{background:var(--paper);border:2px solid var(--ink);padding:clamp(1.8rem,5vw,3.5rem);max-width:760px;margin:auto;box-shadow:10px 10px 0 var(--navy)}
+.item{display:flex;align-items:baseline;gap:.8rem;padding:1rem 0;border-bottom:1px dashed #c9bda8}
+.item:last-child{border:0}
+.item h3{font:600 1.15rem Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.item .dots{flex:1;border-bottom:2px dotted var(--brass);transform:translateY(-4px)}
+.item em{color:var(--muted);font-size:.95rem;white-space:nowrap}
+.note{text-align:center;margin-top:1.6rem;color:var(--muted);font-style:italic}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.5rem}
+.card{border-top:4px solid var(--red);background:var(--paper);padding:1.8rem}
+.card h3{font:600 1.1rem Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.5rem}
+.card p{color:var(--muted)}
+.visit{background:var(--navy);color:var(--paper)}
+.visit .wrap{max-width:1150px;margin:auto;display:grid;grid-template-columns:1fr 1.1fr;gap:3rem;align-items:center}
+.visit h2{color:var(--paper)}
+.visit dl div{padding:1rem 0;border-bottom:1px solid rgba(250,245,234,.15)}
+.visit dt{font:500 .75rem Oswald,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--brass)}
+.visit dd{font-size:1.1rem}
+.map{aspect-ratio:4/3;border:6px solid var(--paper);box-shadow:10px 10px 0 var(--red)}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(.6) contrast(1.05)}
+footer{text-align:center;padding:2.5rem 1rem;font:500 .8rem Oswald,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media(max-width:800px){nav ul{display:none}.visit .wrap{grid-template-columns:1fr}.item h3{white-space:normal}.item em{display:none}}
+</style>
+</head>
+<body>
+<div class="preview">Concept preview: a free website design made for Wilson's Classic Barber Shop. Not yet the official site.</div>
+<div class="pole"></div>
+<nav>
+  <div class="mark">Wilson's <span>✦</span> Barber</div>
+  <ul><li><a href="#services">Services</a></li><li><a href="#shop">The Shop</a></li><li><a href="#visit">Visit</a></li></ul>
+</nav>
+
+<header class="hero">
+  <div class="est">Downtown Redlands</div>
+  <h1>Wilson's<small>Classic Barber Shop</small></h1>
+  <div class="rule">✦</div>
+  <p>Old-school cuts, hot towel shaves and sharp beard work, done the way they've always been done.</p>
+  <a class="btn" href="tel:+19097935203">Call the shop</a>
+</header>
+
+<section id="services" class="reveal">
+  <div class="head"><div class="est">The Menu</div><h2>Services</h2></div>
+  <div class="menu">
+    <div class="item"><h3>Men's Haircut</h3><span class="dots"></span><em>Classic &amp; modern</em></div>
+    <div class="item"><h3>Hot Towel Shave</h3><span class="dots"></span><em>Straight razor</em></div>
+    <div class="item"><h3>Head Shave</h3><span class="dots"></span><em>Smooth finish</em></div>
+    <div class="item"><h3>Beard Trim</h3><span class="dots"></span><em>Shape &amp; line-up</em></div>
+  </div>
+  <p class="note">Cash and checks accepted. Call for current pricing.</p>
+</section>
+
+<section id="shop" class="reveal">
+  <div class="head"><div class="est">Why Wilson's</div><h2>A real barber shop</h2></div>
+  <div class="why">
+    <div class="card"><h3>Old-school craft</h3><p>Traditional barbering: clippers, scissors, straight razors and a hot towel.</p></div>
+    <div class="card"><h3>Room to breathe</h3><p>A spacious, inviting shop filled with natural light, right off State Street.</p></div>
+    <div class="card"><h3>Easy to get to</h3><p>Free street parking out front in the heart of downtown Redlands.</p></div>
+  </div>
+</section>
+
+<div class="visit reveal" id="visit">
+  <section class="wrap">
+    <div>
+      <div class="est">Stop on by</div>
+      <h2>Visit the shop</h2>
+      <dl>
+        <div><dt>Address</dt><dd>109 Cajon St, Redlands, CA 92373</dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+19097935203">(909) 793-5203</a></dd></div>
+        <div><dt>Payment</dt><dd>Cash &amp; checks</dd></div>
+        <div><dt>Parking</dt><dd>Free street parking</dd></div>
+      </dl>
+    </div>
+    <div class="map"><iframe loading="lazy" title="Map to Wilson's" src="https://www.google.com/maps?q=109+Cajon+St,+Redlands,+CA+92373&output=embed"></iframe></div>
+  </section>
+</div>
+
+<div class="pole"></div>
+<footer>© Wilson's Classic Barber Shop · 109 Cajon St · Redlands, CA</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
