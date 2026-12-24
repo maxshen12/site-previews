@@ -60,7 +60,7 @@ nav .go:hover{background:var(--red)!important}
 .cats{grid-template-columns:repeat(5,1fr);text-align:center;font-size:12px}
 .cats .cell{padding:.8rem .5rem}
 
-.menu{grid-template-columns:1fr 1fr}
+.menu{grid-template-columns:1.35fr 1fr}
 .menu .left{display:flex;justify-content:center;padding:clamp(2rem,5vw,4rem) 1rem;background:repeating-linear-gradient(90deg,transparent 0 23px,rgba(22,21,19,.05) 23px 24px)}
 .receipt{width:min(100%,470px);background:var(--slip);padding:1.6rem 1.5rem 2.2rem;
   -webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 10px) no-repeat,conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) bottom/16px 10px repeat-x;
@@ -89,8 +89,8 @@ nav .go:hover{background:var(--red)!important}
 .menu .right{padding:0;display:grid;grid-template-rows:auto 1fr auto;position:sticky;top:57px;align-self:start;height:calc(100vh - 57px);max-height:760px}
 .menu .right .bar{border-bottom:var(--b);padding:.55rem .9rem;font-size:11px;display:flex;justify-content:space-between}
 .view{position:relative;overflow:hidden}
-.view{background:#1c1915;display:grid;place-items:center;padding:1.4rem;min-height:0}
-.view img{height:100%;max-height:600px;width:auto;aspect-ratio:2/3;object-fit:cover;border:1px solid #4a433a;transition:opacity .35s}
+.view{background:#1c1915;position:relative;overflow:hidden;min-height:0}
+.view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 32%;transition:opacity .35s}
 .menu .right .note{border-top:var(--b);padding:.9rem;font-size:12px}
 
 .title{grid-template-columns:1fr auto;font-size:12px}
