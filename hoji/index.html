@@ -31,7 +31,7 @@ body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opa
 .stamp{display:inline-grid;place-items:center;width:40px;height:40px;background:var(--red);color:var(--slip);font-size:15px;line-height:1;text-align:center}
 .stamp small{display:block;font-family:"DM Mono";font-size:7px;letter-spacing:.08em;margin-bottom:2px}
 
-nav.row{grid-template-columns:auto repeat(4,1fr) auto;position:sticky;top:0;z-index:20;background:var(--paper)}
+nav.row{grid-template-columns:auto repeat(5,1fr) auto;position:sticky;top:0;z-index:20;background:var(--paper)}
 nav a.cell{display:flex;align-items:center;gap:.7rem;font-size:12px;transition:background .15s,color .15s}
 nav a.cell:hover{background:var(--ink);color:var(--paper)}
 nav .brand{padding-block:.6rem}
@@ -118,6 +118,13 @@ nav .go:hover{background:var(--red)!important}
 .journal .tx{padding:.9rem .9rem 1.3rem}
 .journal h3{font-weight:500;font-size:15px;margin-bottom:.4rem}
 .journal p{font-size:12.5px;color:var(--soft);line-height:1.6}
+.gift{grid-template-columns:1fr 1fr}
+.gift .show{display:grid;place-items:center;padding:clamp(2rem,5vw,3.5rem);background:repeating-linear-gradient(90deg,transparent 0 23px,rgba(22,21,19,.05) 23px 24px)}
+.gcard{width:min(100%,340px);aspect-ratio:1.586;background:var(--red);color:var(--slip);padding:1.1rem 1.2rem;display:flex;flex-direction:column;justify-content:space-between;box-shadow:6px 6px 0 var(--ink);transform:rotate(-2deg);transition:transform .3s}
+.gcard:hover{transform:rotate(0)}
+.gcard .top{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.08em}
+.gcard .nm{font-size:2.2rem;line-height:1;letter-spacing:.02em}
+.gift .txt{display:flex;flex-direction:column;justify-content:center;gap:1rem}
 .two{grid-template-columns:1fr 1fr}
 table{width:100%;border-collapse:collapse;font-size:13px}
 td{padding:.7rem 0;border-top:1px dashed var(--soft);vertical-align:top}
@@ -139,7 +146,7 @@ footer .barcode{width:160px;height:28px;margin:0}
 @media(max-width:900px){
   nav.row{grid-template-columns:auto 1fr}
   nav a.cell:not(.brand):not(.go){display:none}
-  .hero,.menu,.two,.visit,.merch{grid-template-columns:1fr}
+  .hero,.menu,.two,.visit,.merch,.gift{grid-template-columns:1fr}
   .journal{grid-template-columns:1fr 1fr}.journal article:nth-child(odd){border-left:0!important}.journal article:nth-child(n+3){border-top:var(--b)!important}.journal article:nth-child(even){border-left:var(--b)!important;border-top:0}.journal article:nth-child(4){border-top:var(--b)!important}
   .merch .word{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:1rem}.merch .im{min-height:320px}
   .row>.cell+.cell{border-left:0;border-top:var(--b)}
@@ -164,6 +171,7 @@ footer .barcode{width:160px;height:28px;margin:0}
   <a class="cell" href="#menu">menu</a>
   <a class="cell" href="#room">photos</a>
   <a class="cell" href="#journal">journal</a>
+  <a class="cell" href="#gift">gift cards</a>
   <a class="cell" href="#visit">visit</a>
   <a class="cell go" href="https://hojiredlands.square.site/s/order" target="_blank" rel="noopener">order ahead →</a>
 </nav>
@@ -256,6 +264,15 @@ footer .barcode{width:160px;height:28px;margin:0}
   <div class="cell"><span class="soft up" style="font-size:11px">jogdawgs run club</span></div>
   <div class="cell">some tuesdays, 7pm, from hoji. dates on <a href="https://www.instagram.com/hoji.ca/" target="_blank" rel="noopener" style="border-bottom:1px solid">@hoji.ca</a></div>
 </div>
+
+<section class="row gift" id="gift">
+  <div class="cell show"><div class="gcard"><div class="top"><span>GIFT CARD</span><span>721 NEVADA ST #406</span></div><div class="nm">hoji <span class="jp">茶馆</span></div><div class="top"><span>REDLANDS, CA</span><span>★</span></div></div></div>
+  <div class="cell txt">
+    <div class="big" style="margin:0">gift cards</div>
+    <div class="soft" style="font-size:12px">send one, or check your balance.</div>
+    <div class="btns"><a href="https://hojiredlands.square.site/s/gift-cards" target="_blank" rel="noopener">get a gift card</a><a href="https://hojiredlands.square.site/s/gift-cards" target="_blank" rel="noopener">check a balance</a></div>
+  </div>
+</section>
 
 <section class="row visit" id="visit">
   <div class="cell">
