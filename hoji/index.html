@@ -39,7 +39,8 @@ nav .brand b{font-weight:500;font-size:15px}
 nav .go{background:var(--ink);color:var(--paper)}
 nav .go:hover{background:var(--red)!important}
 
-.hero{grid-template-columns:1fr 1.05fr}
+.hero{grid-template-columns:1fr 1.05fr;grid-template-rows:minmax(0,1fr);height:clamp(460px,calc(100vh - 57px),640px)}
+.hero>.cell{min-height:0}
 .slip{background:var(--slip);display:flex;flex-direction:column;justify-content:space-between;gap:1.6rem}
 .dash{border:0;border-top:1px dashed var(--ink);margin:.2rem 0}
 .hero h1{font-weight:400;font-size:clamp(2rem,3.9vw,3.4rem);line-height:1.08;letter-spacing:-.02em;text-transform:lowercase}
@@ -51,8 +52,8 @@ nav .go:hover{background:var(--red)!important}
 .btns a+a{border-left:var(--b)}
 .btns a:first-child{background:var(--ink);color:var(--paper)}
 .btns a:hover{background:var(--red);color:var(--slip)}
-.shot{padding:0;display:grid;grid-template-rows:1fr auto}
-.shot .im{overflow:hidden;min-height:420px}
+.shot{padding:0;display:grid;grid-template-rows:minmax(0,1fr) auto}
+.shot .im{overflow:hidden;min-height:0}
 .shot .im img{animation:push 16s ease-out both}
 @keyframes push{from{transform:scale(1.07)}to{transform:scale(1)}}
 .capt{border-top:var(--b);display:flex;justify-content:space-between;padding:.55rem .9rem;font-size:11px}
@@ -163,7 +164,7 @@ footer .barcode{width:160px;height:28px;margin:0}
   .photos .cell{border-top:var(--b)}.photos .cell:nth-child(2n){border-left:var(--b)!important}
   .photos .wide{grid-column:1/-1;border-left:0!important}.photos .wide .im{aspect-ratio:16/10}
   .title .cell:last-child{border-top:0!important;border-left:var(--b)!important}
-  .shot .im{min-height:300px}
+  .hero{height:auto;grid-template-rows:auto}.shot .im{min-height:300px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none;clip-path:none}}
 </style>
@@ -185,8 +186,8 @@ footer .barcode{width:160px;height:28px;margin:0}
   <div class="cell slip">
     <div class="soft up" style="font-size:11px">hoji tea room <span class="jp">茶馆</span> &nbsp;/&nbsp; 721 nevada st ste 406 &nbsp;/&nbsp; redlands ca</div>
     <h1>honestly, we just want <span>good tea</span> around here.</h1>
-    <div class="soft" style="font-size:12px">tea &amp; handmade boba<br>daily 10–8</div>
-    <div class="btns"><a href="https://hojiredlands.square.site/s/order" target="_blank" rel="noopener">order ahead</a></div>
+    <div style="display:flex;flex-direction:column;gap:1.1rem"><div class="soft" style="font-size:12px">tea &amp; handmade boba<br>daily 10–8</div>
+    <div class="btns"><a href="https://hojiredlands.square.site/s/order" target="_blank" rel="noopener">order ahead</a></div></div>
   </div>
   <div class="cell shot">
     <div class="im"><img src="img/iced-hojicha.jpg" alt="An iced tea on a white stand next to a fern"></div>
