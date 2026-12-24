@@ -31,7 +31,7 @@ body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opa
 .stamp{display:inline-grid;place-items:center;width:40px;height:40px;background:var(--red);color:var(--slip);font-size:15px;line-height:1;text-align:center}
 .stamp small{display:block;font-family:"DM Mono";font-size:7px;letter-spacing:.08em;margin-bottom:2px}
 
-nav.row{grid-template-columns:auto repeat(3,1fr) auto;position:sticky;top:0;z-index:20;background:var(--paper)}
+nav.row{grid-template-columns:auto repeat(4,1fr) auto;position:sticky;top:0;z-index:20;background:var(--paper)}
 nav a.cell{display:flex;align-items:center;gap:.7rem;font-size:12px;transition:background .15s,color .15s}
 nav a.cell:hover{background:var(--ink);color:var(--paper)}
 nav .brand{padding-block:.6rem}
@@ -102,6 +102,17 @@ nav .go:hover{background:var(--red)!important}
 .merch .pic{padding:0;display:grid;grid-template-rows:auto 1fr}
 .merch .lab{border-bottom:var(--b);padding:.5rem .8rem;font-size:11px;display:flex;justify-content:space-between}
 .merch .im{overflow:hidden;min-height:440px}
+.jhead{grid-template-columns:1fr auto;align-items:end}
+.jhead .cell:first-child{font-size:clamp(1.8rem,3.4vw,2.6rem);letter-spacing:-.02em;line-height:1}
+.journal{grid-template-columns:repeat(4,1fr)}
+.journal article{padding:0;display:grid;grid-template-rows:auto auto 1fr;background:var(--slip)}
+.journal .ph{aspect-ratio:4/5;overflow:hidden;border-bottom:var(--b)}
+.journal .ph img{transition:transform .9s ease}
+.journal article:hover .ph img{transform:scale(1.04)}
+.journal .meta{display:flex;justify-content:space-between;padding:.55rem .9rem;font-size:11px;border-bottom:1px dashed var(--soft)}
+.journal .tx{padding:.9rem .9rem 1.3rem}
+.journal h3{font-weight:500;font-size:15px;margin-bottom:.4rem}
+.journal p{font-size:12.5px;color:var(--soft);line-height:1.6}
 .two{grid-template-columns:1fr 1fr}
 table{width:100%;border-collapse:collapse;font-size:13px}
 td{padding:.7rem 0;border-top:1px dashed var(--soft);vertical-align:top}
@@ -119,13 +130,12 @@ footer .barcode{width:160px;height:28px;margin:0}
 
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
-.receipt.reveal{opacity:1;transform:none;clip-path:inset(0 0 100% 0);transition:clip-path 1.4s steps(16)}
-.receipt.reveal.in{clip-path:inset(0 0 -20px 0)}
 
 @media(max-width:900px){
   nav.row{grid-template-columns:auto 1fr}
   nav a.cell:not(.brand):not(.go){display:none}
   .hero,.menu,.two,.visit,.merch{grid-template-columns:1fr}
+  .journal{grid-template-columns:1fr 1fr}.journal article:nth-child(odd){border-left:0!important}.journal article:nth-child(n+3){border-top:var(--b)!important}.journal article:nth-child(even){border-left:var(--b)!important;border-top:0}.journal article:nth-child(4){border-top:var(--b)!important}
   .merch .word{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:1rem}.merch .im{min-height:320px}
   .row>.cell+.cell{border-left:0;border-top:var(--b)}
   .cats{grid-template-columns:repeat(3,1fr)}.cats .cell:nth-child(n+4){display:none}
@@ -149,6 +159,7 @@ footer .barcode{width:160px;height:28px;margin:0}
   <a class="cell brand" href="#"><span class="stamp jp"><span><small>hoji</small>茶馆</span></span><b>hoji</b></a>
   <a class="cell" href="#menu">menu</a>
   <a class="cell" href="#room">photos</a>
+  <a class="cell" href="#journal">journal</a>
   <a class="cell" href="#visit">visit</a>
   <a class="cell go" href="https://hojiredlands.square.site/s/order" target="_blank" rel="noopener">order ahead →</a>
 </nav>
@@ -172,7 +183,7 @@ footer .barcode{width:160px;height:28px;margin:0}
 
 <section class="row menu" id="menu">
   <div class="cell left">
-    <div class="receipt reveal">
+    <div class="receipt">
       <div class="head"><b>HOJI TEA ROOM</b><br><span class="jp">茶馆</span><br><span class="soft">721 NEVADA ST STE 406 · REDLANDS CA</span></div>
       <hr class="dash" style="margin-top:1rem">
       <h3><span>HOJICHA</span><span class="soft">roasted green tea</span></h3>
@@ -225,6 +236,16 @@ footer .barcode{width:160px;height:28px;margin:0}
   <div class="cell word"><span class="ol">HOJI</span><span class="ol jp">喫茶</span><span class="soft" style="font-size:11px;margin-top:auto">the hoji 喫茶 tee</span></div>
   <div class="cell pic"><div class="lab"><span>merch</span><span>photo @by.wilfred</span></div><div class="im"><img src="img/merch-tee.jpg" alt="Someone in the grey hoji 喫茶 tee drinking an iced matcha" loading="lazy"></div></div>
   <div class="cell pic"><div class="lab"><span>&nbsp;</span><span>@hoji.ca</span></div><div class="im"><img src="img/merch-group.jpg" alt="Three friends in matching hoji 喫茶 tees" loading="lazy" style="object-position:50% 40%"></div></div>
+</section>
+
+<section id="journal">
+  <div class="row jhead"><div class="cell">journal <span class="jp red" style="font-size:.6em">日記</span></div><div class="cell soft" style="font-size:11px">from <a href="https://www.instagram.com/hoji.ca/" target="_blank" rel="noopener" style="border-bottom:1px solid">@hoji.ca</a></div></div>
+  <div class="row journal">
+    <article class="cell"><div class="ph"><img src="img/jogdawgs.jpg" alt="Jogdawgs flyer: Hoji host, toy drive, 12.15.26, 7pm" loading="lazy"></div><div class="meta"><span>12.15.26</span><span>no. 04</span></div><div class="tx"><h3>jogdawgs × toy drive</h3><p>hoji hosted the jogdawgs run at 7pm, with a toy drive. ember wood fired pizza, turtle scrubs and cabal were on the flyer too.</p></div></article>
+    <article class="cell"><div class="ph"><img src="img/strawberry-matcha.jpg" alt="Ichigo matcha latte next to strawberries" loading="lazy"></div><div class="meta"><span>11.14.26</span><span>no. 03</span></div><div class="tx"><h3>ichigo matcha latte v1</h3><p>strawberry on the bottom, matcha on top. sweet, but not too.</p></div></article>
+    <article class="cell"><div class="ph"><img src="img/infomercial.jpg" alt="Hoji's infomercial-style post for the limited edition tee" loading="lazy" style="object-position:40% 50%"></div><div class="meta"><span>10.20.26</span><span>no. 02</span></div><div class="tx"><h3>1-800-406-hoji</h3><p>limited edition tee. now in the shop, while supplies last.</p></div></article>
+    <article class="cell"><div class="ph"><img src="img/merch-tee.jpg" alt="The hoji 喫茶 tee" loading="lazy"></div><div class="meta"><span>10.19.26</span><span>no. 01</span></div><div class="tx"><h3>the hoji 喫茶 tee</h3><p>the shop, drawn on a grey tee. photos by @by.wilfred.</p></div></article>
+  </div>
 </section>
 
 <div class="row two">
