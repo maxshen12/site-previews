@@ -195,6 +195,9 @@ footer b{font-size:1.25rem;font-weight:500}
 body{background:var(--tile) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='48'%3E%3Cg fill='none' stroke='%23efebe4' stroke-width='1.2'%3E%3Cpath d='M0 .6H96M0 24.6H96M.6 0V24M48.6 24V48'/%3E%3C/g%3E%3C/svg%3E") repeat}
 .inside{background:transparent}
 .menu{background:#3a2418 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='48'%3E%3Cg fill='none' stroke='%23000' stroke-opacity='.28' stroke-width='1.6'%3E%3Cpath d='M0 .8H96M0 24.8H96M.8 0V24M48.8 24V48'/%3E%3C/g%3E%3Cg fill='none' stroke='%23fff' stroke-opacity='.05' stroke-width='1'%3E%3Cpath d='M0 2.2H96M0 26.2H96'/%3E%3C/g%3E%3C/svg%3E") repeat}
+.lights.divider{position:relative;height:70px;margin-block:-1.5rem}
+#mondays{padding-bottom:clamp(2rem,4vw,3rem)}
+#inside>section{padding-top:clamp(2rem,4vw,3rem)}
 </style>
 </head>
 <body>
@@ -268,6 +271,11 @@ body{background:var(--tile) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.
   </div>
 </section>
 
+<div class="lights divider" aria-hidden="true">
+  <svg viewBox="0 0 1200 70" preserveAspectRatio="xMidYMin slice">
+    <path d="M0 10 Q 150 50 300 16 T 600 16 T 900 16 T 1200 12"/>
+  </svg>
+</div>
 <div class="inside" id="inside"><section class="wrap">
   <h2 class="reveal">Pull up a <em>stool</em></h2>
   <p class="sub reveal">A small, cozy spot with wood floors, window seats and a counter where you can watch your drink get made.</p>
@@ -299,9 +307,9 @@ body{background:var(--tile) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.
 
 <script>
 // string-light bulbs along the wire
-(()=>{const svg=document.querySelector('.lights svg'),p=svg.querySelector('path'),L=p.getTotalLength(),n=18;
+document.querySelectorAll('.lights svg').forEach(svg=>{const p=svg.querySelector('path'),L=p.getTotalLength(),n=18;
 for(let i=1;i<n;i++){const pt=p.getPointAtLength(L*i/n),c=document.createElementNS('http://www.w3.org/2000/svg','ellipse');
-c.setAttribute('cx',pt.x);c.setAttribute('cy',pt.y+7);c.setAttribute('rx',4.5);c.setAttribute('ry',6.5);c.setAttribute('class','bulb');c.style.animationDelay=(i%5)*.6+'s';svg.appendChild(c)}})();
+c.setAttribute('cx',pt.x);c.setAttribute('cy',pt.y+7);c.setAttribute('rx',4.5);c.setAttribute('ry',6.5);c.setAttribute('class','bulb');c.style.animationDelay=(i%5)*.6+'s';svg.appendChild(c)}});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
