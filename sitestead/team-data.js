@@ -25,7 +25,7 @@ const TEAM = [
     id: "ethan",
     name: "Ethan Riggins",
     role: "Partner",
-    school: "",
+    school: "UC Berkeley",
     color: "#2f5d52",
     photo: "",
     linkedin: "https://www.linkedin.com/in/ethan-riggins-3b84a644b/",
