@@ -62,17 +62,20 @@ nav .go:hover{background:var(--red)!important}
 
 .menu{grid-template-columns:1fr 1fr}
 .menu .left{display:flex;justify-content:center;padding:clamp(2rem,5vw,4rem) 1rem;background:repeating-linear-gradient(90deg,transparent 0 23px,rgba(22,21,19,.05) 23px 24px)}
-.receipt{width:min(100%,430px);background:var(--slip);padding:1.6rem 1.5rem 2.2rem;
+.receipt{width:min(100%,470px);background:var(--slip);padding:1.6rem 1.5rem 2.2rem;
   -webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 10px) no-repeat,conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) bottom/16px 10px repeat-x;
           mask:linear-gradient(#000,#000) top/100% calc(100% - 10px) no-repeat,conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) bottom/16px 10px repeat-x}
 .receipt .head{text-align:center;line-height:1.5}
 .receipt .head b{font-weight:500;font-size:16px;letter-spacing:.14em}
 .receipt h3{font-weight:500;font-size:12px;letter-spacing:.1em;margin:1.3rem 0 .4rem;display:flex;justify-content:space-between}
-.it{padding:.45rem 0;cursor:default}
+.it{padding:.5rem 0;cursor:default;display:grid;grid-template-columns:44px 1fr;gap:.8rem;align-items:start}
+.th{width:44px;height:60px;border:1px solid var(--ink);overflow:hidden;background:var(--paper)}
+.th img{filter:grayscale(.15) contrast(1.02)}
+.th.empty{border-style:dashed;border-color:var(--soft)}
 .it .l{display:flex;gap:.5rem;align-items:baseline}
 .it .l b{font-weight:500}
 .it .l i{flex:1;border-bottom:1px dotted var(--soft);transform:translateY(-4px)}
-.it p{color:var(--soft);font-size:12px;padding-left:1.2rem}
+.it p{color:var(--soft);font-size:12px}
 .it:hover .l b{background:var(--ink);color:var(--slip)}
 .it[data-img]:hover .l b{background:var(--red)}
 .total{margin-top:1rem;text-align:center;font-size:12px;line-height:1.7}
@@ -152,7 +155,6 @@ footer .barcode{width:160px;height:28px;margin:0}
 </style>
 </head>
 <body>
-<div class="preview">concept preview — a free website design made for hoji tea room. not the official site.</div>
 <div class="frame">
 
 <nav class="row">
@@ -187,21 +189,21 @@ footer .barcode{width:160px;height:28px;margin:0}
       <div class="head"><b>HOJI TEA ROOM</b><br><span class="jp">茶馆</span><br><span class="soft">721 NEVADA ST STE 406 · REDLANDS CA</span></div>
       <hr class="dash" style="margin-top:1rem">
       <h3><span>HOJICHA</span><span class="soft">roasted green tea</span></h3>
-      <div class="it" data-img="img/iced-hojicha.jpg"><div class="l"><b>yūyake hojicha</b><i></i><span>4.75</span></div><p>nutty, dark roasted japanese green tea from kyoto. straight up.</p></div>
-      <div class="it"><div class="l"><b>rose</b><i></i><span>5.00</span></div><p>flowery, fragrant, deep.</p></div>
-      <div class="it"><div class="l"><b>black sesame</b><i></i><span>5.75</span></div><p>not too sweet. delicious.</p></div>
-      <div class="it"><div class="l"><b>milled hojicha</b><i></i><span>5.25</span></div><p>whisked over 5 oz of oat milk. like a cortado but more milk.</p></div>
+      <div class="it" data-img="img/menu/yuyake.jpg"><span class="th"><img src="img/menu/yuyake.jpg" alt="" loading="lazy"></span><div><div class="l"><b>yūyake hojicha</b><i></i><span>4.75</span></div><p>nutty, dark roasted japanese green tea from kyoto. straight up.</p></div></div>
+      <div class="it" data-img="img/menu/rose.jpg"><span class="th"><img src="img/menu/rose.jpg" alt="" loading="lazy"></span><div><div class="l"><b>rose</b><i></i><span>5.00</span></div><p>flowery, fragrant, deep.</p></div></div>
+      <div class="it" data-img="img/menu/sesame.jpg"><span class="th"><img src="img/menu/sesame.jpg" alt="" loading="lazy"></span><div><div class="l"><b>black sesame</b><i></i><span>5.75</span></div><p>not too sweet. delicious.</p></div></div>
+      <div class="it" data-img="img/menu/milled.jpg"><span class="th"><img src="img/menu/milled.jpg" alt="" loading="lazy"></span><div><div class="l"><b>milled hojicha</b><i></i><span>5.25</span></div><p>whisked over 5 oz of oat milk. like a cortado but more milk.</p></div></div>
       <h3><span>MATCHA</span></h3>
-      <div class="it" data-img="img/matcha-boba.jpg"><div class="l"><b>matcha</b><i></i><span>5.50</span></div></div>
-      <div class="it" data-img="img/strawberry-matcha.jpg"><div class="l"><b>ichigo matcha latte v1</b><i></i><span>7.50</span></div><p>fresh, bright, full bodied. sweet but not too.</p></div>
+      <div class="it" data-img="img/matcha-boba.jpg"><span class="th"><img src="img/matcha-boba.jpg" alt="" loading="lazy"></span><div><div class="l"><b>matcha</b><i></i><span>5.50</span></div></div></div>
+      <div class="it" data-img="img/menu/ichigo.jpg"><span class="th"><img src="img/menu/ichigo.jpg" alt="" loading="lazy"></span><div><div class="l"><b>ichigo matcha latte v1</b><i></i><span>7.50</span></div><p>fresh, bright, full bodied. sweet but not too.</p></div></div>
       <h3><span>BLACK TEA</span></h3>
-      <div class="it"><div class="l"><b>assam</b><i></i><span>4.75</span></div><p>organic, from assam, india. rich, amber, bold.</p></div>
-      <div class="it"><div class="l"><b>nilgiri</b><i></i><span>4.75</span></div><p>incredibly light black milk tea.</p></div>
-      <div class="it"><div class="l"><b>thai tea</b><i></i><span>4.50</span></div><p>the classic, reinvented.</p></div>
+      <div class="it" data-img="img/menu/assam.jpg"><span class="th"><img src="img/menu/assam.jpg" alt="" loading="lazy"></span><div><div class="l"><b>assam</b><i></i><span>4.75</span></div><p>organic, from assam, india. rich, amber, bold.</p></div></div>
+      <div class="it" data-img="img/menu/yuyake.jpg"><span class="th"><img src="img/menu/yuyake.jpg" alt="" loading="lazy"></span><div><div class="l"><b>nilgiri</b><i></i><span>4.75</span></div><p>incredibly light black milk tea.</p></div></div>
+      <div class="it" data-img="img/menu/thai.jpg"><span class="th"><img src="img/menu/thai.jpg" alt="" loading="lazy"></span><div><div class="l"><b>thai tea</b><i></i><span>4.50</span></div><p>the classic, reinvented.</p></div></div>
       <h3><span>NO CAFFEINE / SPECIAL</span></h3>
-      <div class="it"><div class="l"><b>barley</b><i></i><span>4.25</span></div><p>almost tastes like coffee. somewhat addicting.</p></div>
-      <div class="it"><div class="l"><b>stroberi milk</b><i></i><span>6.00</span></div><p>yes it tastes like strawberry milk.</p></div>
-      <div class="it"><div class="l"><b>sweet milk</b><i></i><span>3.50</span></div><p>the "kids drink." sweetened oat milk.</p></div>
+      <div class="it" data-img="img/menu/barley.jpg"><span class="th"><img src="img/menu/barley.jpg" alt="" loading="lazy"></span><div><div class="l"><b>barley</b><i></i><span>4.25</span></div><p>almost tastes like coffee. somewhat addicting.</p></div></div>
+      <div class="it" data-img="img/menu/stroberi.jpg"><span class="th"><img src="img/menu/stroberi.jpg" alt="" loading="lazy"></span><div><div class="l"><b>stroberi milk</b><i></i><span>6.00</span></div><p>yes it tastes like strawberry milk.</p></div></div>
+      <div class="it"><span class="th empty"></span><div><div class="l"><b>sweet milk</b><i></i><span>3.50</span></div><p>the "kids drink." sweetened oat milk.</p></div></div>
       <hr class="dash" style="margin-top:1rem">
       <div class="total">pick your sweetness.<br>boba made by hand.</div>
       <div class="barcode"></div>
@@ -209,7 +211,7 @@ footer .barcode{width:160px;height:28px;margin:0}
   </div>
   <div class="cell right">
     <div class="bar"><span>preview.jpg</span><span id="vname"></span></div>
-    <div class="view"><img id="vimg" src="img/strawberry-matcha.jpg" alt="Drink preview"></div>
+    <div class="view"><img id="vimg" src="img/menu/ichigo.jpg" alt="Drink preview"></div>
     <div class="note"><a href="https://hojiredlands.square.site/s/order" target="_blank" rel="noopener" style="border-bottom:1px solid">hojiredlands.square.site</a></div>
   </div>
 </section>
