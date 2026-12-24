@@ -126,9 +126,9 @@ nav .go:hover{background:var(--red)!important}
 .journal p{font-size:12.5px;color:var(--soft);line-height:1.6}
 .gift{grid-template-columns:1fr 1fr}
 .gift .show{display:grid;place-items:center;padding:clamp(2rem,5vw,3.5rem);background:repeating-linear-gradient(90deg,transparent 0 23px,rgba(22,21,19,.05) 23px 24px)}
-.gcard{width:min(100%,340px);aspect-ratio:1.586;background:var(--red);color:var(--slip);padding:1.2rem;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;outline:1px solid rgba(251,249,244,.35);outline-offset:-9px;box-shadow:6px 6px 0 var(--ink);transform:rotate(-2deg);transition:transform .3s}
-.gcard:hover{transform:rotate(0)}
-.gcard .top{font-size:10.5px;letter-spacing:.14em}
+.gcard{width:min(100%,380px);aspect-ratio:1.586;background:var(--red);color:var(--slip);padding:1.1rem 1.2rem;display:flex;flex-direction:column;justify-content:space-between;box-shadow:6px 6px 0 var(--ink);transform:translate(-3px,-3px) rotate(-2deg);transition:transform .3s}
+.gcard:hover{transform:translate(-3px,-3px)}
+.gcard .top{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.08em}
 .gcard .nm{font-size:2.2rem;line-height:1;letter-spacing:.02em}
 .gift .txt{display:flex;flex-direction:column;justify-content:center;gap:1rem}
 .two{grid-template-columns:1fr 1fr}
@@ -272,7 +272,7 @@ footer .barcode{width:160px;height:28px;margin:0}
 </div>
 
 <section class="row gift" id="gift">
-  <div class="cell show"><div class="gcard"><div class="top">GIFT CARD</div><div class="nm">hoji <span class="jp">茶馆</span></div><div class="top">721 NEVADA ST #406 · REDLANDS, CA</div></div></div>
+  <div class="cell show"><div class="gcard"><div class="top"><span>GIFT CARD</span><span>721 NEVADA ST #406</span></div><div class="nm">hoji <span class="jp">茶馆</span></div><div class="top"><span>REDLANDS, CA</span><span>★</span></div></div></div>
   <div class="cell txt">
     <div class="big" style="margin:0">gift cards</div>
     <div class="soft" style="font-size:12px">send one, or check your balance.</div>
