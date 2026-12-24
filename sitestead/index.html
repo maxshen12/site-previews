@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+@view-transition{navigation:auto}
 :root{--green:#17443A;--green-2:#0f2f28;--amber:#E8A33D;--cream:#faf6ee;--sand:#f0e8d8;--ink:#1c2420;--muted:#5f6a64;--line:#e2d9c6}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -67,8 +68,12 @@ h2{font-family:Fraunces,serif;font-weight:600;font-size:clamp(2rem,4.4vw,3rem);l
 .work .card h3{font-family:Fraunces,serif;font-size:1.8rem;color:var(--green)}
 .work .card p{color:var(--muted);margin:.6rem 0 1.4rem}
 .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.4rem}
-.person{text-align:center}
-.face{width:120px;height:120px;border-radius:50%;margin:0 auto 1rem;display:grid;place-items:center;font-family:Fraunces,serif;font-size:2.4rem;color:#fff;background:var(--green);border:4px solid var(--sand)}
+.person{text-align:center;text-decoration:none;display:block;transition:.25s}
+.person:hover{transform:translateY(-4px)}
+.person:hover .face{border-color:var(--amber)}
+.person .more{display:inline-block;margin-top:.4rem;font-size:.85rem;font-weight:600;color:var(--green)}
+.face img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.face{width:140px;height:140px;border-radius:50%;overflow:hidden;transition:.25s;margin:0 auto 1rem;display:grid;place-items:center;font-family:Fraunces,serif;font-size:2.4rem;color:#fff;background:var(--green);border:4px solid var(--sand)}
 .person:nth-child(2) .face{background:var(--amber)}
 .person h3{font-size:1.15rem}
 .person p{color:var(--muted);font-size:.95rem}
@@ -153,10 +158,8 @@ footer img{height:26px;margin-bottom:.6rem;opacity:.8}
 <section id="team" class="reveal">
   <div class="eyebrow">Who we are</div>
   <h2>Three people. You'll always reach one of us.</h2>
-  <div class="team">
-    <div class="person"><div class="face">Z</div><h3>Zak</h3><p>Sales and clients</p></div>
-    <div class="person"><div class="face">M</div><h3>Max</h3><p>Design and building</p></div>
-    <div class="person"><div class="face">E</div><h3>Ethan</h3><p>Partner</p></div>
+  <div class="team" id="team-grid">
+    <!-- filled from team-data.js -->
   </div>
 </section>
 
@@ -170,7 +173,11 @@ footer img{height:26px;margin-bottom:.6rem;opacity:.8}
 </section>
 
 <footer><img src="symbol.svg" alt=""><br>© Sitestead · Redlands, CA</footer>
+<script src="team-data.js"></script>
 <script>
+document.getElementById('team-grid').innerHTML=TEAM.map(t=>`<a class="person" href="team.html?p=${t.id}"><div class="face" style="background:${t.color}">${t.photo?`<img src="${t.photo}" alt="${t.name}">`:t.name[0]}</div><h3>${t.name.split(' ')[0]}</h3><p>${t.role}</p><span class="more">Read bio →</span></a>`).join('');
+document.querySelectorAll('.person').forEach(a=>a.addEventListener('click',()=>{a.querySelector('.face').style.viewTransitionName='person-photo'}));
+window.addEventListener('pageshow',()=>document.querySelectorAll('.face').forEach(f=>f.style.viewTransitionName=''));
 const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
