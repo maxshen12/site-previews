@@ -7,11 +7,11 @@
 <meta name="description" content="Burger Blvd on Orange Street in Redlands. Smash burgers on brioche, seasoned fries and carne asada fries, served on a covered patio.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Libre+Franklin:wght@400;500;600&family=Yellowtail&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#161412;--bg-2:#1e1b18;--cream:#efe7d8;--muted:#a59c8e;--line:rgba(239,231,216,.13);
-  --red:#a8362a;--mustard:#d4a043;--ease:cubic-bezier(.2,.7,.2,1);
+  --red:#a8362a;--mustard:#d4a043;--ketchup:#a8362a;--chalk:#ece4d4;--chalk-dim:rgba(236,228,212,.66);--lettuce:#8fae6b;--tomato:#b5503d;--cheese:#d4a043;--ease:cubic-bezier(.2,.7,.2,1);
   --display:"Big Shoulders Display",Impact,sans-serif;--sans:"Libre Franklin",system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -90,6 +90,18 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
   .strip{grid-template-columns:1fr}.strip img{height:280px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.reveal{opacity:1;transform:none}}
+.drawing{position:relative}
+.drawing svg{width:100%;height:auto;display:block;overflow:visible}
+.ch{fill:none;stroke-linecap:round;stroke-linejoin:round;filter:url(#chalky)}
+.draw{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.2s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.lbl{font-family:Yellowtail,cursive;font-size:23px;fill:var(--chalk)}
+.lbl.y{fill:var(--mustard)}
+.lbl.big{font-size:34px;fill:var(--mustard)}
+.fadein{opacity:0;animation:fade .8s 1.6s forwards}
+.draw{stroke-dasharray:none;stroke-dashoffset:0;animation:none}
+.fadein{opacity:1;animation:none}
+.board{background:radial-gradient(ellipse at 20% 20%,rgba(255,255,255,.05),transparent 50%),#22201c;border:12px solid #5c3c24;box-shadow:inset 0 0 0 2px #7a5232,inset 0 0 50px rgba(0,0,0,.55),0 30px 60px -30px rgba(0,0,0,.8);padding:1.4rem 1.2rem .8rem}
 </style>
 </head>
 <body>
@@ -109,7 +121,48 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
     <div class="ctas"><a class="btn" href="tel:+19094889330">Call (909) 488-9330</a><a class="btn line" href="https://www.ubereats.com/store/burger-blvds/ABSSJBc-X3mymxcJzogKjg" target="_blank" rel="noopener">Order delivery</a></div>
     <div class="stats"><div><b>4.8 ★</b><small>246 Google reviews</small></div><div><b>Patio</b><small>Covered seating</small></div></div>
   </div>
-  <figure><img src="img/patio.jpg" alt="The Burger Blvd patio with string lights and the chalkboard sign"><figcaption>The patio on Orange Street, under the string lights.</figcaption></figure>
+  <div class="drawing board" aria-hidden="true">
+    <svg viewBox="0 0 520 440">
+      <defs>
+        <filter id="chalky" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="4" result="n"/>
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" result="d"/>
+        </filter>
+      </defs>
+      <!-- top bun -->
+      <path class="ch draw" stroke="#e9b949" stroke-width="5" d="M130 190 C 130 95, 390 95, 390 190 Z"/>
+      <g class="ch fadein" stroke="#efeadf" stroke-width="4">
+        <path d="M200 135 l10 -4"/><path d="M240 120 l10 2"/><path d="M285 128 l9 5"/><path d="M325 150 l8 4"/><path d="M175 160 l9 -5"/><path d="M262 150 l10 0"/><path d="M220 160 l9 3"/><path d="M305 172 l9 -2"/>
+      </g>
+      <!-- lettuce -->
+      <path class="ch draw" stroke="#8fc26a" stroke-width="5" style="animation-delay:.25s" d="M118 202 q14 14 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0"/>
+      <!-- tomato -->
+      <path class="ch draw" stroke="#d9574a" stroke-width="5" style="animation-delay:.4s" d="M128 218 H392 Q402 228 392 236 H128 Q118 228 128 218 Z"/>
+      <!-- cheese -->
+      <path class="ch draw" stroke="#f2cf5b" stroke-width="5" style="animation-delay:.55s" d="M122 244 H398 L384 258 L366 252 L352 272 L336 254 L300 256 L284 270 L266 255 L220 256 L204 272 L190 256 L150 258 L138 268 L130 256 Z"/>
+      <!-- patty -->
+      <path class="ch draw" stroke="#c48a5c" stroke-width="5" style="animation-delay:.7s" d="M140 262 H380 Q404 262 404 284 Q404 306 380 306 H140 Q116 306 116 284 Q116 262 140 262 Z"/>
+      <g class="ch fadein" stroke="#c48a5c" stroke-width="3"><path d="M160 280 q8 -6 16 0"/><path d="M210 290 q8 -6 16 0"/><path d="M270 278 q8 -6 16 0"/><path d="M330 290 q8 -6 16 0"/></g>
+      <!-- bottom bun -->
+      <path class="ch draw" stroke="#e9b949" stroke-width="5" style="animation-delay:.85s" d="M126 318 H394 Q394 356 356 356 H164 Q126 356 126 318 Z"/>
+
+      <!-- labels + arrows, like the toppings drawn on their wall -->
+      <g class="fadein">
+        <text class="lbl y" x="16" y="120">Brioche buns</text>
+        <path class="ch" stroke="#efeadf" stroke-width="2.5" d="M96 128 q30 20 52 36 m-10 -1 l10 1 l-4 -9"/>
+        <text class="lbl" x="420" y="196">Lettuce</text>
+        <path class="ch" stroke="#efeadf" stroke-width="2.5" d="M418 190 q-18 2 -30 10 m4 -9 l-4 9 l10 0"/>
+        <text class="lbl" x="6" y="232">Tomatoes</text>
+        <path class="ch" stroke="#efeadf" stroke-width="2.5" d="M98 226 q14 -2 24 0 m-8 -6 l8 6 l-8 5"/>
+        <text class="lbl y" x="424" y="262">Cheese</text>
+        <path class="ch" stroke="#efeadf" stroke-width="2.5" d="M420 256 q-12 -2 -22 0 m8 -6 l-8 6 l8 5"/>
+        <text class="lbl" x="18" y="300">Onions</text>
+        <text class="lbl" x="22" y="330">&amp; pickles</text>
+        <path class="ch" stroke="#efeadf" stroke-width="2.5" d="M92 312 q12 -6 22 -14 m-9 0 l9 0 l-1 9"/>
+        <text class="lbl big" x="150" y="412">Yummy for every tummy!</text>
+      </g>
+    </svg>
+  </div>
 </div></header>
 
 <div class="menu" id="menu"><section class="wrap">
@@ -136,7 +189,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
   </div>
   <div class="strip reveal">
     <img src="img/crowd.jpg" alt="A busy night on the patio" loading="lazy">
-    <img src="img/fries.jpg" alt="A burger and loaded fries on the patio table" loading="lazy">
+    <img src="img/patio.jpg" alt="The patio with string lights and the Burger Blvd chalkboard sign" loading="lazy">
   </div>
 </section>
 
