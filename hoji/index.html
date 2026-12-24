@@ -92,6 +92,7 @@ nav .go:hover{background:var(--red)!important}
 .photos .im{overflow:hidden;aspect-ratio:3/4}
 .photos .im img{transition:transform .9s ease}
 .photos .cell:hover img{transform:scale(1.04)}
+.photos.three{grid-template-columns:repeat(3,1fr)}.photos.three .im{aspect-ratio:4/5}
 .photos .wide{grid-column:span 2}.photos .wide .im{aspect-ratio:auto}
 
 .two{grid-template-columns:1fr 1fr}
@@ -123,6 +124,7 @@ footer .barcode{width:160px;height:28px;margin:0}
   .cats .cell+.cell{border-top:0!important;border-left:var(--b)!important}
   .menu .right{display:none}
   .photos{grid-template-columns:1fr 1fr}
+  .photos.three{grid-template-columns:1fr 1fr}.photos.three .cell:first-child{grid-column:1/-1}.photos.three .cell:nth-child(2){border-left:0!important}.photos.three .cell:nth-child(3){border-left:var(--b)!important}
   .photos .cell{border-top:var(--b)}.photos .cell:nth-child(2n){border-left:var(--b)!important}
   .photos .wide{grid-column:1/-1;border-left:0!important}.photos .wide .im{aspect-ratio:16/10}
   .title .cell:last-child{border-top:0!important;border-left:var(--b)!important}
@@ -194,6 +196,11 @@ footer .barcode{width:160px;height:28px;margin:0}
 </section>
 
 <section id="room">
+  <div class="row photos three">
+    <div class="cell"><div class="lab"><span>the tv</span><span>still on</span></div><div class="im"><img src="img/tv.jpg" alt="An old silver CRT TV and rotary phone on a white shelf of records" loading="lazy"></div></div>
+    <div class="cell"><div class="lab"><span>the mirrors</span></div><div class="im"><img src="img/mirror.jpg" alt="A round mirror reflecting the 406 door and the hoji tree logo" loading="lazy"></div></div>
+    <div class="cell"><div class="lab"><span>&nbsp;</span><span>more mirrors</span></div><div class="im"><img src="img/mirror-tall.jpg" alt="A tall mirror reflecting the stools and a small tree" loading="lazy"></div></div>
+  </div>
   <div class="row photos">
     <div class="cell wide"><div class="lab"><span>01</span></div><div class="im"><img src="img/room.jpg" alt="Inside Hoji: stools, a mirror, a small TV and drawings on the walls" loading="lazy"></div></div>
     <div class="cell"><div class="lab"><span>02</span></div><div class="im"><img src="img/polaroids.jpg" alt="A corkboard covered in polaroids of customers" loading="lazy"></div></div>

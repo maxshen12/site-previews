@@ -7,7 +7,7 @@
 <meta name="description" content="Donut Town on Church Street in Highland. Fresh donuts from 6 AM, fritters, specialty and custom donuts, plus coffee, ice cream and bagels.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Work+Sans:wght@400;500;600&family=Caveat+Brush&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Work+Sans:wght@400;500;600&family=Caveat+Brush&display=swap" rel="stylesheet">
 <style>
 :root{--sky:#9fd3ec;--sky-d:#1f6f99;--ink:#14222b;--white:#fff;--pink:#ee5d97;--pink-l:#ffd3e3;--line:#14222b}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -17,66 +17,66 @@ a{color:inherit}
 img{display:block;width:100%;height:100%;object-fit:cover}
 .preview{background:var(--ink);color:#cfe7f3;font-size:.76rem;text-align:center;padding:.45rem 1rem}
 .wrap{max-width:1180px;margin:auto;padding-inline:clamp(1.1rem,4vw,2.5rem)}
-.display{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:-.01em;line-height:.92}
+.display{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;letter-spacing:-.025em;line-height:1.02}
 /* handwritten case tag, like the pink tags in their display case */
 .tag{display:inline-block;background:var(--pink-l);color:#b8235e;font-family:"Caveat Brush",cursive;font-size:1.35rem;line-height:1;padding:.35rem .7rem .3rem;transform:rotate(-2deg);border:1.5px solid #f3a7c6}
 
 /* top: sky blue like their sign */
-.top{background:var(--sky);border-bottom:3px solid var(--ink)}
+.top{background:var(--sky);border-bottom:2px solid var(--ink)}
 .top .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:.9rem;gap:1rem}
-.logo{text-decoration:none;font-size:1.7rem;color:var(--white);-webkit-text-stroke:1.5px var(--ink);paint-order:stroke fill;text-shadow:3px 3px 0 var(--ink)}
+.logo{text-decoration:none;font-size:1.55rem;color:var(--ink)}
 .top nav{display:flex;gap:1.5rem;align-items:center;font-weight:600;font-size:.95rem}
 .top nav a{text-decoration:none}
-.btn{display:inline-block;text-decoration:none;font-weight:600;padding:.8rem 1.25rem;background:var(--ink);color:var(--white);border:2.5px solid var(--ink);box-shadow:4px 4px 0 var(--pink);transition:transform .15s,box-shadow .15s}
-.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--pink)}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:.8rem 1.25rem;background:var(--ink);color:var(--white);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--pink);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--pink)}
 .btn.alt{background:var(--white);color:var(--ink)}
 .btn.sm{padding:.55rem 1rem;font-size:.9rem;box-shadow:3px 3px 0 var(--pink)}
 
 /* hero */
-.hero{border-bottom:3px solid var(--ink)}
+.hero{border-bottom:2px solid var(--ink)}
 .hero .grid{display:grid;grid-template-columns:1fr 1.15fr;min-height:560px}
 .hero .txt{padding:clamp(2rem,5vw,4rem) clamp(1.1rem,4vw,2.5rem) clamp(2rem,5vw,3.5rem) max(clamp(1.1rem,4vw,2.5rem),calc((100vw - 1180px)/2 + 2.5rem));display:flex;flex-direction:column;justify-content:center;gap:1.2rem}
-.hero h1{font-size:clamp(3.2rem,7vw,6rem)}
+.hero h1{font-size:clamp(2.6rem,5vw,4.3rem)}
 .hero h1 span{color:var(--pink)}
 .hero p{font-size:1.1rem;max-width:28rem}
 .hero .ctas{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:.4rem}
-.hero .pic{position:relative;border-left:3px solid var(--ink)}
+.hero .pic{position:relative;border-left:2px solid var(--ink)}
 .hero .pic .tag{position:absolute;left:1.4rem;bottom:1.4rem;font-size:1.6rem}
-.open{position:absolute;right:1.2rem;top:1.2rem;background:var(--white);border:3px solid var(--ink);padding:.6rem .9rem;text-align:center;line-height:1}
-.open b{display:block;font-family:"Archivo Black";font-size:1.9rem}
+.open{position:absolute;right:1.2rem;top:1.2rem;background:var(--white);border:2px solid var(--ink);padding:.6rem .9rem;text-align:center;line-height:1}
+.open b{display:block;font-family:"Bricolage Grotesque";font-weight:700;font-size:1.8rem}
 .open small{font-weight:600;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}
 
 /* stripe of what they sell */
-.strip{background:var(--pink);color:var(--white);border-bottom:3px solid var(--ink)}
-.strip .wrap{display:flex;justify-content:space-around;flex-wrap:wrap;gap:1rem;padding-block:.9rem;font-family:"Archivo Black";text-transform:uppercase;font-size:1.05rem}
+.strip{background:var(--pink-l);color:#9c1f50;border-bottom:2px solid var(--ink)}
+.strip .wrap{display:flex;justify-content:space-around;flex-wrap:wrap;gap:1rem;padding-block:.75rem;font-weight:600;font-size:1rem}
 
 section{padding-block:clamp(3.5rem,7vw,5.5rem)}
-h2{font-size:clamp(2.2rem,4.6vw,3.6rem)}
+h2{font-size:clamp(1.9rem,3.6vw,2.8rem)}
 .head{display:flex;justify-content:space-between;align-items:end;gap:1.5rem;flex-wrap:wrap;margin-bottom:2.2rem}
 .head p{max-width:24rem}
 
 /* the case */
 .case{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
-.item{border:3px solid var(--ink);background:var(--white);box-shadow:6px 6px 0 var(--sky);transition:transform .15s,box-shadow .15s}
-.item:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--sky)}
-.item .im{aspect-ratio:1/1;border-bottom:3px solid var(--ink);overflow:hidden;position:relative}
+.item{border:2px solid var(--ink);background:var(--white);box-shadow:4px 4px 0 var(--sky);transition:transform .15s,box-shadow .15s}
+.item:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--sky)}
+.item .im{aspect-ratio:1/1;border-bottom:2px solid var(--ink);overflow:hidden;position:relative}
 .item .im .tag{position:absolute;left:.7rem;top:.7rem}
 .item .tx{padding:.9rem 1rem 1.1rem}
 .item p{font-size:.94rem}
 .fine{margin-top:1.4rem;font-size:.85rem;opacity:.75}
 
 /* custom */
-.custom{background:var(--sky);border-block:3px solid var(--ink)}
+.custom{background:var(--sky);border-block:2px solid var(--ink)}
 .custom .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
-.custom .im{border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);aspect-ratio:4/3;overflow:hidden}
+.custom .im{border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);aspect-ratio:4/3;overflow:hidden}
 .custom p{font-size:1.08rem;max-width:28rem;margin:1rem 0 1.6rem}
 
 /* visit */
 .visit .grid{display:grid;grid-template-columns:.9fr 1fr 1.1fr;gap:1.4rem}
-.box{border:3px solid var(--ink)}
+.box{border:2px solid var(--ink)}
 .store{overflow:hidden;min-height:340px}
 .info{padding:1.4rem}
-.info h3{font-family:"Archivo Black";text-transform:uppercase;font-size:.95rem;margin:1rem 0 .3rem}
+.info h3{font-family:"Bricolage Grotesque";font-weight:700;font-size:1.05rem;margin:1rem 0 .3rem}
 .info h3:first-child{margin-top:0}
 .hours{list-style:none}
 .hours li{display:flex;justify-content:space-between;border-bottom:2px dashed #c9dfe9;padding:.3rem 0}
@@ -89,7 +89,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
   .top nav a:not(.btn){display:none}
   .hero .grid,.custom .grid,.visit .grid{grid-template-columns:1fr}
   .hero .txt{padding-inline:1.1rem}
-  .hero .pic{border-left:0;border-top:3px solid var(--ink);min-height:320px}
+  .hero .pic{border-left:0;border-top:2px solid var(--ink);min-height:320px}
   .case{grid-template-columns:1fr 1fr}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
