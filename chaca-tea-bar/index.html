@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chaca Tea Bar · Redlands</title>
-<meta name="description" content="Chaca Tea Bar in Citrus Village, Redlands. Milk teas, fruit teas and slushes with boba, plus $1 drink specials every Monday.">
+<meta name="description" content="Chaca Tea Bar in Citrus Village, Redlands. Milk teas, fruit teas and slushes with boba, plus $1.50 drink specials every Monday.">
 <link rel="icon" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Karla:wght@400;500;700&family=Covered+By+Your+Grace&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Karla:wght@400;500;700&family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
 <style>
 :root{
   --tile:#fbfaf6;--grout:#ebe7df;--ink:#2a221c;--muted:#6f6359;
@@ -163,12 +163,33 @@ h2 em{font-style:italic;font-weight:400}
 .info b{font-family:Karla,sans-serif;font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.2rem}
 footer b{font-size:1.25rem;font-weight:500}
 /* chalk handwriting for the menu items */
-.col ul{font-family:"Covered By Your Grace",cursive;font-style:normal;font-size:1.7rem;line-height:1.3;color:var(--chalk);text-shadow:0 0 1px rgba(244,240,230,.55),1px 0 2px rgba(244,240,230,.18);letter-spacing:.01em}
+.col ul{font-family:"Nothing You Could Do",cursive;font-style:normal;font-size:1.7rem;line-height:1.3;color:var(--chalk);text-shadow:0 0 1px rgba(244,240,230,.55),1px 0 2px rgba(244,240,230,.18);letter-spacing:.01em}
 .col li{display:block;width:max-content;max-width:100%;transform-origin:left center}
 .col li::before{content:"* ";color:var(--glow)}
 .col li:nth-child(1){transform:rotate(-1.6deg)}
 .col li:nth-child(2){transform:rotate(1.2deg) translateX(4px)}
 .col li:nth-child(3){transform:rotate(-.8deg)}
+
+/* handwritten touches: like the marker notes on their cups */
+.hand{font-family:"Nothing You Could Do",cursive}
+.polaroid figcaption{font-family:"Nothing You Could Do",cursive;font-style:normal;font-size:1.05rem;color:#3d332b}
+.serves{font-family:"Nothing You Could Do",cursive;font-size:1.25rem;color:var(--wood-2);margin:-.3rem 0 .8rem;transform:rotate(-1.2deg);transform-origin:left}
+.col ul{font-size:1.35rem;line-height:1.75;text-shadow:0 0 1px rgba(244,240,230,.4)}
+.col li::before{content:"♡ ";color:var(--glow);font-size:.85em}
+.sign b{font-size:1.7rem}
+.aframe .face b{font-size:4.6rem}
+.aframe .face span{font-family:"Nothing You Could Do",cursive;font-style:normal;font-size:1.6rem;margin-top:.4rem}
+/* winter menu card, like the printed seasonal menus they post */
+.seasonal{margin-top:2.6rem;background:#fbf6ee;color:var(--ink);border-radius:14px;padding:clamp(1.5rem,4vw,2.4rem);position:relative;box-shadow:0 30px 60px -34px rgba(0,0,0,.6);background-image:radial-gradient(circle at 100% 0,rgba(196,98,64,.12),transparent 40%),radial-gradient(circle at 0 100%,rgba(122,146,110,.14),transparent 40%)}
+.shead{display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.shead h3{font-family:Fraunces,serif;font-style:italic;font-weight:400;font-size:clamp(1.8rem,3.6vw,2.4rem);color:#9a3f2a}
+.stamp{font-family:"Nothing You Could Do",cursive;font-size:1.2rem;color:#5f7a55;transform:rotate(-4deg);display:inline-block}
+.sitems{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem}
+.sitems b{display:block;font-family:Karla,sans-serif;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin-bottom:.35rem}
+.sitems p{color:var(--muted);font-size:.95rem;line-height:1.5}
+.snote{margin-top:1.4rem;font-family:"Nothing You Could Do",cursive;font-size:1.2rem;color:#9a3f2a}
+@media(max-width:900px){.sitems{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.sitems{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -178,7 +199,7 @@ footer b{font-size:1.25rem;font-weight:500}
 <div class="wrap">
 <nav>
   <a class="logo" href="#" aria-label="Chaca Tea Bar"><img src="img/logo.png" alt="Chaca Tea Bar logo"></a>
-  <ul><li><a href="#menu">Menu</a></li><li><a href="#mondays">$1 Mondays</a></li><li><a href="#inside">Inside</a></li><li><a href="#visit">Visit</a></li></ul>
+  <ul><li><a href="#menu">Menu</a></li><li><a href="#mondays">Monday Specials</a></li><li><a href="#inside">Inside</a></li><li><a href="#visit">Visit</a></li></ul>
   <a class="btn sm" href="tel:+19093070007">Call</a>
 </nav>
 </div>
@@ -193,13 +214,14 @@ footer b{font-size:1.25rem;font-weight:500}
     <div>
       <span class="tag">Citrus Village · Redlands</span>
       <h1>Sip something <span>sweet.<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C 50 4, 120 4, 196 11"/></svg></span></h1>
+      <p class="serves">boba · tea · shakes · slushes · smoothies</p>
       <p class="lede">Milk teas, fruit teas and icy slushes, loaded with chewy boba and made the way you like it.</p>
       <div class="ctas"><a class="btn" href="#menu">See the menu</a><a class="btn ghost" href="tel:+19093070007">Call (909) 307-0007</a></div>
     </div>
     <div class="scene" aria-hidden="true">
       <figure class="polaroid p1"><i class="tape"></i><img src="img/window.jpg" alt=""><figcaption>window seats</figcaption></figure>
       <figure class="polaroid p2"><i class="tape"></i><img src="img/counter.jpg" alt=""><figcaption>come on in</figcaption></figure>
-      <div class="sign"><b>$1</b><span>Mondays!</span></div>
+      <div class="sign"><b>$1.50</b><span>every monday</span></div>
     </div>
   </div>
 </header>
@@ -210,22 +232,32 @@ footer b{font-size:1.25rem;font-weight:500}
   <h2 class="reveal">Straight off the <em>board</em></h2>
   <p class="sub reveal">Order at the chalkboards, pick your toppings, and we'll shake it up.</p>
   <div class="board reveal">
-    <div class="col"><h3>Milk Teas</h3><p>Smooth, creamy and classic. The way boba was meant to be.</p><ul><li>Classic milk tea</li><li>Plenty more flavors</li></ul></div>
-    <div class="col"><h3>Slushes</h3><p>Ice-cold and blended, perfect for a hot Redlands afternoon.</p><ul><li>Mango slush with boba</li><li>Coconut slush</li></ul></div>
-    <div class="col"><h3>Fruit Teas</h3><p>Bright, refreshing and fruity. Check the board for flavors.</p><ul><li>Fruity favorites</li><li>Add any topping</li></ul></div>
+    <div class="col"><h3>Boba &amp; Milk Tea</h3><p>Smooth, creamy and classic, with chewy boba.</p><ul><li>Classic milk tea</li><li>Matcha milk tea</li><li>Plenty more flavors</li></ul></div>
+    <div class="col"><h3>Shakes &amp; Slushes</h3><p>Ice-cold and blended, perfect for a hot Redlands afternoon.</p><ul><li>Mango slush with boba</li><li>Coconut slush</li><li>Mangonada in the summer</li></ul></div>
+    <div class="col"><h3>Smoothies &amp; Tea</h3><p>Bright, refreshing and fruity. Check the board for flavors.</p><ul><li>Fruit smoothies</li><li>Fresh brewed teas</li><li>Add any topping</li></ul></div>
   </div>
-  <p class="note reveal">Full menu and prices are on the boards in the shop. This is a sample layout.</p>
+  <div class="seasonal reveal">
+    <div class="shead"><span class="stamp">now pouring</span><h3>The winter menu</h3></div>
+    <div class="sitems">
+      <div><b>Cinnamon Roll</b><p>Brown sugar milk with a creamy cinnamon vanilla top</p></div>
+      <div><b>London Fog Milk Tea</b><p>Vanilla Earl Grey milk tea</p></div>
+      <div><b>Andes Mint Shake</b><p>Rich chocolate and mint blended with ice cream and chocolate bits, topped with whipped cream</p></div>
+      <div><b>Spiced Hot Cocoa</b><p>Classic hot cocoa topped with vanilla cinnamon cream</p></div>
+    </div>
+    <p class="snote">New topping: vanilla cinnamon cream ♡</p>
+  </div>
+  <p class="note reveal">Full menu and prices are on the boards in the shop. Seasonal menus change throughout the year.</p>
 </section></div>
 
 <section class="monday tiles" id="mondays">
   <div class="wrap">
     <div class="aframe reveal" aria-hidden="true">
-      <div class="face"><small>every monday</small><b>$1</b><span>drink<br>specials</span><i></i></div>
+      <div class="face"><small>every monday</small><b>$1.50</b><span>drink specials</span><i></i></div>
       <div class="legs"><i></i><i></i></div>
     </div>
     <div class="reveal">
       <h2>Mondays just got <em>better.</em></h2>
-      <p>Start the week right with $1 drink specials every Monday. Ask at the counter what's on special this week.</p>
+      <p>Start the week right with $1.50 drink specials every Monday. Ask at the counter what's on special this week.</p>
       <a class="btn" href="tel:+19093070007">Call the shop</a>
     </div>
   </div>
@@ -250,6 +282,7 @@ footer b{font-size:1.25rem;font-weight:500}
       <div class="info">
         <div><b>Address</b>700 E Redlands Blvd, Suite R-1<br>Redlands, CA 92373 (Citrus Village)</div>
         <div><b>Phone</b><a href="tel:+19093070007">(909) 307-0007</a></div>
+        <div><b>Instagram</b><a href="https://www.instagram.com/chacateabarredlands/" target="_blank" rel="noopener">@chacateabarredlands</a></div>
         <div><b>Hours</b>Open every day, 11:30 AM – 9 PM<br><small style="color:var(--muted)">Holiday hours may vary. Call ahead to check.</small></div>
       </div>
     </div>
