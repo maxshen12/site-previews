@@ -95,6 +95,13 @@ nav .go:hover{background:var(--red)!important}
 .photos.three{grid-template-columns:repeat(3,1fr)}.photos.three .im{aspect-ratio:4/5}
 .photos .wide{grid-column:span 2}.photos .wide .im{aspect-ratio:auto}
 
+.merch{grid-template-columns:.9fr 1fr 1.5fr}
+.merch .word{display:flex;flex-direction:column;gap:.2rem;background:var(--slip)}
+.ol{font-size:clamp(3.2rem,7vw,6.2rem);line-height:.95;color:transparent;-webkit-text-stroke:1.5px var(--ink);letter-spacing:.04em;font-weight:500}
+.ol.jp{-webkit-text-stroke:1.2px var(--red)}
+.merch .pic{padding:0;display:grid;grid-template-rows:auto 1fr}
+.merch .lab{border-bottom:var(--b);padding:.5rem .8rem;font-size:11px;display:flex;justify-content:space-between}
+.merch .im{overflow:hidden;min-height:440px}
 .two{grid-template-columns:1fr 1fr}
 table{width:100%;border-collapse:collapse;font-size:13px}
 td{padding:.7rem 0;border-top:1px dashed var(--soft);vertical-align:top}
@@ -118,7 +125,8 @@ footer .barcode{width:160px;height:28px;margin:0}
 @media(max-width:900px){
   nav.row{grid-template-columns:auto 1fr}
   nav a.cell:not(.brand):not(.go){display:none}
-  .hero,.menu,.two,.visit{grid-template-columns:1fr}
+  .hero,.menu,.two,.visit,.merch{grid-template-columns:1fr}
+  .merch .word{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:1rem}.merch .im{min-height:320px}
   .row>.cell+.cell{border-left:0;border-top:var(--b)}
   .cats{grid-template-columns:repeat(3,1fr)}.cats .cell:nth-child(n+4){display:none}
   .cats .cell+.cell{border-top:0!important;border-left:var(--b)!important}
@@ -211,6 +219,12 @@ footer .barcode{width:160px;height:28px;margin:0}
     <div class="cell"><div class="lab"><span>05</span></div><div class="im"><img src="img/luncheonette.jpg" alt="Two Hoji drinks with the red hoji stamp" loading="lazy"></div></div>
     <div class="cell wide"><div class="lab"><span>06</span></div><div class="im"><img src="img/storefront.jpg" alt="The Hoji storefront" loading="lazy" style="object-position:50% 60%"></div></div>
   </div>
+</section>
+
+<section class="row merch" id="merch">
+  <div class="cell word"><span class="ol">HOJI</span><span class="ol jp">喫茶</span><span class="soft" style="font-size:11px;margin-top:auto">the hoji 喫茶 tee</span></div>
+  <div class="cell pic"><div class="lab"><span>merch</span><span>photo @by.wilfred</span></div><div class="im"><img src="img/merch-tee.jpg" alt="Someone in the grey hoji 喫茶 tee drinking an iced matcha" loading="lazy"></div></div>
+  <div class="cell pic"><div class="lab"><span>&nbsp;</span><span>@hoji.ca</span></div><div class="im"><img src="img/merch-group.jpg" alt="Three friends in matching hoji 喫茶 tees" loading="lazy" style="object-position:50% 40%"></div></div>
 </section>
 
 <div class="row two">
