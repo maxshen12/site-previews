@@ -23,9 +23,9 @@ img{display:block;max-width:100%}
 .wrap{max-width:1180px;margin:auto;padding-inline:clamp(1.2rem,5vw,3rem)}
 .label{font-family:var(--cond);font-weight:600;font-size:.82rem;letter-spacing:.32em;text-transform:uppercase;color:var(--brass)}
 
-nav{position:absolute;left:0;right:0;z-index:5}
+nav.top{position:absolute;top:0;left:0;right:0;z-index:5;border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:1.4rem}
-.logo{text-decoration:none;text-align:center;line-height:1}
+.logo{text-decoration:none;text-align:left;line-height:1}
 .logo b{display:block;font-family:var(--serif);font-weight:400;font-size:1.7rem}
 .logo small{display:block;font-family:var(--cond);font-size:.62rem;letter-spacing:.42em;color:var(--brass);margin-top:.3rem;text-transform:uppercase}
 nav ul{display:flex;gap:2.2rem;list-style:none;font-family:var(--cond);font-weight:500;font-size:.95rem;letter-spacing:.2em;text-transform:uppercase}
@@ -36,18 +36,18 @@ nav ul a:hover{color:var(--cream)}
 .btn.ghost{background:transparent;color:var(--cream);border-color:rgba(236,227,210,.45)}
 .btn.ghost:hover{border-color:var(--cream)}
 
-/* hero: their shop, full bleed */
-.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;filter:saturate(.75) contrast(1.05) brightness(.62)}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(23,26,23,.75),rgba(23,26,23,.1) 65%)}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,26,23,.55) 0%,rgba(23,26,23,.15) 35%,rgba(23,26,23,.92) 88%,var(--bg) 100%)}
-.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:clamp(3rem,8vh,5rem)}
-.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(3.4rem,9vw,7.2rem);line-height:.95;letter-spacing:-.01em;margin:1rem 0 1.4rem}
+/* hero: split, text left, framed photo right */
+.hero{position:relative;padding:8.5rem 0 5rem;border-bottom:1px solid var(--line)}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2.5rem,6vw,5rem);align-items:center}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(3.2rem,7vw,5.8rem);line-height:.98;letter-spacing:-.01em;margin:1.1rem 0 1.4rem}
 .hero h1 i{font-style:normal;color:var(--brass)}
-.hero p{max-width:34rem;font-size:1.1rem;color:rgba(236,227,210,.85)}
+.hero p{max-width:30rem;font-size:1.08rem;color:rgba(236,227,210,.82)}
+.hero figure{margin:0;position:relative}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 35%;filter:saturate(.8)}
+.hero figure::after{content:"";position:absolute;inset:14px;border:1px solid rgba(236,227,210,.4);pointer-events:none}
 .ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2rem}
-.facts{display:flex;gap:clamp(1.5rem,4vw,3.5rem);flex-wrap:wrap;margin-top:3rem;padding-top:1.6rem;border-top:1px solid var(--line)}
-.facts div{font-family:var(--cond);letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;color:var(--muted)}
+.facts{display:flex;gap:clamp(1.5rem,4vw,3rem);flex-wrap:wrap;margin-top:2.6rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.facts div{font-family:var(--cond);letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:var(--muted)}
 .facts b{display:block;font-family:var(--serif);font-weight:400;letter-spacing:0;text-transform:none;font-size:1.6rem;color:var(--cream);line-height:1.2}
 
 section{padding-block:clamp(5rem,10vw,8rem)}
@@ -69,7 +69,7 @@ h2 i{font-style:normal;color:var(--brass)}
 
 /* gallery */
 .dark{background:var(--bg-2);border-block:1px solid var(--line)}
-.gal{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:280px 280px;gap:12px;margin-top:2.6rem}
+.gal{display:grid;grid-template-columns:1.6fr 1fr;grid-template-rows:460px;gap:12px;margin-top:2.6rem}
 .gal figure{margin:0;overflow:hidden;position:relative}
 .gal .tall{grid-row:span 2}
 .gal img{width:100%;height:100%;object-fit:cover;filter:saturate(.8);transition:transform 1.2s var(--ease),filter .6s}
@@ -105,8 +105,8 @@ footer b{font-family:var(--serif);font-weight:400;font-size:1.3rem;color:var(--c
 @media(max-width:900px){
   nav ul{display:none}
   .split,.visit{grid-template-columns:1fr}
-  .gal{grid-template-columns:1fr 1fr;grid-template-rows:220px 220px}
-  .gal .tall{grid-column:span 2;grid-row:auto}
+  .gal{grid-template-columns:1fr;grid-template-rows:260px 260px}
+  .hero .grid{grid-template-columns:1fr}.hero{padding-top:7rem}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
@@ -114,15 +114,15 @@ footer b{font-family:var(--serif);font-weight:400;font-size:1.3rem;color:var(--c
 <body>
 <div class="preview">Concept preview: a free website design made for Chop &amp; Stach Barber. Not yet the official site.</div>
 
-<nav><div class="wrap">
+
+<header class="hero">
+<nav class="top"><div class="wrap">
   <a class="logo" href="#"><b>Chop &amp; Stach</b><small>Barber · Highland</small></a>
   <ul><li><a href="#services">Services</a></li><li><a href="#shop">The shop</a></li><li><a href="#visit">Visit</a></li></ul>
   <a class="btn" href="tel:+19099075847">Call</a>
 </div></nav>
-
-<header class="hero">
-  <img src="img/shop.jpg" alt="Inside the Chop & Stach barber shop">
-  <div class="wrap">
+  <div class="wrap grid">
+    <div>
     <span class="label">Old-school barber shop · Stoney Creek Village</span>
     <h1>Chop <i>&amp;</i> Stach</h1>
     <p>Traditional men's haircuts, clean fades and straight razor shaves, finished with a hot towel. The way a barbershop should be.</p>
@@ -132,12 +132,14 @@ footer b{font-family:var(--serif);font-weight:400;font-size:1.3rem;color:var(--c
       <div><b>Walk-ins</b>welcome</div>
       <div><b>Tue – Sat</b>open from 9 AM</div>
     </div>
+    </div>
+    <figure><img src="img/chair.jpg" alt="A client in the barber chair at Chop & Stach"></figure>
   </div>
 </header>
 
 <section id="services" class="wrap">
   <div class="split">
-    <figure class="photo reveal"><img src="img/chair.jpg" alt="A client in the barber chair" loading="lazy"><figcaption>In the chair</figcaption></figure>
+    <figure class="photo reveal"><img src="img/shop.jpg" alt="The shop floor with classic barber chairs" loading="lazy" style="object-position:30% 40%"><figcaption>The shop floor</figcaption></figure>
     <div class="reveal">
       <span class="label">The services</span>
       <h2>Sharp cuts. <i>Close</i> shaves.</h2>
@@ -157,9 +159,8 @@ footer b{font-family:var(--serif);font-weight:400;font-size:1.3rem;color:var(--c
     <p>Classic barber chairs, wood floors and a neon sign or two. A neighborhood shop in Stoney Creek Village.</p>
   </div>
   <div class="gal reveal">
-    <figure class="tall"><img src="img/shop.jpg" alt="The barber shop floor and chairs" loading="lazy"><figcaption>The floor</figcaption></figure>
-    <figure><img src="img/fade.jpg" alt="A fresh fade" loading="lazy" style="object-position:50% 30%"><figcaption>Fresh fade</figcaption></figure>
-    <figure><img src="img/chair.jpg" alt="A cut in progress" loading="lazy" style="object-position:50% 20%"><figcaption>At work</figcaption></figure>
+    <figure><img src="img/shop.jpg" alt="Barber chairs, wood floors and neon signs" loading="lazy" style="object-position:50% 45%"><figcaption>Stoney Creek Village</figcaption></figure>
+    <figure><img src="img/fade.jpg" alt="A fresh fade" loading="lazy" style="object-position:50% 35%"><figcaption>Fresh fade</figcaption></figure>
   </div>
 </section></div>
 

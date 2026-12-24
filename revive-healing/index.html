@@ -4,132 +4,171 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Revive Healing Therapies · Redlands</title>
-<meta name="description" content="Massage therapy in downtown Redlands on Olive Avenue.">
+<meta name="description" content="Revive Healing Therapies on Olive Avenue in Redlands. Massage, aromatherapy and reflexology in a quiet, cozy room. By appointment.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--sand:#f3ece2;--clay:#c3805e;--clay-d:#9c5d3f;--euc:#7d9488;--euc-d:#4f6359;--ink:#2e2a26;--muted:#7a7068;--line:#ded3c4}
+:root{
+  --bg:#f6eee4;--paper:#fbf6ef;--peach:#efdcc8;--ink:#33261e;--muted:#7a6a5e;--line:#e2d3c1;
+  --teal:#2c6f71;--teal-d:#21585a;--wood:#4a3427;--ease:cubic-bezier(.2,.7,.2,1);
+  --serif:"Newsreader",Georgia,serif;--sans:"Instrument Sans",system-ui,sans-serif;
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--sand);color:var(--ink);font-family:Manrope,system-ui,sans-serif;font-weight:300;line-height:1.8;overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
-.preview{background:var(--euc-d);color:var(--sand);font-size:.78rem;text-align:center;padding:.5rem 1rem}
-nav{display:flex;justify-content:space-between;align-items:center;max-width:1180px;margin:auto;padding:1.5rem clamp(1rem,5vw,3rem)}
-.logo{text-decoration:none;font-family:Cormorant;font-size:1.6rem;font-weight:600;letter-spacing:.04em;display:flex;align-items:center;gap:.6rem}
-.logo svg{width:30px;height:30px;stroke:var(--euc-d);fill:none;stroke-width:1.4}
-nav ul{display:flex;gap:2.2rem;list-style:none;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
-nav ul a{text-decoration:none;color:var(--muted)} nav ul a:hover{color:var(--clay-d)}
-.btn{display:inline-block;background:var(--clay);color:#fff;text-decoration:none;padding:1rem 2.2rem;border-radius:999px;font-weight:500;letter-spacing:.06em;transition:background .3s,transform .3s}
-.btn:hover{background:var(--clay-d);transform:translateY(-2px)}
-.btn.soft{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
-.btn.soft:hover{background:var(--ink);color:var(--sand)}
+img{display:block;max-width:100%}
+.preview{background:var(--wood);color:#efe2d3;font-size:.76rem;text-align:center;padding:.45rem 1rem}
+.wrap{max-width:1160px;margin:auto;padding-inline:clamp(1.2rem,5vw,3rem)}
+.eyebrow{font-size:.74rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--teal)}
 
-.hero{max-width:1180px;margin:auto;padding:clamp(2rem,6vw,4rem) clamp(1rem,5vw,3rem) clamp(4rem,9vw,7rem);display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
-.eyebrow{font-size:.78rem;letter-spacing:.35em;text-transform:uppercase;color:var(--euc-d)}
-h1{font-family:Cormorant;font-weight:500;font-size:clamp(3.2rem,7.5vw,5.8rem);line-height:1;margin:1.2rem 0 1.4rem}
-h1 em{color:var(--clay-d)}
-.lede{color:var(--muted);font-size:1.12rem;max-width:30rem}
-.ctas{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:2.2rem}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:1.3rem}
+.logo{text-decoration:none;line-height:1.1}
+.logo b{display:block;font-family:var(--serif);font-weight:500;font-size:1.55rem}
+.logo small{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+nav ul{display:flex;gap:2rem;list-style:none;font-size:.92rem}
+nav ul a{text-decoration:none;color:var(--muted)}
+nav ul a:hover{color:var(--ink)}
+.btn{display:inline-block;text-decoration:none;font-weight:500;font-size:.95rem;padding:.85rem 1.5rem;border-radius:999px;background:var(--teal);color:#fff;border:1px solid var(--teal);transition:background .2s}
+.btn:hover{background:var(--teal-d)}
+.btn.soft{background:transparent;color:var(--ink);border-color:#cdbba7}
+.btn.soft:hover{background:var(--paper)}
+.btn.sm{padding:.6rem 1.1rem;font-size:.88rem}
 
-/* organic shapes */
-.art{position:relative;aspect-ratio:1;max-width:480px;width:100%;justify-self:center}
-.blob{position:absolute;border-radius:58% 42% 52% 48%/45% 55% 45% 55%;animation:morph 14s ease-in-out infinite}
-.b1{inset:4%;background:var(--clay);opacity:.85}
-.b2{inset:16% 10% 22% 20%;background:var(--euc);opacity:.85;animation-duration:18s;animation-direction:reverse}
-.b3{inset:30% 32% 34% 28%;background:var(--sand);opacity:.9;animation-duration:11s}
-@keyframes morph{0%,100%{border-radius:58% 42% 52% 48%/45% 55% 45% 55%;transform:rotate(0)}50%{border-radius:42% 58% 40% 60%/60% 40% 58% 42%;transform:rotate(14deg)}}
-.leaf{position:absolute;right:6%;top:4%;width:30%;stroke:var(--euc-d);fill:none;stroke-width:1.2;animation:sway 6s ease-in-out infinite;transform-origin:bottom left}
-@keyframes sway{50%{transform:rotate(6deg)}}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2.5rem,6vw,5rem);align-items:center;padding-block:clamp(2.5rem,6vw,4.5rem) clamp(4rem,8vw,6rem)}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(3rem,6.2vw,5rem);line-height:1.02;letter-spacing:-.015em;margin:1rem 0 1.3rem}
+h1 em{color:var(--teal)}
+.lede{color:var(--muted);font-size:1.1rem;max-width:30rem}
+.ctas{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:2rem}
+.rating{display:flex;align-items:center;gap:.8rem;margin-top:2.2rem;font-size:.9rem;color:var(--muted)}
+.rating b{font-family:var(--serif);font-weight:500;font-size:1.8rem;color:var(--ink);line-height:1}
+.rating .st{color:#c98f3c;letter-spacing:.08em}
+.photos{position:relative}
+.photos .main{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:4px}
+.photos .inset{position:absolute;left:-8%;bottom:-12%;width:38%;aspect-ratio:3/4;object-fit:cover;border:8px solid var(--bg);border-radius:4px;box-shadow:0 24px 40px -24px rgba(51,38,30,.45)}
 
-section{max-width:1180px;margin:auto;padding:clamp(3.5rem,9vw,6.5rem) clamp(1rem,5vw,3rem)}
-h2{font-family:Cormorant;font-weight:500;font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.08;margin:.6rem 0 2.6rem}
-.why{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
-.why div{background:#fbf7f1;border:1px solid var(--line);border-radius:28px;padding:2.2rem 2rem;transition:transform .4s,box-shadow .4s}
-.why div:hover{transform:translateY(-6px);box-shadow:0 24px 40px -28px rgba(46,42,38,.4)}
-.why svg{width:40px;height:40px;stroke:var(--clay-d);fill:none;stroke-width:1.4;margin-bottom:1rem}
-.why h3{font-family:Cormorant;font-weight:600;font-size:1.7rem;margin-bottom:.4rem}
-.why p{color:var(--muted)}
+section{padding-block:clamp(4.5rem,9vw,7rem)}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.3rem,4.6vw,3.4rem);line-height:1.08;letter-spacing:-.01em;margin-top:.8rem}
+h2 em{color:var(--teal)}
 
-.quote{background:var(--euc-d);color:var(--sand);text-align:center}
-.quote p{font-family:Cormorant;font-style:italic;font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.3;max-width:46rem;margin:auto}
-.quote span{display:block;margin-top:1.4rem;font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;color:#cfdad3}
+.services{background:var(--paper);border-block:1px solid var(--line)}
+.services .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2.5rem,6vw,5rem);align-items:start}
+.services p.intro{color:var(--muted);margin-top:1rem;max-width:26rem}
+.list{list-style:none}
+.list li{display:grid;grid-template-columns:1fr auto;gap:.2rem 1.5rem;padding:1.35rem 0;border-top:1px solid var(--line)}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.list h3{font-family:var(--serif);font-weight:500;font-size:1.45rem;line-height:1.2}
+.list span{font-size:.82rem;color:var(--teal);font-weight:500;align-self:center}
+.list p{grid-column:1/-1;color:var(--muted);font-size:.96rem}
 
-.first{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
-.first ol{list-style:none;counter-reset:s;display:grid;gap:1rem}
-.first li{counter-increment:s;display:flex;gap:1.2rem;align-items:center;background:#fbf7f1;border:1px solid var(--line);border-radius:999px;padding:.9rem 1.4rem}
-.first li::before{content:counter(s);display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:var(--clay);color:#fff;font-weight:500}
+.room .head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:2.4rem}
+.room .head p{max-width:27rem;color:var(--muted)}
+.gal{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.gal img{width:100%;height:380px;object-fit:cover;border-radius:4px}
 
-.visit{display:grid;grid-template-columns:1fr 1.1fr;gap:3.5rem;align-items:center}
-.visit dl div{padding:1rem 0;border-bottom:1px solid var(--line)}
-.visit dt{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--euc-d)}
-.visit dd{font-size:1.1rem;font-weight:400}
-.map{border-radius:200px 200px 28px 28px;overflow:hidden;aspect-ratio:.95}
-.map iframe{width:100%;height:100%;border:0;filter:sepia(.25) saturate(.7)}
-footer{text-align:center;padding:2.4rem 1rem;color:var(--muted);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;border-top:1px solid var(--line)}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity 1s,transform 1s}.reveal.in{opacity:1;transform:none}
-@media(max-width:860px){nav ul{display:none}.hero,.first,.visit{grid-template-columns:1fr}.why{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+.first{background:var(--peach)}
+.first .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2.5rem,6vw,5rem);align-items:center}
+.steps{list-style:none;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:1.2rem;align-items:baseline;padding:1.1rem 0;border-top:1px solid rgba(51,38,30,.15);font-size:1.05rem}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--serif);font-size:1.3rem;color:var(--teal)}
+
+.visit .grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(2rem,6vw,5rem)}
+.row{padding:1.1rem 0;border-top:1px solid var(--line)}
+.row .eyebrow{display:block;font-size:.68rem;margin-bottom:.3rem}
+.row a{text-decoration:none;font-weight:500}
+.map{min-height:400px;border-radius:4px;overflow:hidden;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;min-height:400px;border:0;filter:saturate(.6) sepia(.15)}
+
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding-block:2rem;color:var(--muted);font-size:.88rem}
+
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+  nav ul{display:none}
+  .hero .wrap,.services .grid,.first .grid,.visit .grid{grid-template-columns:1fr}
+  .photos .inset{display:none}
+  .gal{grid-template-columns:1fr 1fr}.gal img{height:240px}.gal img:first-child{grid-column:span 2}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <div class="preview">Concept preview: a free website design made for Revive Healing Therapies. Not yet the official site.</div>
-<nav>
-  <a class="logo" href="#"><svg viewBox="0 0 32 32"><path d="M16 28C8 22 6 14 16 4c10 10 8 18 0 24z"/><path d="M16 28V10"/></svg>Revive</a>
-  <ul><li><a href="#why">Massage</a></li><li><a href="#first">First visit</a></li><li><a href="#visit">Visit</a></li></ul>
-</nav>
 
-<header class="hero">
+<nav><div class="wrap">
+  <a class="logo" href="#"><b>Revive</b><small>Healing Therapies</small></a>
+  <ul><li><a href="#services">Services</a></li><li><a href="#room">The room</a></li><li><a href="#visit">Visit</a></li></ul>
+  <a class="btn sm" href="tel:+19512040572">Book</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
   <div>
-    <div class="eyebrow">Massage therapy · Downtown Redlands</div>
+    <span class="eyebrow">Massage therapy · Downtown Redlands</span>
     <h1>Rest. Restore. <em>Revive.</em></h1>
-    <p class="lede">Therapeutic massage in a quiet space on Olive Avenue, to help your body let go of what it's been carrying.</p>
+    <p class="lede">Massage, aromatherapy and reflexology in a quiet, cozy room on Olive Avenue. A calm hour to let your body let go.</p>
     <div class="ctas"><a class="btn" href="tel:+19512040572">Book a session</a><a class="btn soft" href="#first">Your first visit</a></div>
+    <div class="rating"><b>5.0</b><div><span class="st">★★★★★</span><br>Google reviews</div></div>
   </div>
-  <div class="art" aria-hidden="true">
-    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
-    <svg class="leaf" viewBox="0 0 100 100"><path d="M10 90C20 40 50 15 92 8 86 50 60 80 10 90z"/><path d="M10 90L70 30M40 60l-4-18M55 45l-2-16M40 60l18 2M55 45l18 1"/></svg>
+  <div class="photos">
+    <img class="main" src="img/room.jpg" alt="The massage room at Revive, with teal curtains and a massage table">
+    <img class="inset" src="img/crystals.jpg" alt="Crystals and a diffuser on the shelf">
   </div>
-</header>
+</div></header>
 
-<section id="why">
-  <div class="eyebrow reveal">Massage</div>
-  <h2 class="reveal">Care that meets you<br>where you are</h2>
-  <div class="why">
-    <div class="reveal"><svg viewBox="0 0 40 40"><path d="M6 26c6-4 22-4 28 0M10 20c4-3 16-3 20 0"/><circle cx="20" cy="10" r="4"/></svg><h3>Relief</h3><p>Ease tension, tight muscles and the stress of a long week.</p></div>
-    <div class="reveal"><svg viewBox="0 0 40 40"><path d="M20 34C10 26 8 16 20 6c12 10 10 20 0 28z"/></svg><h3>Recovery</h3><p>Help your body bounce back, whether from work, training or everyday life.</p></div>
-    <div class="reveal"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="12"/><path d="M14 20h12"/></svg><h3>Calm</h3><p>A quiet, unhurried hour that's just for you.</p></div>
+<div class="services" id="services"><section class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <span class="eyebrow">Services</span>
+      <h2>Care that meets you <em>where you are</em></h2>
+      <p class="intro">Tell us what's bothering you and we'll build the session around it.</p>
+    </div>
+    <ul class="list reveal">
+      <li><h3>Integrated massage</h3><span>60 · 75 · 90 min</span><p>Ease tension, tight muscles and the stress of a long week.</p></li>
+      <li><h3>Reflexology</h3><span>30 · 60 min</span><p>Focused pressure work to help the whole body relax.</p></li>
+      <li><h3>Aromatherapy</h3><span>Ask when you book</span><p>Essential oils chosen to calm, ground or lift you up.</p></li>
+      <li><h3>Milk bath &amp; sugar scrub</h3><span>Add-on</span><p>A soft, smoothing finish for your skin.</p></li>
+    </ul>
   </div>
-</section>
-
-<div class="quote reveal"><section>
-  <p>"Take care of your body. It's the only place you have to live."</p>
-  <span>Revive Healing Therapies</span>
 </section></div>
 
-<section id="first" class="reveal">
-  <div class="first">
-    <div><div class="eyebrow">First visit</div><h2>What to expect</h2><p style="color:var(--muted)">New here? A few easy steps and you're on the table.</p></div>
-    <ol><li>Call (951) 204-0572 to book a time</li><li>Arrive about 15 minutes early for a short intake form</li><li>Tell us what's bothering you, then relax</li></ol>
+<section class="wrap room" id="room">
+  <div class="head reveal">
+    <div><span class="eyebrow">The room</span><h2>A quiet place <em>to unwind</em></h2></div>
+    <p>Warm light, soft blankets, crystals and the scent of essential oils. It feels less like an office and more like a retreat.</p>
+  </div>
+  <div class="gal reveal">
+    <img src="img/oils.jpg" alt="Essential oils and a salt lamp on the shelf" loading="lazy">
+    <img src="img/wall.jpg" alt="Wood mirror and wall decor" loading="lazy">
+    <img src="img/corner.jpg" alt="A cozy corner with a dreamcatcher" loading="lazy">
   </div>
 </section>
 
-<section id="visit" class="reveal">
-  <div class="visit">
-    <div>
-      <div class="eyebrow">Visit</div><h2>Find us</h2>
-      <dl>
-        <div><dt>Address</dt><dd>112 E Olive Ave<br>Redlands, CA 92373</dd></div>
-        <div><dt>Phone</dt><dd><a href="tel:+19512040572">(951) 204-0572</a></dd></div>
-        <div><dt>Hours</dt><dd>By appointment. Call to book.</dd></div>
-      </dl>
+<div class="first" id="first"><section class="wrap">
+  <div class="grid">
+    <div class="reveal"><span class="eyebrow">First visit</span><h2>What to <em>expect</em></h2><p style="color:var(--muted);margin-top:1rem;max-width:24rem">New here? A few easy steps and you're on the table.</p></div>
+    <ol class="steps reveal"><li>Call (951) 204-0572 to book a time</li><li>Arrive about 15 minutes early for a short intake form</li><li>Tell us what's bothering you, then relax</li></ol>
+  </div>
+</section></div>
+
+<section class="wrap visit" id="visit">
+  <div class="grid">
+    <div class="reveal">
+      <span class="eyebrow">Visit</span><h2>Find <em>us</em></h2>
+      <div style="margin-top:2rem">
+        <div class="row"><span class="eyebrow">Address</span>112 E Olive Ave<br>Redlands, CA 92373</div>
+        <div class="row"><span class="eyebrow">Phone</span><a href="tel:+19512040572">(951) 204-0572</a></div>
+        <div class="row"><span class="eyebrow">Hours</span>By appointment. Call to book.</div>
+      </div>
     </div>
-    <div class="map"><iframe loading="lazy" title="Map to Revive Healing Therapies" src="https://www.google.com/maps?q=112+E+Olive+Ave,+Redlands,+CA+92373&output=embed"></iframe></div>
+    <div class="map reveal"><iframe loading="lazy" title="Map to Revive Healing Therapies" src="https://www.google.com/maps?q=112+E+Olive+Ave,+Redlands,+CA+92373&output=embed"></iframe></div>
   </div>
 </section>
 
-<footer>© Revive Healing Therapies · Redlands, CA</footer>
+<footer><div class="wrap"><span>Revive Healing Therapies · Redlands, CA</span><span>Massage · Reflexology · Aromatherapy</span></div></footer>
 <script>
-const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
 </body>
