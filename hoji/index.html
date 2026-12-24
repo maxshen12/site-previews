@@ -7,7 +7,7 @@
 <meta name="description" content="Hoji Tea Room in Redlands. Roasted hojicha, matcha, black milk teas and handmade boba. Open every day, 10 to 8.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Zen+Kaku+Gothic+New:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Gelasio&family=Zen+Kaku+Gothic+New:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#ece7dd;--slip:#fbf9f4;--ink:#161513;--soft:#6f685e;--red:#c2362b;--b:1px solid var(--ink)}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -143,7 +143,9 @@ td small{display:block;color:var(--soft);font-size:12px}
 .map{padding:0;min-height:340px}
 .map iframe{width:100%;height:100%;min-height:340px;border:0}
 
-footer.row{grid-template-columns:1fr auto;font-size:11px}
+footer.row{grid-template-columns:auto 1fr auto;font-size:11px;align-items:stretch}
+footer .cell{display:flex;align-items:center}
+.htr{display:inline-block;background:#0d0c0b;color:#fff;font-family:Gelasio,Georgia,serif;font-size:21px;line-height:1.02;padding:.55rem 1.6rem .7rem .7rem;letter-spacing:.005em}
 footer .barcode{width:160px;height:28px;margin:0}
 
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
@@ -153,6 +155,7 @@ footer .barcode{width:160px;height:28px;margin:0}
   nav.row{grid-template-columns:auto 1fr}
   nav a.cell:not(.brand):not(.go){display:none}
   .hero,.menu,.two,.visit,.merch,.gift{grid-template-columns:1fr}
+  footer.row{grid-template-columns:auto 1fr}footer .cell.soft{display:none}footer .barcode{margin-left:auto}
   .journal{grid-template-columns:1fr 1fr}.journal article:nth-child(odd){border-left:0!important}.journal article:nth-child(n+3){border-top:var(--b)!important}.journal article:nth-child(even){border-left:var(--b)!important;border-top:0}.journal article:nth-child(4){border-top:var(--b)!important}
   .merch .word{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:1rem}.merch .im{min-height:320px}
   .row>.cell+.cell{border-left:0;border-top:var(--b)}
@@ -295,6 +298,7 @@ footer .barcode{width:160px;height:28px;margin:0}
 </section>
 
 <footer class="row">
+  <div class="cell"><span class="htr">hoji<br>tea<br>room</span></div>
   <div class="cell soft">hoji tea room <span class="jp">茶馆</span> · redlands, ca · handcrafted tea &amp; boba</div>
   <div class="cell"><div class="barcode"></div></div>
 </footer>
