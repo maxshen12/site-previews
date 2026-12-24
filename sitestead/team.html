@@ -9,12 +9,12 @@
 <link rel="icon" href="symbol.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 @view-transition{navigation:auto}
 :root{--green:#17443A;--green-2:#0f2f28;--green-3:#2f5d52;--amber:#E8A33D;--amber-soft:#f6deb0;--cream:#faf6ee;--sand:#f0e8d8;--ink:#1c2420;--muted:#5f6a64;--line:#e2d9c6;--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--cream);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body{background:var(--cream);color:var(--ink);font-family:"Schibsted Grotesk",system-ui,sans-serif;line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 ::selection{background:var(--amber);color:var(--green-2)}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
@@ -25,7 +25,7 @@ nav img{height:34px;display:block}
 .back:hover{transform:translateX(-3px);box-shadow:0 10px 20px -12px rgba(23,68,58,.4)}
 
 /* giant watermark name behind everything */
-.ghost{position:absolute;left:0;right:0;top:4.5rem;z-index:0;text-align:center;font-family:Fraunces,serif;font-style:italic;font-size:clamp(7rem,22vw,20rem);line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(23,68,58,.08);white-space:nowrap;pointer-events:none;animation:ghost 1.6s .2s var(--ease) both}
+.ghost{position:absolute;left:0;right:0;top:4.5rem;z-index:0;text-align:center;font-family:"Schibsted Grotesk",sans-serif;font-size:clamp(7rem,22vw,20rem);line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(23,68,58,.08);white-space:nowrap;pointer-events:none;animation:ghost 1.6s .2s var(--ease) both}
 @keyframes ghost{from{opacity:0;transform:translateY(40px)}}
 .blob{position:absolute;width:480px;height:480px;border-radius:50%;filter:blur(80px);background:var(--amber-soft);opacity:.5;right:-140px;top:60px;z-index:0;pointer-events:none}
 
@@ -41,7 +41,7 @@ nav img{height:34px;display:block}
 .photo img{width:100%;height:100%;object-fit:cover;display:block;animation:zoom 1.6s var(--ease) both}
 @keyframes zoom{from{transform:scale(1.25)}}
 .photo::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 20%,rgba(255,255,255,.14),transparent 55%),linear-gradient(180deg,transparent 60%,rgba(0,0,0,.25))}
-.photo .initial{position:absolute;inset:0;display:grid;place-items:center;font-family:Fraunces,serif;font-size:clamp(8rem,20vw,13rem);color:rgba(255,255,255,.92);animation:zoom 1.6s var(--ease) both}
+.photo .initial{position:absolute;inset:0;display:grid;place-items:center;font-family:"Schibsted Grotesk",sans-serif;font-size:clamp(8rem,20vw,13rem);color:rgba(255,255,255,.92);animation:zoom 1.6s var(--ease) both}
 .badge{position:absolute;left:1.2rem;bottom:1.2rem;z-index:2;display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.92);color:var(--green);font-size:.8rem;font-weight:600;padding:.45rem .9rem;border-radius:999px;backdrop-filter:blur(6px);animation:up .8s 1s var(--ease) both}
 .badge i{width:7px;height:7px;border-radius:50%;background:var(--amber)}
 
@@ -50,8 +50,8 @@ nav img{height:34px;display:block}
 @keyframes up{from{opacity:0;transform:translateY(24px)}}
 .role{display:inline-flex;align-items:center;gap:.6rem;font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#b9761a}
 .role::before{content:"";width:22px;height:2px;background:var(--amber)}
-h1{font-family:Fraunces,serif;font-weight:600;font-size:clamp(3rem,6.5vw,5rem);line-height:1;color:var(--green);margin:.8rem 0 1.2rem;letter-spacing:-.03em}
-h1 em{display:block;font-style:italic;font-weight:400;color:var(--green-3)}
+h1{font-family:"Schibsted Grotesk",sans-serif;font-weight:600;font-size:clamp(3rem,6.5vw,5rem);line-height:1;color:var(--green);margin:.8rem 0 1.2rem;letter-spacing:-.03em}
+h1 em{display:block;font-weight:400;color:var(--green-3)}
 .school{display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);color:var(--green);font-weight:500;font-size:.9rem;padding:.4rem 1rem;border-radius:999px;margin-bottom:1.6rem}
 .school svg{width:16px;height:16px;color:var(--amber)}
 .bio{border-left:2px solid var(--amber);padding-left:1.3rem;margin-bottom:.6rem}
@@ -63,19 +63,19 @@ h1 em{display:block;font-style:italic;font-weight:400;color:var(--green-3)}
 .btn:hover svg.arr{transform:translateX(3px)}
 .btn.alt{background:transparent;color:var(--green);box-shadow:inset 0 0 0 1.5px var(--green)}
 .btn.alt:hover{background:var(--green);color:#fff}
-.btn .av{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-family:Fraunces,serif;font-size:.85rem;color:#fff;overflow:hidden;margin-left:-.5rem}
+.btn .av{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-family:"Schibsted Grotesk",sans-serif;font-size:.85rem;color:#fff;overflow:hidden;margin-left:-.5rem}
 .btn .av img{width:100%;height:100%;object-fit:cover}
 
 .others{position:relative;z-index:1;max-width:1180px;margin:auto;padding:0 clamp(1rem,5vw,3rem) 4.5rem}
-.others h2{font-family:Fraunces,serif;font-weight:600;color:var(--green);font-size:1.6rem;margin-bottom:1.3rem}
-.others h2 em{font-style:italic;font-weight:400;color:var(--green-3)}
+.others h2{font-family:"Schibsted Grotesk",sans-serif;font-weight:600;color:var(--green);font-size:1.6rem;margin-bottom:1.3rem}
+.others h2 em{font-weight:400;color:var(--green-3)}
 .others .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
 .mini{display:flex;align-items:center;gap:1rem;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:20px;padding:1rem 1.3rem 1rem 1rem;transition:transform .35s var(--ease),box-shadow .35s,border-color .35s}
 .mini:hover{transform:translateY(-4px);box-shadow:0 24px 40px -26px rgba(23,68,58,.45);border-color:transparent}
-.mini .av{flex:none;width:60px;height:60px;border-radius:14px;overflow:hidden;background:var(--green);display:grid;place-items:center;color:#fff;font-family:Fraunces,serif;font-size:1.5rem}
+.mini .av{flex:none;width:60px;height:60px;border-radius:14px;overflow:hidden;background:var(--green);display:grid;place-items:center;color:#fff;font-family:"Schibsted Grotesk",sans-serif;font-size:1.5rem}
 .mini .av img{width:100%;height:100%;object-fit:cover}
 .mini .txt{flex:1}
-.mini b{display:block;font-family:Fraunces,serif;font-weight:600;font-size:1.15rem;color:var(--green)}
+.mini b{display:block;font-family:"Schibsted Grotesk",sans-serif;font-weight:600;font-size:1.15rem;color:var(--green)}
 .mini .txt span{font-size:.88rem;color:var(--muted)}
 .mini svg{width:18px;height:18px;color:var(--green);transition:transform .3s var(--ease)}
 .mini:hover svg{transform:translateX(4px)}
@@ -83,8 +83,8 @@ h1 em{display:block;font-style:italic;font-weight:400;color:var(--green-3)}
 .cta{position:relative;z-index:1;max-width:1180px;margin:0 auto 4rem;padding:0 clamp(1rem,5vw,3rem)}
 .cta div{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap;background:var(--green);color:var(--cream);border-radius:24px;padding:1.8rem 2.2rem;position:relative;overflow:hidden}
 .cta div::before{content:"";position:absolute;right:-120px;top:-160px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(232,163,61,.35),transparent 65%)}
-.cta p{position:relative;font-family:Fraunces,serif;font-size:clamp(1.3rem,3vw,1.7rem);line-height:1.2}
-.cta p em{font-style:italic;color:var(--amber)}
+.cta p{position:relative;font-family:"Schibsted Grotesk",sans-serif;font-size:clamp(1.3rem,3vw,1.7rem);line-height:1.2}
+.cta p em{color:var(--amber)}
 .cta a{position:relative}
 .btn.amber{background:var(--amber);color:var(--green-2);box-shadow:0 10px 30px -10px rgba(232,163,61,.8)}
 .btn.amber:hover{background:#f0b250}
@@ -92,6 +92,7 @@ h1 em{display:block;font-style:italic;font-weight:400;color:var(--green-3)}
 footer{text-align:center;padding:2.5rem 1rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
 @media(max-width:860px){.profile{grid-template-columns:1fr;gap:3.5rem}.photo-wrap{max-width:380px}.ghost{top:3rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+em,i{font-style:normal}
 </style>
 </head>
 <body>

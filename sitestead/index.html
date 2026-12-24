@@ -9,13 +9,13 @@
 <link rel="icon" href="symbol.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 @view-transition{navigation:auto}
 :root{--green:#17443A;--green-2:#0f2f28;--green-3:#2f5d52;--amber:#E8A33D;--amber-soft:#f6deb0;--cream:#faf6ee;--sand:#f0e8d8;--ink:#1c2420;--muted:#5f6a64;--line:#e2d9c6;--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--cream);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body{background:var(--cream);color:var(--ink);font-family:"Schibsted Grotesk",system-ui,sans-serif;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 ::selection{background:var(--amber);color:var(--green-2)}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
@@ -50,8 +50,8 @@ nav ul a:hover{color:var(--green)}nav ul a:hover::after{transform:scaleX(1);tran
 .pill i{position:relative;width:8px;height:8px;border-radius:50%;background:var(--amber)}
 .pill i::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--amber);animation:ping 2s infinite}
 @keyframes ping{to{transform:scale(2.8);opacity:0}}
-h1{font-family:Fraunces,serif;font-weight:600;font-size:clamp(2.8rem,6.4vw,4.9rem);line-height:1.02;letter-spacing:-.03em;color:var(--green);margin:1.4rem 0 1.3rem}
-h1 em{font-style:italic;font-weight:400;color:var(--green-3);position:relative;white-space:nowrap}
+h1{font-family:"Schibsted Grotesk",sans-serif;font-weight:600;font-size:clamp(2.8rem,6.4vw,4.9rem);line-height:1.02;letter-spacing:-.03em;color:var(--green);margin:1.4rem 0 1.3rem}
+h1 em{font-weight:400;color:var(--green-3);position:relative;white-space:nowrap}
 h1 em svg{position:absolute;left:-2%;bottom:-.14em;width:104%;height:.32em;overflow:visible}
 h1 em path{fill:none;stroke:var(--amber);stroke-width:6;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.2s .9s var(--ease) forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
@@ -72,9 +72,9 @@ h1 em path{fill:none;stroke:var(--amber);stroke-width:6;stroke-linecap:round;str
 .mock .bar span{margin-left:.7rem;flex:1;font-size:.72rem;color:var(--muted);background:#fff;padding:.2rem .8rem;border-radius:999px}
 .site{position:relative;background:linear-gradient(160deg,#20524a,#17443A 60%);color:#fff;padding:1.2rem 1.4rem 1.6rem;overflow:hidden}
 .site .top{position:relative;display:flex;justify-content:space-between;align-items:center;font-size:.62rem}
-.site .top b{font-family:Fraunces,serif;font-size:.95rem;font-weight:600}
+.site .top b{font-family:"Schibsted Grotesk",sans-serif;font-size:.95rem;font-weight:600}
 .site .top em{font-style:normal;display:flex;gap:.8rem;opacity:.8}
-.site h4{position:relative;font-family:Fraunces,serif;font-weight:600;font-size:1.55rem;line-height:1.1;margin:1.4rem 0 .6rem;max-width:11ch}
+.site h4{position:relative;font-family:"Schibsted Grotesk",sans-serif;font-weight:600;font-size:1.55rem;line-height:1.1;margin:1.4rem 0 .6rem;max-width:11ch}
 .site h4 i{color:var(--amber);font-weight:400}
 .site .ln{position:relative;height:6px;border-radius:3px;background:rgba(255,255,255,.25);width:55%;margin:.35rem 0}
 .site .ln.s{width:38%}
@@ -97,25 +97,25 @@ h1 em path{fill:none;stroke:var(--amber);stroke-width:6;stroke-linecap:round;str
 .marquee{border-block:1px solid var(--line);overflow:hidden;background:#fffdf8;padding:1.05rem 0}
 .marquee .track{display:flex;width:max-content;animation:slide 40s linear infinite}
 .marquee:hover .track{animation-play-state:paused}
-.marquee span{font-family:Fraunces,serif;font-size:1.35rem;color:var(--green);white-space:nowrap;display:flex;align-items:center;gap:2.4rem;padding-right:2.4rem}
+.marquee span{font-family:"Schibsted Grotesk",sans-serif;font-size:1.35rem;color:var(--green);white-space:nowrap;display:flex;align-items:center;gap:2.4rem;padding-right:2.4rem}
 .marquee span::after{content:"✦";color:var(--amber);font-size:.9rem}
 @keyframes slide{to{transform:translateX(-50%)}}
 
 section{max-width:1180px;margin:auto;padding:clamp(4rem,9vw,7rem) clamp(1rem,5vw,3rem)}
 .eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#b9761a}
 .eyebrow::before{content:"";width:22px;height:2px;background:var(--amber)}
-h2{font-family:Fraunces,serif;font-weight:600;font-size:clamp(2.1rem,4.6vw,3.3rem);line-height:1.06;color:var(--green);margin:.7rem 0 1rem;letter-spacing:-.02em;max-width:18ch}
-h2 em{font-style:italic;font-weight:400;color:var(--green-3)}
+h2{font-family:"Schibsted Grotesk",sans-serif;font-weight:600;font-size:clamp(2.1rem,4.6vw,3.3rem);line-height:1.06;color:var(--green);margin:.7rem 0 1rem;letter-spacing:-.02em;max-width:18ch}
+h2 em{font-weight:400;color:var(--green-3)}
 .sub{color:var(--muted);max-width:36rem;margin-bottom:3rem;font-size:1.05rem}
 
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;counter-reset:s}
 .step{position:relative;background:#fff;border:1px solid var(--line);border-radius:22px;padding:2.2rem 2rem 2rem;counter-increment:s;transition:transform .35s var(--ease),box-shadow .35s,border-color .35s;overflow:hidden}
-.step::before{content:"0" counter(s);position:relative;z-index:1;display:block;font-family:Fraunces,serif;font-style:italic;font-size:3.4rem;line-height:1;color:var(--amber);margin-bottom:1.2rem}
+.step::before{content:"0" counter(s);position:relative;z-index:1;display:block;font-family:"Schibsted Grotesk",sans-serif;font-size:3.4rem;line-height:1;color:var(--amber);margin-bottom:1.2rem}
 .step::after{content:"";position:absolute;right:-50px;top:-50px;width:150px;height:150px;border-radius:50%;background:var(--sand);opacity:0;transition:opacity .4s,transform .5s var(--ease);transform:scale(.6)}
 .step:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(23,68,58,.35);border-color:transparent}
 .step:hover::after{opacity:.9;transform:scale(1)}
 .step>*{position:relative;z-index:1}
-.step h3{font-family:Fraunces,serif;font-weight:600;font-size:1.4rem;color:var(--green);margin-bottom:.4rem}
+.step h3{font-family:"Schibsted Grotesk",sans-serif;font-weight:600;font-size:1.4rem;color:var(--green);margin-bottom:.4rem}
 .step p{color:var(--muted)}
 
 .dark{position:relative;background:var(--green);color:var(--cream);overflow:hidden}
@@ -130,11 +130,11 @@ h2 em{font-style:italic;font-weight:400;color:var(--green-3)}
 .plan:hover{transform:translateY(-6px);border-color:rgba(232,163,61,.6)}
 .plan.featured{background:var(--cream);color:var(--ink);border-color:transparent;box-shadow:0 40px 70px -30px rgba(0,0,0,.6)}
 .tag{position:absolute;top:-13px;right:1.8rem;background:var(--amber);color:var(--green-2);font-size:.75rem;font-weight:600;padding:.35rem .85rem;border-radius:999px}
-.plan h3{font-family:Fraunces,serif;font-weight:600;font-size:1.7rem}
+.plan h3{font-family:"Schibsted Grotesk",sans-serif;font-weight:600;font-size:1.7rem}
 .plan.featured h3{color:var(--green)}
 .plan .best{font-size:.92rem;opacity:.7;margin-bottom:1.6rem}
-.price{font-family:Fraunces,serif;font-size:3rem;font-weight:600;line-height:1;letter-spacing:-.02em}
-.price small{font-family:Inter,sans-serif;font-size:.95rem;font-weight:500;opacity:.65;letter-spacing:0}
+.price{font-family:"Schibsted Grotesk",sans-serif;font-size:3rem;font-weight:600;line-height:1;letter-spacing:-.02em}
+.price small{font-family:"Schibsted Grotesk",sans-serif;font-size:.95rem;font-weight:500;opacity:.65;letter-spacing:0}
 .price.mo{font-size:1.7rem;margin-top:.5rem}
 .plan hr{border:0;border-top:1px dashed currentColor;opacity:.2;margin:1.6rem 0}
 .plan ul{list-style:none;display:grid;gap:.7rem}
@@ -152,7 +152,7 @@ h2 em{font-style:italic;font-weight:400;color:var(--green-3)}
 .frame .bar i{width:10px;height:10px;border-radius:50%;background:#d7cbb2}
 .frame .bar span{margin-left:.7rem;font-size:.75rem;color:var(--muted);background:#fff;padding:.2rem .8rem;border-radius:999px}
 .emilia{aspect-ratio:16/10;background:radial-gradient(ellipse at 70% 30%,#b3462e,transparent 60%),linear-gradient(135deg,#3b1d14,#7a2e1c 55%,#c46a2c);display:grid;place-items:center;text-align:center;color:#fbefe0;padding:2rem}
-.emilia b{display:block;font-family:Fraunces,serif;font-style:italic;font-weight:400;font-size:clamp(2.8rem,6vw,4.2rem);line-height:1}
+.emilia b{display:block;font-family:"Schibsted Grotesk",sans-serif;font-weight:400;font-size:clamp(2.8rem,6vw,4.2rem);line-height:1}
 .emilia small{display:block;letter-spacing:.3em;text-transform:uppercase;font-size:.7rem;margin-top:.8rem;opacity:.8}
 .emilia .visit{margin-top:1.6rem;display:inline-flex;gap:.5rem;align-items:center;background:rgba(251,239,224,.15);border:1px solid rgba(251,239,224,.35);padding:.55rem 1.1rem;border-radius:999px;font-size:.85rem;font-weight:600;transition:background .3s}
 .frame:hover .visit{background:rgba(251,239,224,.3)}
@@ -163,14 +163,14 @@ h2 em{font-style:italic;font-weight:400;color:var(--green-3)}
 .team{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
 .person{position:relative;display:block;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:24px;padding:1.2rem 1.2rem 1.6rem;transition:transform .4s var(--ease),box-shadow .4s,border-color .4s}
 .person:hover{transform:translateY(-8px);box-shadow:0 34px 60px -34px rgba(23,68,58,.45);border-color:transparent}
-.face{position:relative;aspect-ratio:1/1;border-radius:18px;overflow:hidden;display:grid;place-items:center;font-family:Fraunces,serif;font-size:5.5rem;color:rgba(255,255,255,.92);background:var(--green);margin-bottom:1.3rem}
+.face{position:relative;aspect-ratio:1/1;border-radius:18px;overflow:hidden;display:grid;place-items:center;font-family:"Schibsted Grotesk",sans-serif;font-size:5.5rem;color:rgba(255,255,255,.92);background:var(--green);margin-bottom:1.3rem}
 .face::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.22))}
 .face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
 .person:hover .face img{transform:scale(1.06)}
 .face span{transition:transform .6s var(--ease)}
 .person:hover .face span{transform:scale(1.12) rotate(-4deg)}
 .person h3,.person p,.person .more{padding:0 .4rem}
-.person h3{font-family:Fraunces,serif;font-weight:600;font-size:1.45rem;color:var(--green);line-height:1.2}
+.person h3{font-family:"Schibsted Grotesk",sans-serif;font-weight:600;font-size:1.45rem;color:var(--green);line-height:1.2}
 .person p{color:var(--muted);font-size:.95rem}
 .person .more{display:inline-flex;align-items:center;gap:.4rem;margin-top:.9rem;font-size:.88rem;font-weight:600;color:var(--green)}
 .person .more svg{width:15px;height:15px;transition:transform .3s var(--ease)}
@@ -185,7 +185,7 @@ h2 em{font-style:italic;font-weight:400;color:var(--green-3)}
 .contact .pitch h2,.contact .pitch p{margin-left:0}
 .contact .pitch .ctas{justify-content:flex-start}
 form{background:var(--cream);color:var(--ink);border-radius:22px;padding:clamp(1.4rem,3.5vw,2.1rem);box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
-form h3{font-family:Fraunces,serif;font-weight:600;font-size:1.4rem;color:var(--green);margin-bottom:.25rem}
+form h3{font-family:"Schibsted Grotesk",sans-serif;font-weight:600;font-size:1.4rem;color:var(--green);margin-bottom:.25rem}
 form .hint{font-size:.9rem;color:var(--muted)!important;margin:0 0 1.2rem!important}
 .field{display:grid;gap:.3rem;margin-bottom:.85rem}
 .field label{font-size:.8rem;font-weight:600}
@@ -196,7 +196,7 @@ form .hint{font-size:.9rem;color:var(--muted)!important;margin:0 0 1.2rem!import
 .two{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
 form .btn{width:100%;justify-content:center;margin-top:.4rem;border:0;cursor:pointer;font-family:inherit}
 .done{display:none;text-align:center;padding:2rem 1rem}
-.done b{display:block;font-family:Fraunces,serif;font-size:1.5rem;color:var(--green);margin-bottom:.4rem}
+.done b{display:block;font-family:"Schibsted Grotesk",sans-serif;font-size:1.5rem;color:var(--green);margin-bottom:.4rem}
 .done p{color:var(--muted)!important;margin:0 auto!important}
 form.sent .fields{display:none}form.sent .done{display:block}
 .hp{position:absolute;left:-9999px}
@@ -206,7 +206,7 @@ form.sent .fields{display:none}form.sent .done{display:block}
 .contact h2{color:var(--cream);margin:.6rem auto 1rem;max-width:none}
 .contact h2 em{color:var(--amber)}
 .contact p{color:rgba(250,246,238,.75);max-width:34rem;margin:0 auto 2rem}
-.phone{font-family:Fraunces,serif;font-size:clamp(2.2rem,6vw,3.6rem);color:var(--cream);text-decoration:none;display:inline-block;margin-bottom:2rem;letter-spacing:-.01em;transition:color .3s}
+.phone{font-family:"Schibsted Grotesk",sans-serif;font-size:clamp(2.2rem,6vw,3.6rem);color:var(--cream);text-decoration:none;display:inline-block;margin-bottom:2rem;letter-spacing:-.01em;transition:color .3s}
 .phone:hover{color:var(--amber)}
 .contact .ctas{justify-content:center;margin-top:0}
 .contact .btn.alt{color:var(--cream);box-shadow:inset 0 0 0 1.5px rgba(250,246,238,.5)}
@@ -227,6 +227,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--green)}
 @media(max-width:960px){.hero,.work{grid-template-columns:1fr}.visual{max-width:560px;width:100%;margin:1rem auto 0}.chip.c1{left:-8px}.steps,.team,.plans{grid-template-columns:1fr}.team{max-width:420px}}
 @media(max-width:700px){nav ul{display:none}.phone-mock{width:96px;right:-6px}.chip.c2{right:8px}footer{justify-content:center;text-align:center}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal,.stagger>*{opacity:1;transform:none}h1 em path{stroke-dashoffset:0}}
+em,i{font-style:normal}
 </style>
 </head>
 <body>
