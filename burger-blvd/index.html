@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Burger Blvd · Redlands</title>
+<meta name="description" content="Smash burgers made hot and fresh to order on Orange Street in Redlands. Covered patio, game on the TVs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--mustard:#ffc21a;--ketchup:#e0301e;--char:#171412;--bun:#e8a45a;--paper:#fff6e6;--ink:#1f1b18}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Archivo,system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:inherit}
+.preview{background:var(--char);color:var(--mustard);font-size:.78rem;text-align:center;padding:.5rem 1rem;font-weight:600}
+nav{display:flex;justify-content:space-between;align-items:center;max-width:1200px;margin:auto;padding:1rem clamp(1rem,5vw,3rem)}
+.logo{font-family:Anton;font-size:1.9rem;text-transform:uppercase;letter-spacing:.02em;text-decoration:none;display:flex;align-items:center;gap:.5rem}
+.logo i{display:inline-block;background:var(--ketchup);color:var(--mustard);font-style:normal;padding:0 .45rem;transform:skew(-8deg)}
+nav ul{display:flex;gap:1.8rem;list-style:none;font-weight:800;text-transform:uppercase;font-size:.9rem}
+nav ul a{text-decoration:none} nav ul a:hover{color:var(--ketchup)}
+.btn{display:inline-block;font-family:Anton;text-transform:uppercase;letter-spacing:.06em;font-size:1.15rem;text-decoration:none;background:var(--ketchup);color:#fff;padding:.9rem 1.8rem;border:3px solid var(--char);box-shadow:5px 5px 0 var(--char);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--char)}
+.btn.y{background:var(--mustard);color:var(--char)}
+
+.hero{background:var(--mustard);border-block:4px solid var(--char);overflow:hidden}
+.hero .in{max-width:1200px;margin:auto;padding:clamp(2.5rem,6vw,4.5rem) clamp(1rem,5vw,3rem);display:grid;grid-template-columns:1.15fr 1fr;gap:2rem;align-items:center}
+h1{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:clamp(3.4rem,10vw,7.8rem);line-height:.9;letter-spacing:.01em}
+h1 .r{color:var(--ketchup);-webkit-text-stroke:3px var(--char);display:block}
+.lede{font-size:1.2rem;font-weight:600;max-width:30rem;margin:1.4rem 0 2rem}
+.ctas{display:flex;gap:1.2rem;flex-wrap:wrap}
+
+/* stacked burger */
+.stack{display:grid;justify-items:center;gap:0;transform:rotate(-6deg);animation:wobble 4s ease-in-out infinite}
+@keyframes wobble{50%{transform:rotate(-3deg) translateY(-8px)}}
+.stack>*{border:4px solid var(--char)}
+.top{width:300px;height:110px;border-radius:150px 150px 22px 22px;background:var(--bun);position:relative}
+.top::after{content:"";position:absolute;inset:18px 40px auto;height:40px;background:radial-gradient(circle,#fff4dc 3px,transparent 4px) 0 0/34px 18px}
+.lettuce{width:320px;height:22px;background:#64b545;border-radius:12px;margin-top:-6px;clip-path:polygon(0 0,100% 0,100% 60%,95% 100%,90% 60%,85% 100%,80% 60%,75% 100%,70% 60%,65% 100%,60% 60%,55% 100%,50% 60%,45% 100%,40% 60%,35% 100%,30% 60%,25% 100%,20% 60%,15% 100%,10% 60%,5% 100%,0 60%);border:0}
+.cheese{width:310px;height:22px;background:var(--mustard);margin-top:-4px;clip-path:polygon(0 0,100% 0,100% 40%,80% 40%,72% 100%,64% 40%,30% 40%,22% 100%,14% 40%,0 40%);border:0}
+.patty{width:300px;height:46px;border-radius:24px;background:#5a2f1a;margin-top:-6px}
+.patty.two{margin-top:-2px}
+.bottom{width:290px;height:46px;border-radius:12px 12px 40px 40px;background:var(--bun);margin-top:-2px}
+
+.ticker{background:var(--char);color:var(--mustard);overflow:hidden;white-space:nowrap;padding:.8rem 0;font-family:Anton;text-transform:uppercase;font-size:1.4rem;letter-spacing:.06em}
+.ticker div{display:inline-block;animation:tick 22s linear infinite}
+.ticker span{margin:0 1.4rem}.ticker span:nth-child(even){color:var(--ketchup)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+section{max-width:1200px;margin:auto;padding:clamp(3.5rem,8vw,6rem) clamp(1rem,5vw,3rem)}
+h2{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:clamp(2.6rem,6vw,4.4rem);line-height:.95;margin-bottom:2.4rem}
+h2 em{font-style:normal;color:var(--ketchup)}
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.item{background:#fff;border:4px solid var(--char);padding:1.8rem;box-shadow:8px 8px 0 var(--char);transition:transform .2s}
+.item:hover{transform:rotate(-1.5deg) translateY(-4px)}
+.item .tag{display:inline-block;background:var(--ketchup);color:#fff;font-weight:800;text-transform:uppercase;font-size:.75rem;padding:.25rem .6rem;margin-bottom:1rem}
+.item h3{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:1.9rem;line-height:1;margin-bottom:.5rem}
+.item p{font-weight:600;color:#55493f}
+.fine{margin-top:2rem;font-weight:600;color:#7a6c60}
+
+.patio{background:var(--ketchup);color:#fff;border-block:4px solid var(--char)}
+.patio section{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.patio h2{color:var(--mustard);-webkit-text-stroke:2px var(--char);margin-bottom:1rem}
+.patio p{font-size:1.15rem;font-weight:600}
+.tv{background:var(--char);border:6px solid #000;border-radius:14px;aspect-ratio:16/10;display:grid;place-items:center;position:relative;box-shadow:10px 10px 0 rgba(0,0,0,.35)}
+.tv::after{content:"";position:absolute;bottom:-26px;width:30%;height:20px;background:#000;border-radius:4px}
+.tv b{font-family:Anton;font-size:clamp(1.8rem,4vw,2.6rem);color:var(--mustard);text-transform:uppercase;animation:flick 2.5s steps(2) infinite}
+@keyframes flick{50%{opacity:.75}}
+
+.visit{display:grid;grid-template-columns:1fr 1.1fr;gap:3rem;align-items:center}
+.visit .row{border-bottom:3px solid var(--char);padding:1rem 0}
+.visit b{display:block;font-family:Anton;text-transform:uppercase;color:var(--ketchup);letter-spacing:.06em}
+.map{border:4px solid var(--char);box-shadow:8px 8px 0 var(--mustard);aspect-ratio:1.1}
+.map iframe{width:100%;height:100%;border:0}
+footer{background:var(--char);color:var(--mustard);text-align:center;padding:2rem 1rem;font-family:Anton;text-transform:uppercase;letter-spacing:.08em}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){nav ul{display:none}.hero .in,.patio section,.visit{grid-template-columns:1fr}.items{grid-template-columns:1fr}.stack{transform:scale(.8) rotate(-6deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="preview">Concept preview: a free website design made for Burger Blvd. Not yet the official site.</div>
+<nav>
+  <a class="logo" href="#">Burger <i>Blvd</i></a>
+  <ul><li><a href="#menu">Menu</a></li><li><a href="#patio">Patio</a></li><li><a href="#visit">Visit</a></li></ul>
+</nav>
+
+<header class="hero"><div class="in">
+  <div>
+    <h1>Smashed fresh.<span class="r">Stacked high.</span></h1>
+    <p class="lede">Big, made-to-order smash burgers, built exactly how you want them. Right here on Orange Street.</p>
+    <div class="ctas"><a class="btn" href="tel:+19094889330">Call (909) 488-9330</a><a class="btn y" href="https://www.ubereats.com/store/burger-blvds/ABSSJBc-X3mymxcJzogKjg" target="_blank" rel="noopener">Order delivery</a></div>
+  </div>
+  <div class="stack" aria-hidden="true"><div class="top"></div><div class="lettuce"></div><div class="cheese"></div><div class="patty"></div><div class="cheese"></div><div class="patty two"></div><div class="bottom"></div></div>
+</div></header>
+
+<div class="ticker" aria-hidden="true"><div><span>Double smash</span><span>Hot &amp; fresh</span><span>Made to order</span><span>Build your own</span><span>Orange St</span><span>Redlands</span><span>Double smash</span><span>Hot &amp; fresh</span><span>Made to order</span><span>Build your own</span><span>Orange St</span><span>Redlands</span></div></div>
+
+<section id="menu">
+  <h2 class="reveal">Get it <em>your way.</em></h2>
+  <div class="items">
+    <div class="item reveal"><span class="tag">Fan favorite</span><h3>Double Smash</h3><p>Two smashed patties, made hot and fresh to order. The one everyone talks about.</p></div>
+    <div class="item reveal"><span class="tag">Your call</span><h3>Build Your Own</h3><p>Stack it how you like it. Every burger is fully customizable.</p></div>
+    <div class="item reveal"><span class="tag">Go big</span><h3>Colossal Size</h3><p>Hungry? These burgers are built big, and they're worth every bite.</p></div>
+  </div>
+  <p class="fine reveal">Sample layout. The full menu with prices would go here.</p>
+</section>
+
+<div class="patio reveal" id="patio"><section>
+  <div><h2>Grab a seat. Catch the game.</h2><p>Kick back on our covered patio with the game on the TVs. Burgers taste better with a view of the score.</p></div>
+  <div class="tv" aria-hidden="true"><b>Game on</b></div>
+</section></div>
+
+<section id="visit" class="reveal">
+  <div class="visit">
+    <div>
+      <h2>Pull up.</h2>
+      <div class="row"><b>Address</b>1596 Orange St, Redlands, CA 92374</div>
+      <div class="row"><b>Phone</b><a href="tel:+19094889330">(909) 488-9330</a></div>
+      <div class="row"><b>Hours</b>Call or check Google for today's hours</div>
+    </div>
+    <div class="map"><iframe loading="lazy" title="Map to Burger Blvd" src="https://www.google.com/maps?q=1596+Orange+St,+Redlands,+CA+92374&output=embed"></iframe></div>
+  </div>
+</section>
+
+<footer>© Burger Blvd · Redlands, CA</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

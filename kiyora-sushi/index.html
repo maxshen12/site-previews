@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiyora Sushi · Redlands</title>
+<meta name="description" content="Fresh sushi, rolls and sets on Brookside Avenue in Redlands. Call ahead for takeout.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4efe6;--paper-2:#ebe3d4;--ink:#161514;--sumi:#2a2826;--red:#c8372d;--muted:#6f6a62;--line:#d6ccba}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;line-height:1.8;overflow-x:hidden}
+a{color:inherit}
+.preview{background:var(--ink);color:var(--paper);font-size:.78rem;text-align:center;padding:.5rem 1rem;letter-spacing:.04em}
+nav{display:flex;justify-content:space-between;align-items:center;max-width:1200px;margin:auto;padding:1.6rem clamp(1rem,5vw,3rem)}
+.logo{display:flex;align-items:center;gap:.8rem;text-decoration:none}
+.hanko{width:38px;height:38px;background:var(--red);color:var(--paper);display:grid;place-items:center;font-family:"Shippori Mincho";font-weight:700;font-size:1.1rem;border-radius:4px;transform:rotate(-4deg)}
+.logo b{font-family:"Shippori Mincho";font-weight:700;font-size:1.35rem;letter-spacing:.22em}
+nav ul{display:flex;gap:2.4rem;list-style:none;font-size:.85rem;letter-spacing:.2em}
+nav ul a{text-decoration:none;color:var(--muted)} nav ul a:hover{color:var(--red)}
+
+.hero{position:relative;max-width:1200px;margin:auto;padding:clamp(2rem,6vw,4rem) clamp(1rem,5vw,3rem) clamp(4rem,9vw,7rem);display:grid;grid-template-columns:auto 1fr 1fr;gap:3rem;align-items:center}
+.vert{writing-mode:vertical-rl;font-family:"Shippori Mincho";font-size:1.1rem;letter-spacing:.5em;color:var(--red);border-left:1px solid var(--line);padding-left:1rem}
+h1{font-family:"Shippori Mincho";font-weight:500;font-size:clamp(2.8rem,6.5vw,5rem);line-height:1.12;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--red)}
+.lede{color:var(--muted);margin:1.5rem 0 2.2rem;max-width:28rem}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;padding:1rem 2.2rem;letter-spacing:.2em;font-size:.82rem;transition:background .3s}
+.btn:hover{background:var(--red)}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);margin-left:.6rem}
+.btn.line:hover{background:var(--ink);color:var(--paper)}
+
+/* plate illustration */
+.plate{position:relative;aspect-ratio:1;max-width:460px;width:100%;justify-self:center}
+.plate .ring{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#fbf8f2 0 58%,var(--paper-2) 58% 60%,#fbf8f2 60% 68%,transparent 68.5%);box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
+.plate .enso{position:absolute;inset:-4%;animation:spin 40s linear infinite}
+.enso circle{fill:none;stroke:var(--sumi);stroke-width:5;stroke-linecap:round;stroke-dasharray:560 60;opacity:.85}
+@keyframes spin{to{transform:rotate(360deg)}}
+.piece{position:absolute;border-radius:40% 40% 34% 34%/60% 60% 30% 30%;width:30%;height:16%;background:#fffdf8;box-shadow:0 6px 0 #e6ddcc}
+.piece::after{content:"";position:absolute;left:-6%;right:-6%;top:-28%;height:62%;border-radius:50% 50% 40% 40%;background:repeating-linear-gradient(120deg,#ff8a5c 0 6px,#ffb28f 6px 10px)}
+.piece.p1{left:22%;top:34%;transform:rotate(-10deg)}
+.piece.p2{left:48%;top:40%;transform:rotate(8deg)}
+.piece.p3{left:34%;top:56%;transform:rotate(-2deg)}
+.piece.p3::after{background:repeating-linear-gradient(120deg,#d9342b 0 6px,#ef6155 6px 10px)}
+.maki{position:absolute;right:20%;top:22%;width:15%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#ff8a5c 0 26%,#fffdf8 26% 64%,#1f2a1f 64%)}
+.maki.m2{right:30%;top:62%;left:auto}
+
+section{max-width:1200px;margin:auto;padding:clamp(3.5rem,9vw,6.5rem) clamp(1rem,5vw,3rem)}
+.label{font-size:.75rem;letter-spacing:.4em;color:var(--red)}
+h2{font-family:"Shippori Mincho";font-weight:500;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.15;margin:.6rem 0 2.6rem}
+
+.menu{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
+.menu div{padding:2.2rem 2rem 2.4rem;border-right:1px solid var(--line);transition:background .4s}
+.menu div:last-child{border-right:0}
+.menu div:hover{background:var(--paper-2)}
+.menu .n{font-family:"Shippori Mincho";color:var(--red);font-size:1rem;letter-spacing:.2em}
+.menu h3{font-family:"Shippori Mincho";font-weight:700;font-size:1.7rem;margin:.6rem 0 .4rem}
+.menu p{color:var(--muted)}
+.menu ul{list-style:none;margin-top:1.2rem;border-top:1px dashed var(--line)}
+.menu li{padding:.6rem 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between}
+.menu li span{color:var(--muted);font-size:.85rem}
+.small{margin-top:1.4rem;color:var(--muted);font-size:.85rem}
+
+.band{background:var(--ink);color:var(--paper)}
+.band section{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.band h2{margin-bottom:1rem}
+.band p{color:#bdb6a9}
+.steps{list-style:none;counter-reset:s;display:grid;gap:1.2rem}
+.steps li{counter-increment:s;display:flex;gap:1.2rem;align-items:baseline;border-bottom:1px solid #3a3734;padding-bottom:1.2rem}
+.steps li::before{content:counter(s,cjk-ideographic);font-family:"Shippori Mincho";color:var(--red);font-size:1.6rem;min-width:2rem}
+
+.visit{display:grid;grid-template-columns:1fr 1.1fr;gap:3.5rem;align-items:center}
+dl div{padding:1.1rem 0;border-bottom:1px solid var(--line)}
+dt{font-size:.72rem;letter-spacing:.3em;color:var(--red)}
+dd{font-size:1.1rem}
+.map{aspect-ratio:1.1;overflow:hidden;border:1px solid var(--ink);padding:10px;background:#fff}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(.6) contrast(1.05)}
+footer{text-align:center;padding:2.5rem 1rem;color:var(--muted);font-size:.8rem;letter-spacing:.2em;border-top:1px solid var(--line)}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity 1s,transform 1s}.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){nav ul{display:none}.hero{grid-template-columns:1fr}.vert{display:none}.menu,.band section,.visit{grid-template-columns:1fr}.menu div{border-right:0;border-bottom:1px solid var(--line)}.btn.line{margin:.8rem 0 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="preview">Concept preview: a free website design made for Kiyora Sushi. Not yet the official site.</div>
+<nav>
+  <a class="logo" href="#"><span class="hanko">清</span><b>KIYORA</b></a>
+  <ul><li><a href="#menu">MENU</a></li><li><a href="#takeout">TAKEOUT</a></li><li><a href="#visit">VISIT</a></li></ul>
+</nav>
+
+<header class="hero">
+  <div class="vert" aria-hidden="true">寿司 · REDLANDS</div>
+  <div>
+    <h1>Fresh fish.<br>Simple, <em>done right.</em></h1>
+    <p class="lede">A neighborhood sushi spot on Brookside Avenue. Sets, rolls and appetizers made fresh, for lunch or to take home.</p>
+    <a class="btn" href="tel:+19097931600">CALL TO ORDER</a><a class="btn line" href="#menu">THE MENU</a>
+  </div>
+  <div class="plate" aria-hidden="true">
+    <div class="ring"></div>
+    <svg class="enso" viewBox="0 0 200 200"><circle cx="100" cy="100" r="92"/></svg>
+    <i class="piece p1"></i><i class="piece p2"></i><i class="piece p3"></i><i class="maki"></i><i class="maki m2"></i>
+  </div>
+</header>
+
+<section id="menu" class="reveal">
+  <div class="label">お品書き · MENU</div>
+  <h2>From the counter</h2>
+  <div class="menu">
+    <div><span class="n">一</span><h3>Sets</h3><p>A little of everything, the easy way to order.</p><ul><li>Kiyora Set <span>house favorite</span></li><li>More sets <span>in store</span></li></ul></div>
+    <div><span class="n">二</span><h3>Rolls</h3><p>Classic and specialty rolls, cut to order.</p><ul><li>Kiyora Roll <span>signature</span></li><li>More rolls <span>in store</span></li></ul></div>
+    <div><span class="n">三</span><h3>Appetizers</h3><p>Small plates to start or share.</p><ul><li>Seasonal picks <span>ask us</span></li></ul></div>
+  </div>
+  <p class="small">Sample layout. The full menu with prices would go here.</p>
+</section>
+
+<div class="band reveal" id="takeout"><section>
+  <div><div class="label">TAKEOUT</div><h2>Lunch in, dinner to go</h2><p>Seating is limited, so takeout is the easiest way to enjoy Kiyora at home. Call ahead and it'll be ready when you arrive.</p></div>
+  <ol class="steps"><li>Call (909) 793-1600 with your order</li><li>We make it fresh</li><li>Pick it up on Brookside Ave</li></ol>
+</section></div>
+
+<section id="visit" class="reveal">
+  <div class="visit">
+    <div>
+      <div class="label">VISIT</div><h2>Find us</h2>
+      <dl>
+        <div><dt>ADDRESS</dt><dd>1150 Brookside Ave, Unit H<br>Redlands, CA 92373</dd></div>
+        <div><dt>PHONE</dt><dd><a href="tel:+19097931600">(909) 793-1600</a></dd></div>
+        <div><dt>HOURS</dt><dd>Call or check Google for today's hours</dd></div>
+      </dl>
+    </div>
+    <div class="map"><iframe loading="lazy" title="Map to Kiyora Sushi" src="https://www.google.com/maps?q=1150+Brookside+Ave+Unit+H,+Redlands,+CA+92373&output=embed"></iframe></div>
+  </div>
+</section>
+
+<footer>© KIYORA SUSHI · REDLANDS, CA</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
