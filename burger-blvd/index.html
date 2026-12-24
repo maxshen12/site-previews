@@ -4,128 +4,274 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Burger Blvd · Redlands</title>
-<meta name="description" content="Smash burgers made hot and fresh to order on Orange Street in Redlands. Covered patio, game on the TVs.">
+<meta name="description" content="Best burgers on the boulevard. Made-to-order smash burgers on Orange Street in Redlands, with a covered patio and the game on.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&family=Yellowtail&family=Special+Elite&display=swap" rel="stylesheet">
 <style>
-:root{--mustard:#ffc21a;--ketchup:#e0301e;--char:#171412;--bun:#e8a45a;--paper:#fff6e6;--ink:#1f1b18}
+:root{
+  --board:#24211d;--board-2:#1b1915;--chalk:#ece4d4;--chalk-dim:rgba(236,228,212,.66);
+  --mustard:#d6a548;--ketchup:#9e3b2a;--paper:#efe5cf;--paper-ink:#221d18;--rule:#2b241d;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font-family:Archivo,system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+body{font-family:Archivo,system-ui,sans-serif;color:var(--chalk);background:var(--board);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.preview{background:var(--char);color:var(--mustard);font-size:.78rem;text-align:center;padding:.5rem 1rem;font-weight:600}
-nav{display:flex;justify-content:space-between;align-items:center;max-width:1200px;margin:auto;padding:1rem clamp(1rem,5vw,3rem)}
-.logo{font-family:Anton;font-size:1.9rem;text-transform:uppercase;letter-spacing:.02em;text-decoration:none;display:flex;align-items:center;gap:.5rem}
-.logo i{display:inline-block;background:var(--ketchup);color:var(--mustard);font-style:normal;padding:0 .45rem;transform:skew(-8deg)}
-nav ul{display:flex;gap:1.8rem;list-style:none;font-weight:800;text-transform:uppercase;font-size:.9rem}
-nav ul a{text-decoration:none} nav ul a:hover{color:var(--ketchup)}
-.btn{display:inline-block;font-family:Anton;text-transform:uppercase;letter-spacing:.06em;font-size:1.15rem;text-decoration:none;background:var(--ketchup);color:#fff;padding:.9rem 1.8rem;border:3px solid var(--char);box-shadow:5px 5px 0 var(--char);transition:transform .12s,box-shadow .12s}
-.btn:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--char)}
-.btn.y{background:var(--mustard);color:var(--char)}
+.preview{background:#000;color:var(--chalk-dim);font-size:.78rem;text-align:center;padding:.45rem 1rem}
 
-.hero{background:var(--mustard);border-block:4px solid var(--char);overflow:hidden}
-.hero .in{max-width:1200px;margin:auto;padding:clamp(2.5rem,6vw,4.5rem) clamp(1rem,5vw,3rem);display:grid;grid-template-columns:1.15fr 1fr;gap:2rem;align-items:center}
-h1{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:clamp(3.4rem,10vw,7.8rem);line-height:.9;letter-spacing:.01em}
-h1 .r{color:var(--ketchup);-webkit-text-stroke:3px var(--char);display:block}
-.lede{font-size:1.2rem;font-weight:600;max-width:30rem;margin:1.4rem 0 2rem}
-.ctas{display:flex;gap:1.2rem;flex-wrap:wrap}
+/* chalkboard texture */
+.chalkboard{background:
+  radial-gradient(ellipse at 15% 20%,rgba(255,255,255,.055),transparent 45%),
+  radial-gradient(ellipse at 85% 75%,rgba(255,255,255,.045),transparent 45%),
+  radial-gradient(ellipse at 60% 10%,rgba(255,255,255,.03),transparent 40%),
+  var(--board)}
+.wrap{max-width:1180px;margin:auto;padding-inline:clamp(1.2rem,5vw,3rem)}
 
-/* stacked burger */
-.stack{display:grid;justify-items:center;gap:0;transform:rotate(-6deg);animation:wobble 4s ease-in-out infinite}
-@keyframes wobble{50%{transform:rotate(-3deg) translateY(-8px)}}
-.stack>*{border:4px solid var(--char)}
-.top{width:300px;height:110px;border-radius:150px 150px 22px 22px;background:var(--bun);position:relative}
-.top::after{content:"";position:absolute;inset:18px 40px auto;height:40px;background:radial-gradient(circle,#fff4dc 3px,transparent 4px) 0 0/34px 18px}
-.lettuce{width:320px;height:22px;background:#64b545;border-radius:12px;margin-top:-6px;clip-path:polygon(0 0,100% 0,100% 60%,95% 100%,90% 60%,85% 100%,80% 60%,75% 100%,70% 60%,65% 100%,60% 60%,55% 100%,50% 60%,45% 100%,40% 60%,35% 100%,30% 60%,25% 100%,20% 60%,15% 100%,10% 60%,5% 100%,0 60%);border:0}
-.cheese{width:310px;height:22px;background:var(--mustard);margin-top:-4px;clip-path:polygon(0 0,100% 0,100% 40%,80% 40%,72% 100%,64% 40%,30% 40%,22% 100%,14% 40%,0 40%);border:0}
-.patty{width:300px;height:46px;border-radius:24px;background:#5a2f1a;margin-top:-6px}
-.patty.two{margin-top:-2px}
-.bottom{width:290px;height:46px;border-radius:12px 12px 40px 40px;background:var(--bun);margin-top:-2px}
+/* logo like their sign: BURGER (o) BLVD */
+.logo{display:inline-flex;align-items:center;gap:.28em;text-decoration:none;font-family:Anton,Impact,sans-serif;font-size:1.7rem;letter-spacing:.02em;color:var(--chalk);line-height:1}
+.logo i{width:.78em;height:.78em;border-radius:50%;border:.14em solid var(--chalk);display:inline-block;position:relative}
+.logo i::after{content:"";position:absolute;inset:.13em;border-radius:50%;background:var(--chalk)}
 
-.ticker{background:var(--char);color:var(--mustard);overflow:hidden;white-space:nowrap;padding:.8rem 0;font-family:Anton;text-transform:uppercase;font-size:1.4rem;letter-spacing:.06em}
-.ticker div{display:inline-block;animation:tick 22s linear infinite}
-.ticker span{margin:0 1.4rem}.ticker span:nth-child(even){color:var(--ketchup)}
+nav{border-bottom:1px solid rgba(239,234,223,.1)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:1.1rem}
+nav ul{display:flex;gap:2.2rem;list-style:none;font-family:Anton,sans-serif;font-size:1rem;letter-spacing:.08em;text-transform:uppercase}
+nav ul a{text-decoration:none;color:var(--chalk-dim);transition:color .2s}
+nav ul a:hover{color:var(--mustard)}
+
+.btn{display:inline-block;text-decoration:none;font-family:Anton,sans-serif;font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;padding:.9rem 1.6rem;background:var(--mustard);color:var(--board);border:2px solid var(--mustard);transition:background .2s,color .2s,transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.line{background:transparent;color:var(--chalk);border-color:var(--chalk)}
+.btn.line:hover{background:var(--chalk);color:var(--board)}
+.btn.red{background:var(--ketchup);border-color:var(--ketchup);color:var(--chalk)}
+.btn.sm{padding:.55rem 1rem;font-size:.95rem}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(2rem,5vw,4rem);align-items:center;padding-block:clamp(3rem,7vw,5.5rem) clamp(3.5rem,8vw,6rem)}
+.script{font-family:Yellowtail,cursive;color:var(--mustard);font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.1;transform:rotate(-3deg);display:inline-block;text-shadow:0 0 1px rgba(233,185,73,.6)}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(3.2rem,6.4vw,5rem);line-height:.95;text-transform:uppercase;letter-spacing:.005em;margin:.9rem 0 1.2rem;text-shadow:0 0 1px rgba(239,234,223,.5)}
+h1 span{display:block;color:transparent;-webkit-text-stroke:2px var(--chalk)}
+.lede{color:var(--chalk-dim);font-size:1.12rem;max-width:30rem}
+.ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2rem}
+.est{margin-top:2.2rem;display:flex;gap:1.2rem;align-items:center;font-family:"Special Elite",monospace;font-size:.9rem;color:var(--chalk-dim);letter-spacing:.06em}
+.est::before{content:"";width:40px;height:1px;background:var(--chalk-dim)}
+
+/* chalk drawing */
+.drawing{position:relative}
+.drawing svg{width:100%;height:auto;display:block;overflow:visible}
+.ch{fill:none;stroke-linecap:round;stroke-linejoin:round;filter:url(#chalky)}
+.draw{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.2s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.lbl{font-family:Yellowtail,cursive;font-size:23px;fill:var(--chalk)}
+.lbl.y{fill:var(--mustard)}
+.lbl.big{font-size:34px;fill:var(--mustard)}
+.fadein{opacity:0;animation:fade .8s 1.6s forwards}
+@keyframes fade{to{opacity:1}}
+
+/* ticker like an old marquee */
+.ticker{background:var(--ketchup);overflow:hidden;border-block:3px double rgba(239,234,223,.6)}
+.ticker div{display:flex;width:max-content;animation:tick 34s linear infinite}
+.ticker span{font-family:Anton,sans-serif;font-size:1.3rem;letter-spacing:.08em;text-transform:uppercase;padding:.7rem 1.3rem;white-space:nowrap;color:var(--chalk)}
+.ticker span::after{content:"★";margin-left:2.6rem;color:var(--mustard)}
 @keyframes tick{to{transform:translateX(-50%)}}
 
-section{max-width:1200px;margin:auto;padding:clamp(3.5rem,8vw,6rem) clamp(1rem,5vw,3rem)}
-h2{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:clamp(2.6rem,6vw,4.4rem);line-height:.95;margin-bottom:2.4rem}
-h2 em{font-style:normal;color:var(--ketchup)}
-.items{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
-.item{background:#fff;border:4px solid var(--char);padding:1.8rem;box-shadow:8px 8px 0 var(--char);transition:transform .2s}
-.item:hover{transform:rotate(-1.5deg) translateY(-4px)}
-.item .tag{display:inline-block;background:var(--ketchup);color:#fff;font-weight:800;text-transform:uppercase;font-size:.75rem;padding:.25rem .6rem;margin-bottom:1rem}
-.item h3{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:1.9rem;line-height:1;margin-bottom:.5rem}
-.item p{font-weight:600;color:#55493f}
-.fine{margin-top:2rem;font-weight:600;color:#7a6c60}
+section{padding-block:clamp(4.5rem,9vw,7rem)}
+h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(2.6rem,6vw,4.4rem);line-height:.98;text-transform:uppercase}
+h2 .script{display:block;font-size:.62em;text-transform:none;margin-bottom:.2rem}
 
-.patio{background:var(--ketchup);color:#fff;border-block:4px solid var(--char)}
-.patio section{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
-.patio h2{color:var(--mustard);-webkit-text-stroke:2px var(--char);margin-bottom:1rem}
-.patio p{font-size:1.15rem;font-weight:600}
-.tv{background:var(--char);border:6px solid #000;border-radius:14px;aspect-ratio:16/10;display:grid;place-items:center;position:relative;box-shadow:10px 10px 0 rgba(0,0,0,.35)}
-.tv::after{content:"";position:absolute;bottom:-26px;width:30%;height:20px;background:#000;border-radius:4px}
-.tv b{font-family:Anton;font-size:clamp(1.8rem,4vw,2.6rem);color:var(--mustard);text-transform:uppercase;animation:flick 2.5s steps(2) infinite}
-@keyframes flick{50%{opacity:.75}}
+/* menu: old diner menu card */
+.menu-bg{background:#121312}
+.card{position:relative;background:
+  radial-gradient(ellipse at 20% 10%,rgba(255,255,255,.4),transparent 50%),
+  radial-gradient(ellipse at 90% 90%,rgba(120,90,50,.12),transparent 50%),
+  var(--paper);
+  color:var(--paper-ink);padding:clamp(1.8rem,5vw,3.6rem);box-shadow:0 40px 70px -30px rgba(0,0,0,.8);outline:2px solid var(--rule);outline-offset:-14px}
+.card::before{content:"";position:absolute;inset:20px;border:1px solid rgba(43,36,29,.5);pointer-events:none}
+.card .top{text-align:center;margin-bottom:2.4rem}
+.card .top small{display:block;font-family:"Special Elite",monospace;letter-spacing:.3em;font-size:.8rem;color:#6a5b49}
+.card h2{color:var(--paper-ink);margin:.4rem 0}
+.card h2 .script{color:var(--ketchup)}
+.stars{color:var(--ketchup);letter-spacing:.6em;font-size:.8rem}
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.item{padding:1.4rem 1.6rem 1.6rem;border-left:1px dashed rgba(43,36,29,.4)}
+.item:first-child{border-left:0}
+.item .no{font-family:"Special Elite",monospace;font-size:.85rem;color:#7a6a55;letter-spacing:.1em}
+.item h3{font-family:Anton,sans-serif;font-weight:400;font-size:2rem;text-transform:uppercase;line-height:1.05;margin:.3rem 0 .2rem}
+.item .tag{font-family:Yellowtail,cursive;color:var(--ketchup);font-size:1.45rem;display:block;margin-bottom:.5rem}
+.item p{color:#4a4036;font-size:.98rem}
+.fine{text-align:center;margin-top:2rem;font-family:"Special Elite",monospace;font-size:.82rem;color:#6a5b49}
 
-.visit{display:grid;grid-template-columns:1fr 1.1fr;gap:3rem;align-items:center}
-.visit .row{border-bottom:3px solid var(--char);padding:1rem 0}
-.visit b{display:block;font-family:Anton;text-transform:uppercase;color:var(--ketchup);letter-spacing:.06em}
-.map{border:4px solid var(--char);box-shadow:8px 8px 0 var(--mustard);aspect-ratio:1.1}
-.map iframe{width:100%;height:100%;border:0}
-footer{background:var(--char);color:var(--mustard);text-align:center;padding:2rem 1rem;font-family:Anton;text-transform:uppercase;letter-spacing:.08em}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
-@media(max-width:900px){nav ul{display:none}.hero .in,.patio section,.visit{grid-template-columns:1fr}.items{grid-template-columns:1fr}.stack{transform:scale(.8) rotate(-6deg)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+/* patio */
+.patio .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.patio p{color:var(--chalk-dim);font-size:1.1rem;max-width:30rem;margin-top:1.2rem}
+.tv{position:relative;max-width:420px;width:100%;margin-inline:auto;background:#3a2a1e;border-radius:26px;padding:24px 90px 24px 24px;box-shadow:inset 0 0 0 3px #4d3828,0 30px 60px -30px rgba(0,0,0,.8)}
+.tv .screen{aspect-ratio:4/3;border-radius:40px/30px;background:radial-gradient(ellipse at 50% 40%,#3d4a3e,#151b16 75%);display:grid;place-items:center;box-shadow:inset 0 0 30px rgba(0,0,0,.8);overflow:hidden;position:relative}
+.tv .screen::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 2px,transparent 2px 4px);animation:scan 6s linear infinite}
+@keyframes scan{to{background-position:0 40px}}
+.tv b{font-family:Anton,sans-serif;font-size:2.4rem;letter-spacing:.06em;color:var(--mustard);text-shadow:0 0 18px rgba(233,185,73,.55);animation:flick 4s infinite}
+@keyframes flick{0%,96%,100%{opacity:1}97%{opacity:.6}98%{opacity:1}99%{opacity:.7}}
+.tv .knobs{position:absolute;right:26px;top:34px;display:grid;gap:18px}
+.tv .knobs i{width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#d8c7a8,#8c7656);box-shadow:0 3px 0 #23180f}
+.tv .knobs em{width:36px;height:60px;background:repeating-linear-gradient(0deg,#23180f 0 3px,transparent 3px 7px);display:block}
+.tv .legs{position:absolute;left:18%;right:18%;bottom:-26px;display:flex;justify-content:space-between}
+.tv .legs i{width:8px;height:28px;background:#23180f;transform:skewX(12deg)}
+.tv .legs i:last-child{transform:skewX(-12deg)}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.row{padding:1.1rem 0;border-bottom:1px dashed rgba(239,234,223,.25)}
+.row:first-of-type{border-top:1px dashed rgba(239,234,223,.25);margin-top:1.6rem}
+.row b{display:block;font-family:Anton,sans-serif;font-weight:400;letter-spacing:.1em;text-transform:uppercase;color:var(--mustard);font-size:.95rem}
+.row a{text-decoration:none}
+.map{border:2px solid rgba(239,234,223,.5);padding:8px;aspect-ratio:1.15}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(1) invert(.88) contrast(.9) sepia(.2)}
+
+footer{text-align:center;padding:2.6rem 1rem 3rem;border-top:1px solid rgba(239,234,223,.1);color:var(--chalk-dim);font-size:.9rem}
+footer .script{display:block;margin:.6rem auto 0;font-size:1.6rem}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+  nav ul{display:none}
+  .hero .wrap,.patio .wrap,.visit{grid-template-columns:1fr}
+  .items{grid-template-columns:1fr}
+  .item{border-left:0;border-top:1px dashed rgba(43,36,29,.4)}
+  .item:first-child{border-top:0}
+  .drawing{max-width:520px;margin-inline:auto;width:100%}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.draw{stroke-dashoffset:0}.fadein{opacity:1}}
+
+/* calm + cozy: no draw-on, no ticker scroll, no flicker; warm light and wood trim */
+.draw{stroke-dashoffset:0;animation:none}
+.fadein{opacity:1;animation:none}
+.ticker div{animation:none;justify-content:center;width:auto;flex-wrap:wrap}
+.ticker span:nth-child(n+6){display:none}
+.ticker{background:#7d3324;border-block:0;box-shadow:inset 0 3px 0 #5f2519,inset 0 -3px 0 #5f2519}
+.tv b{animation:none;text-shadow:0 0 10px rgba(214,165,72,.35)}
+.tv .screen::after{animation:none}
+.btn:hover{transform:none}
+.chalkboard{background:
+  radial-gradient(ellipse 60% 50% at 50% 0%,rgba(255,196,120,.10),transparent 70%),
+  radial-gradient(ellipse at 15% 25%,rgba(255,255,255,.04),transparent 45%),
+  radial-gradient(ellipse at 85% 75%,rgba(255,255,255,.035),transparent 45%),
+  var(--board)}
+.wood{height:18px;background:
+  repeating-linear-gradient(90deg,rgba(0,0,0,.18) 0 2px,transparent 2px 180px),
+  linear-gradient(180deg,#7a5232,#5c3c24 60%,#4a301c)}
+.hero .wrap{position:relative}
+.hero .drawing{background:rgba(0,0,0,.12);border:10px solid #5c3c24;box-shadow:inset 0 0 0 2px #7a5232,inset 0 0 40px rgba(0,0,0,.5),0 30px 60px -30px rgba(0,0,0,.7);padding:1.2rem 1rem .6rem}
+h1 span{-webkit-text-stroke:1.5px var(--chalk)}
+.menu-bg{background:#1b1915}
+.card{background:radial-gradient(ellipse at 20% 10%,rgba(255,255,255,.25),transparent 50%),#e8dcc0}
+body{background:var(--board)}
+.map iframe{filter:grayscale(1) invert(.86) contrast(.85) sepia(.35)}
 </style>
 </head>
 <body>
 <div class="preview">Concept preview: a free website design made for Burger Blvd. Not yet the official site.</div>
-<nav>
-  <a class="logo" href="#">Burger <i>Blvd</i></a>
-  <ul><li><a href="#menu">Menu</a></li><li><a href="#patio">Patio</a></li><li><a href="#visit">Visit</a></li></ul>
-</nav>
 
-<header class="hero"><div class="in">
+<div class="chalkboard">
+<nav><div class="wrap">
+  <a class="logo" href="#" aria-label="Burger Blvd">BURGER<i></i>BLVD</a>
+  <ul><li><a href="#menu">Menu</a></li><li><a href="#patio">Patio</a></li><li><a href="#visit">Visit</a></li></ul>
+  <a class="btn sm" href="tel:+19094889330">Call</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
   <div>
-    <h1>Smashed fresh.<span class="r">Stacked high.</span></h1>
+    <span class="script">Best Burgers on the Boulevard</span>
+    <h1>Smashed fresh. <span>Stacked high.</span></h1>
     <p class="lede">Big, made-to-order smash burgers, built exactly how you want them. Right here on Orange Street.</p>
-    <div class="ctas"><a class="btn" href="tel:+19094889330">Call (909) 488-9330</a><a class="btn y" href="https://www.ubereats.com/store/burger-blvds/ABSSJBc-X3mymxcJzogKjg" target="_blank" rel="noopener">Order delivery</a></div>
+    <div class="ctas"><a class="btn" href="tel:+19094889330">Call (909) 488-9330</a><a class="btn line" href="https://www.ubereats.com/store/burger-blvds/ABSSJBc-X3mymxcJzogKjg" target="_blank" rel="noopener">Order delivery</a></div>
+    <div class="est">1596 ORANGE ST · REDLANDS, CA</div>
   </div>
-  <div class="stack" aria-hidden="true"><div class="top"></div><div class="lettuce"></div><div class="cheese"></div><div class="patty"></div><div class="cheese"></div><div class="patty two"></div><div class="bottom"></div></div>
+
+  <div class="drawing" aria-hidden="true">
+    <svg viewBox="0 0 520 440">
+      <defs>
+        <filter id="chalky" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="4" result="n"/>
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" result="d"/>
+        </filter>
+      </defs>
+      <!-- top bun -->
+      <path class="ch draw" stroke="#e9b949" stroke-width="5" d="M130 190 C 130 95, 390 95, 390 190 Z"/>
+      <g class="ch fadein" stroke="#efeadf" stroke-width="4">
+        <path d="M200 135 l10 -4"/><path d="M240 120 l10 2"/><path d="M285 128 l9 5"/><path d="M325 150 l8 4"/><path d="M175 160 l9 -5"/><path d="M262 150 l10 0"/><path d="M220 160 l9 3"/><path d="M305 172 l9 -2"/>
+      </g>
+      <!-- lettuce -->
+      <path class="ch draw" stroke="#8fc26a" stroke-width="5" style="animation-delay:.25s" d="M118 202 q14 14 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0"/>
+      <!-- tomato -->
+      <path class="ch draw" stroke="#d9574a" stroke-width="5" style="animation-delay:.4s" d="M128 218 H392 Q402 228 392 236 H128 Q118 228 128 218 Z"/>
+      <!-- cheese -->
+      <path class="ch draw" stroke="#f2cf5b" stroke-width="5" style="animation-delay:.55s" d="M122 244 H398 L384 258 L366 252 L352 272 L336 254 L300 256 L284 270 L266 255 L220 256 L204 272 L190 256 L150 258 L138 268 L130 256 Z"/>
+      <!-- patty -->
+      <path class="ch draw" stroke="#c48a5c" stroke-width="5" style="animation-delay:.7s" d="M140 262 H380 Q404 262 404 284 Q404 306 380 306 H140 Q116 306 116 284 Q116 262 140 262 Z"/>
+      <g class="ch fadein" stroke="#c48a5c" stroke-width="3"><path d="M160 280 q8 -6 16 0"/><path d="M210 290 q8 -6 16 0"/><path d="M270 278 q8 -6 16 0"/><path d="M330 290 q8 -6 16 0"/></g>
+      <!-- bottom bun -->
+      <path class="ch draw" stroke="#e9b949" stroke-width="5" style="animation-delay:.85s" d="M126 318 H394 Q394 356 356 356 H164 Q126 356 126 318 Z"/>
+
+      <!-- labels + arrows, like the toppings drawn on their wall -->
+      <g class="fadein">
+        <text class="lbl y" x="16" y="120">Brioche buns</text>
+        <path class="ch" stroke="#efeadf" stroke-width="2.5" d="M96 128 q30 20 52 36 m-10 -1 l10 1 l-4 -9"/>
+        <text class="lbl" x="420" y="196">Lettuce</text>
+        <path class="ch" stroke="#efeadf" stroke-width="2.5" d="M418 190 q-18 2 -30 10 m4 -9 l-4 9 l10 0"/>
+        <text class="lbl" x="6" y="232">Tomatoes</text>
+        <path class="ch" stroke="#efeadf" stroke-width="2.5" d="M98 226 q14 -2 24 0 m-8 -6 l8 6 l-8 5"/>
+        <text class="lbl y" x="424" y="262">Cheese</text>
+        <path class="ch" stroke="#efeadf" stroke-width="2.5" d="M420 256 q-12 -2 -22 0 m8 -6 l-8 6 l8 5"/>
+        <text class="lbl" x="18" y="300">Onions</text>
+        <text class="lbl" x="22" y="330">&amp; pickles</text>
+        <path class="ch" stroke="#efeadf" stroke-width="2.5" d="M92 312 q12 -6 22 -14 m-9 0 l9 0 l-1 9"/>
+        <text class="lbl big" x="150" y="412">Yummy for every tummy!</text>
+      </g>
+    </svg>
+  </div>
 </div></header>
+</div>
+<div class="wood" aria-hidden="true"></div>
 
 <div class="ticker" aria-hidden="true"><div><span>Double smash</span><span>Hot &amp; fresh</span><span>Made to order</span><span>Build your own</span><span>Orange St</span><span>Redlands</span><span>Double smash</span><span>Hot &amp; fresh</span><span>Made to order</span><span>Build your own</span><span>Orange St</span><span>Redlands</span></div></div>
 
-<section id="menu">
-  <h2 class="reveal">Get it <em>your way.</em></h2>
-  <div class="items">
-    <div class="item reveal"><span class="tag">Fan favorite</span><h3>Double Smash</h3><p>Two smashed patties, made hot and fresh to order. The one everyone talks about.</p></div>
-    <div class="item reveal"><span class="tag">Your call</span><h3>Build Your Own</h3><p>Stack it how you like it. Every burger is fully customizable.</p></div>
-    <div class="item reveal"><span class="tag">Go big</span><h3>Colossal Size</h3><p>Hungry? These burgers are built big, and they're worth every bite.</p></div>
+<div class="menu-bg" id="menu"><section class="wrap">
+  <div class="card reveal">
+    <div class="top">
+      <small>BURGER BLVD · ORANGE STREET</small>
+      <h2><span class="script">the menu</span>Get it your way.</h2>
+      <div class="stars">★ ★ ★</div>
+    </div>
+    <div class="items">
+      <div class="item"><span class="no">NO. 1</span><h3>Double Smash</h3><span class="tag">Fan favorite</span><p>Two smashed patties, made hot and fresh to order. The one everyone talks about.</p></div>
+      <div class="item"><span class="no">NO. 2</span><h3>Build Your Own</h3><span class="tag">Your call</span><p>Stack it how you like it. Every burger is fully customizable.</p></div>
+      <div class="item"><span class="no">NO. 3</span><h3>Colossal Size</h3><span class="tag">Go big</span><p>Hungry? These burgers are built big, and they're worth every bite.</p></div>
+    </div>
+    <p class="fine">Sample layout. The full menu with prices would go here.</p>
   </div>
-  <p class="fine reveal">Sample layout. The full menu with prices would go here.</p>
-</section>
-
-<div class="patio reveal" id="patio"><section>
-  <div><h2>Grab a seat. Catch the game.</h2><p>Kick back on our covered patio with the game on the TVs. Burgers taste better with a view of the score.</p></div>
-  <div class="tv" aria-hidden="true"><b>Game on</b></div>
 </section></div>
 
-<section id="visit" class="reveal">
+<div class="wood" aria-hidden="true"></div>
+<div class="chalkboard patio" id="patio"><section class="wrap">
+  <div class="reveal"><h2><span class="script">out back</span>Grab a seat. Catch the game.</h2><p>Kick back on our covered patio with the game on the TVs. Burgers taste better with a view of the score.</p></div>
+  <div class="tv reveal" aria-hidden="true"><div class="screen"><b>GAME ON</b></div><div class="knobs"><i></i><i></i><em></em></div><div class="legs"><i></i><i></i></div></div>
+</section></div>
+
+<section id="visit" class="wrap">
   <div class="visit">
-    <div>
-      <h2>Pull up.</h2>
+    <div class="reveal">
+      <h2><span class="script">come hungry</span>Pull up.</h2>
       <div class="row"><b>Address</b>1596 Orange St, Redlands, CA 92374</div>
       <div class="row"><b>Phone</b><a href="tel:+19094889330">(909) 488-9330</a></div>
       <div class="row"><b>Hours</b>Call or check Google for today's hours</div>
     </div>
-    <div class="map"><iframe loading="lazy" title="Map to Burger Blvd" src="https://www.google.com/maps?q=1596+Orange+St,+Redlands,+CA+92374&output=embed"></iframe></div>
+    <div class="map reveal"><iframe loading="lazy" title="Map to Burger Blvd" src="https://www.google.com/maps?q=1596+Orange+St,+Redlands,+CA+92374&output=embed"></iframe></div>
   </div>
 </section>
 
-<footer>© Burger Blvd · Redlands, CA</footer>
+<footer><a class="logo" href="#">BURGER<i></i>BLVD</a><span class="script">Best Burgers on the Boulevard</span></footer>
 <script>
-const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
 </body>
