@@ -31,7 +31,7 @@ body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opa
 .stamp{display:inline-grid;place-items:center;width:40px;height:40px;background:var(--red);color:var(--slip);font-size:15px;line-height:1;text-align:center}
 .stamp small{display:block;font-family:"DM Mono";font-size:7px;letter-spacing:.08em;margin-bottom:2px}
 
-nav.row{grid-template-columns:auto repeat(4,1fr) auto;position:sticky;top:0;z-index:20;background:var(--paper)}
+nav.row{grid-template-columns:auto repeat(3,1fr) auto;position:sticky;top:0;z-index:20;background:var(--paper)}
 nav a.cell{display:flex;align-items:center;gap:.7rem;font-size:12px;transition:background .15s,color .15s}
 nav a.cell:hover{background:var(--ink);color:var(--paper)}
 nav .brand{padding-block:.6rem}
@@ -137,10 +137,9 @@ footer .barcode{width:160px;height:28px;margin:0}
 
 <nav class="row">
   <a class="cell brand" href="#"><span class="stamp jp"><span><small>hoji</small>茶馆</span></span><b>hoji</b></a>
-  <a class="cell" href="#menu">01 menu</a>
-  <a class="cell" href="#room">02 the room</a>
-  <a class="cell" href="#run">03 jogdawgs</a>
-  <a class="cell" href="#visit">04 visit</a>
+  <a class="cell" href="#menu">menu</a>
+  <a class="cell" href="#room">photos</a>
+  <a class="cell" href="#visit">visit</a>
   <a class="cell go" href="https://hojiredlands.square.site/s/order" target="_blank" rel="noopener">order ahead →</a>
 </nav>
 
@@ -148,22 +147,12 @@ footer .barcode{width:160px;height:28px;margin:0}
   <div class="cell slip">
     <div class="soft up" style="font-size:11px">hoji tea room <span class="jp">茶馆</span> &nbsp;/&nbsp; 721 nevada st ste 406 &nbsp;/&nbsp; redlands ca</div>
     <h1>honestly, we just want <span>good tea</span> around here.</h1>
-    <div>
-      <hr class="dash">
-      <div class="lines">
-        <div><span>roasted hojicha</span><i></i><span>kyoto, jp</span></div>
-        <div><span>black milk teas</span><i></i><span>assam · nilgiri</span></div>
-        <div><span>boba</span><i></i><span>made by hand</span></div>
-        <div><span>open</span><i></i><span>daily 10:00–20:00</span></div>
-        <div><span>google</span><i></i><span>4.9 ★ (182)</span></div>
-      </div>
-      <hr class="dash">
-    </div>
-    <div class="btns"><a href="https://hojiredlands.square.site/s/order" target="_blank" rel="noopener">order ahead</a><a href="#menu">see the menu</a></div>
+    <div class="soft" style="font-size:12px">tea &amp; handmade boba<br>daily 10–8</div>
+    <div class="btns"><a href="https://hojiredlands.square.site/s/order" target="_blank" rel="noopener">order ahead</a></div>
   </div>
   <div class="cell shot">
     <div class="im"><img src="img/iced-hojicha.jpg" alt="An iced tea on a white stand next to a fern"></div>
-    <div class="capt"><span>img_001.jpg</span><span>iced, by the fern</span></div>
+    <div class="capt"><span>001</span><span>hojicha</span></div>
   </div>
 </header>
 
@@ -193,54 +182,31 @@ footer .barcode{width:160px;height:28px;margin:0}
       <div class="it"><div class="l"><b>stroberi milk</b><i></i><span>6.00</span></div><p>yes it tastes like strawberry milk.</p></div>
       <div class="it"><div class="l"><b>sweet milk</b><i></i><span>3.50</span></div><p>the "kids drink." sweetened oat milk.</p></div>
       <hr class="dash" style="margin-top:1rem">
-      <div class="total">PICK YOUR SWEETNESS<br>+ HANDMADE BOBA<br><span class="soft">starting prices · from hoji's online menu</span></div>
       <div class="barcode"></div>
-      <div class="total soft">THANK YOU · COME AGAIN</div>
     </div>
   </div>
   <div class="cell right">
-    <div class="bar"><span>preview.jpg</span><span id="vname">hover a drink</span></div>
+    <div class="bar"><span>preview.jpg</span><span id="vname"></span></div>
     <div class="view"><img id="vimg" src="img/strawberry-matcha.jpg" alt="Drink preview"></div>
-    <div class="note">order ahead for pickup → <a href="https://hojiredlands.square.site/s/order" target="_blank" rel="noopener" style="border-bottom:1px solid">hojiredlands.square.site</a></div>
+    <div class="note"><a href="https://hojiredlands.square.site/s/order" target="_blank" rel="noopener" style="border-bottom:1px solid">hojiredlands.square.site</a></div>
   </div>
 </section>
 
 <section id="room">
-  <div class="row title"><div class="cell">inside hoji, <span class="red">suite 406</span></div><div class="cell soft up">capacity: 7</div></div>
   <div class="row photos">
-    <div class="cell wide"><div class="lab"><span>01 / the room</span><span>stools · tv · plants</span></div><div class="im"><img src="img/room.jpg" alt="Inside Hoji: stools, a mirror, a small TV and drawings on the walls" loading="lazy"></div></div>
-    <div class="cell"><div class="lab"><span>02 / polaroid wall</span></div><div class="im"><img src="img/polaroids.jpg" alt="A corkboard covered in polaroids of customers" loading="lazy"></div></div>
-    <div class="cell"><div class="lab"><span>03 / drawings</span><span>from regulars</span></div><div class="im"><img src="img/drawings.jpg" alt="A wall of drawings from customers above a wooden counter" loading="lazy"></div></div>
+    <div class="cell wide"><div class="lab"><span>01</span></div><div class="im"><img src="img/room.jpg" alt="Inside Hoji: stools, a mirror, a small TV and drawings on the walls" loading="lazy"></div></div>
+    <div class="cell"><div class="lab"><span>02</span></div><div class="im"><img src="img/polaroids.jpg" alt="A corkboard covered in polaroids of customers" loading="lazy"></div></div>
+    <div class="cell"><div class="lab"><span>03</span></div><div class="im"><img src="img/drawings.jpg" alt="A wall of drawings from customers above a wooden counter" loading="lazy"></div></div>
   </div>
   <div class="row photos">
-    <div class="cell"><div class="lab"><span>04 / window seat</span></div><div class="im"><img src="img/window.jpg" alt="A milk tea with boba on the window counter" loading="lazy"></div></div>
-    <div class="cell"><div class="lab"><span>05 / the stamp</span></div><div class="im"><img src="img/luncheonette.jpg" alt="Two Hoji drinks with the red hoji stamp" loading="lazy"></div></div>
-    <div class="cell wide"><div class="lab"><span>06 / storefront</span><span>ste 406</span></div><div class="im"><img src="img/storefront.jpg" alt="The Hoji storefront" loading="lazy" style="object-position:50% 60%"></div></div>
+    <div class="cell"><div class="lab"><span>04</span></div><div class="im"><img src="img/window.jpg" alt="A milk tea with boba on the window counter" loading="lazy"></div></div>
+    <div class="cell"><div class="lab"><span>05</span></div><div class="im"><img src="img/luncheonette.jpg" alt="Two Hoji drinks with the red hoji stamp" loading="lazy"></div></div>
+    <div class="cell wide"><div class="lab"><span>06</span></div><div class="im"><img src="img/storefront.jpg" alt="The Hoji storefront" loading="lazy" style="object-position:50% 60%"></div></div>
   </div>
 </section>
 
-<div class="row two">
-  <div class="cell" style="background:var(--slip)">
-    <div class="soft up" style="font-size:11px">house rules</div>
-    <div class="big">small shop, simple rules.</div>
-    <table>
-      <tr><td>01</td><td>seven people in the shop at a time.<small>it's a small room. thanks for keeping it comfy.</small></td></tr>
-      <tr><td>02</td><td>pick your sweetness.<small>not too sweet is kind of our thing.</small></td></tr>
-      <tr><td>03</td><td>in a rush? order ahead.<small>pickup online, skip the wait.</small></td></tr>
-    </table>
-  </div>
-  <div class="cell" id="run">
-    <div class="soft up" style="font-size:11px">jogdawgs · some tuesdays · 7:00 pm</div>
-    <div class="big">run it, then <span class="red">tea</span>.</div>
-    <p class="soft" style="max-width:30rem">Some Tuesdays at 7, Hoji hosts the Jogdawgs run. Dates go up on Instagram.</p>
-    <div class="btns" style="margin-top:1.4rem"><a href="https://www.instagram.com/hoji.ca/" target="_blank" rel="noopener">@hoji.ca</a><a href="#visit">find us</a></div>
-  </div>
-</div>
-
 <section class="row visit" id="visit">
   <div class="cell">
-    <div class="soft up" style="font-size:11px">visit</div>
-    <div class="big">come say hi.</div>
     <table>
       <tr><td class="up" style="width:5.5rem">where</td><td>721 Nevada St, Ste 406<br>Redlands, CA 92373</td></tr>
       <tr><td class="up">when</td><td>every day, 10 am – 8 pm</td></tr>
