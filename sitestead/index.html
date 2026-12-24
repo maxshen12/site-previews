@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sitestead · Websites for local businesses</title>
+<meta name="description" content="Sitestead builds simple, beautiful websites for local Inland Empire businesses, then keeps them running for you.">
+<link rel="icon" href="symbol.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--green:#17443A;--green-2:#0f2f28;--amber:#E8A33D;--cream:#faf6ee;--sand:#f0e8d8;--ink:#1c2420;--muted:#5f6a64;--line:#e2d9c6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+a{color:inherit}
+nav{display:flex;justify-content:space-between;align-items:center;max-width:1160px;margin:auto;padding:1.4rem clamp(1rem,5vw,3rem)}
+nav img{height:34px}
+nav ul{display:flex;gap:2rem;list-style:none;font-size:.92rem;font-weight:500}
+nav ul a{text-decoration:none;color:var(--muted)} nav ul a:hover{color:var(--green)}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:600;padding:.95rem 1.7rem;border-radius:10px;transition:.2s}
+.btn:hover{background:var(--green-2);transform:translateY(-1px)}
+.btn.alt{background:transparent;color:var(--green);border:1.5px solid var(--green)}
+.btn.alt:hover{background:var(--green);color:#fff}
+.hero{max-width:1160px;margin:auto;padding:clamp(3rem,8vw,6rem) clamp(1rem,5vw,3rem);display:grid;grid-template-columns:1.1fr 1fr;gap:3.5rem;align-items:center}
+.pill{display:inline-flex;gap:.5rem;align-items:center;background:var(--sand);padding:.4rem .9rem;border-radius:999px;font-size:.82rem;font-weight:500;color:var(--green)}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--amber)}
+h1{font-family:Fraunces,serif;font-weight:600;font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.05;letter-spacing:-.02em;color:var(--green);margin:1.2rem 0}
+h1 em{font-style:normal;color:var(--amber)}
+.lede{font-size:1.15rem;color:var(--muted);max-width:32rem}
+.ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2rem}
+/* browser mockup */
+.mock{background:#fff;border-radius:16px;box-shadow:0 30px 60px -25px rgba(23,68,58,.35),0 0 0 1px var(--line);overflow:hidden;transform:rotate(1.5deg)}
+.mock .bar{display:flex;gap:6px;padding:.8rem 1rem;background:var(--sand)}
+.mock .bar i{width:10px;height:10px;border-radius:50%;background:#d7cbb2}
+.mock .bar span{margin-left:.6rem;font-size:.72rem;color:var(--muted);background:#fff;padding:.1rem .7rem;border-radius:6px}
+.mock .page{padding:1.6rem}
+.mock .h{height:14px;width:60%;background:var(--green);border-radius:4px}
+.mock .s{height:8px;background:#e9e2d3;border-radius:4px;margin-top:.7rem}
+.mock .row{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.4rem}
+.mock .row div{aspect-ratio:1;border-radius:8px;background:linear-gradient(135deg,#dfe8e3,#b9cdc4)}
+.mock .row div:nth-child(2){background:linear-gradient(135deg,#f6e2bd,#e8a33d)}
+.mock .cta{margin-top:1.4rem;height:30px;width:40%;border-radius:6px;background:var(--amber)}
+section{max-width:1160px;margin:auto;padding:clamp(3.5rem,8vw,6rem) clamp(1rem,5vw,3rem)}
+.eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+h2{font-family:Fraunces,serif;font-weight:600;font-size:clamp(2rem,4.4vw,3rem);line-height:1.1;color:var(--green);margin:.5rem 0 2.5rem;letter-spacing:-.01em}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:2rem;counter-increment:s}
+.step::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--green);color:#fff;font-weight:600;margin-bottom:1rem}
+.step h3{font-size:1.15rem;margin-bottom:.3rem}
+.step p{color:var(--muted)}
+.dark{background:var(--green);color:var(--cream)}
+.dark h2{color:var(--cream)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.plan{background:var(--green-2);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:2.2rem}
+.plan.featured{background:var(--cream);color:var(--ink);border-color:var(--amber);box-shadow:0 0 0 2px var(--amber)}
+.plan h3{font-family:Fraunces,serif;font-weight:600;font-size:1.6rem}
+.plan .best{font-size:.9rem;opacity:.75;margin-bottom:1.2rem}
+.price{font-family:Fraunces,serif;font-size:2.4rem;font-weight:600;line-height:1}
+.price small{font-family:Inter;font-size:.95rem;font-weight:500;opacity:.7}
+.plan ul{list-style:none;margin-top:1.4rem;display:grid;gap:.55rem}
+.plan li{padding-left:1.6rem;position:relative}
+.plan li::before{content:"";position:absolute;left:0;top:.55rem;width:12px;height:7px;border-left:2px solid var(--amber);border-bottom:2px solid var(--amber);transform:rotate(-45deg)}
+.fine{margin-top:1.6rem;font-size:.9rem;opacity:.75}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.work .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:2.2rem}
+.work .card h3{font-family:Fraunces,serif;font-size:1.8rem;color:var(--green)}
+.work .card p{color:var(--muted);margin:.6rem 0 1.4rem}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.4rem}
+.person{text-align:center}
+.face{width:120px;height:120px;border-radius:50%;margin:0 auto 1rem;display:grid;place-items:center;font-family:Fraunces,serif;font-size:2.4rem;color:#fff;background:var(--green);border:4px solid var(--sand)}
+.person:nth-child(2) .face{background:var(--amber)}
+.person h3{font-size:1.15rem}
+.person p{color:var(--muted);font-size:.95rem}
+.contact{text-align:center;background:var(--sand);border-radius:24px;padding:clamp(2.5rem,7vw,4.5rem) 1.5rem}
+.contact h2{margin-bottom:1rem}
+.contact p{color:var(--muted);max-width:34rem;margin:0 auto 2rem}
+.phone{font-family:Fraunces,serif;font-size:clamp(1.8rem,5vw,2.6rem);color:var(--green);text-decoration:none;display:block;margin-bottom:1.6rem}
+footer{text-align:center;padding:2.5rem 1rem;color:var(--muted);font-size:.85rem}
+footer img{height:26px;margin-bottom:.6rem;opacity:.8}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}
+@media(max-width:860px){nav ul{display:none}.hero,.work{grid-template-columns:1fr}.mock{transform:none}}
+</style>
+</head>
+<body>
+<nav>
+  <img src="logo.svg" alt="Sitestead">
+  <ul><li><a href="#how">How it works</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#team">Who we are</a></li></ul>
+  <a class="btn" href="tel:+19095835672">Call us</a>
+</nav>
+
+<header class="hero">
+  <div>
+    <span class="pill"><i></i>Based in Redlands, serving the Inland Empire</span>
+    <h1>A website your customers can <em>actually find.</em></h1>
+    <p class="lede">We build simple, good-looking websites for local businesses, then keep them running so you never have to touch a thing.</p>
+    <div class="ctas">
+      <a class="btn" href="tel:+19095835672">Get a free mockup</a>
+      <a class="btn alt" href="#work">See our work</a>
+    </div>
+  </div>
+  <div class="mock" aria-hidden="true">
+    <div class="bar"><i></i><i></i><i></i><span>yourbusiness.com</span></div>
+    <div class="page"><div class="h"></div><div class="s"></div><div class="s" style="width:80%"></div><div class="row"><div></div><div></div><div></div></div><div class="cta"></div></div>
+  </div>
+</header>
+
+<section id="how" class="reveal">
+  <div class="eyebrow">How it works</div>
+  <h2>Three steps, and you're online</h2>
+  <div class="steps">
+    <div class="step"><h3>We show you first</h3><p>We build a free homepage mockup with your business on it, so you can see it before you decide.</p></div>
+    <div class="step"><h3>Live in two weeks</h3><p>Send us your photos, services and hours. Your site goes live within two weeks of getting them.</p></div>
+    <div class="step"><h3>We keep it running</h3><p>Hosting, updates and small changes are covered. Text us, and we fix it.</p></div>
+  </div>
+</section>
+
+<div class="dark reveal" id="pricing"><section>
+  <div class="eyebrow">Pricing</div>
+  <h2>Simple, flat pricing</h2>
+  <div class="plans">
+    <div class="plan">
+      <h3>Basic</h3><p class="best">Barbers, salons, contractors</p>
+      <div class="price">$500 <small>to build</small></div>
+      <div class="price" style="font-size:1.6rem;margin-top:.4rem">$100 <small>a month</small></div>
+      <ul><li>Up to five pages</li><li>Works on every phone</li><li>Hosting and updates</li><li>Up to an hour of edits a month</li></ul>
+    </div>
+    <div class="plan featured">
+      <h3>Pro</h3><p class="best">Restaurants and busier shops</p>
+      <div class="price">$1,000 <small>to build</small></div>
+      <div class="price" style="font-size:1.6rem;margin-top:.4rem">$150 <small>a month</small></div>
+      <ul><li>Everything in Basic</li><li>Online ordering links</li><li>Reservations</li><li>Edit the site yourself</li></ul>
+    </div>
+  </div>
+  <p class="fine">Six-month minimum, then cancel with 30 days' notice. Your domain, photos and text are always yours.</p>
+</section></div>
+
+<section id="work" class="reveal">
+  <div class="work">
+    <div>
+      <div class="eyebrow">Our work</div>
+      <h2>Emilia, downtown Redlands</h2>
+      <p style="color:var(--muted)">One of our partners built the website for Emilia, a Mexican restaurant on State Street. It has their menu, reservations and online ordering, and the owner can edit it without any coding.</p>
+    </div>
+    <div class="card">
+      <h3>emiliaredlands.com</h3>
+      <p>Menu, reservations, online ordering and owner editing.</p>
+      <a class="btn" href="https://emiliaredlands.com" target="_blank" rel="noopener">Visit the site</a>
+    </div>
+  </div>
+</section>
+
+<section id="team" class="reveal">
+  <div class="eyebrow">Who we are</div>
+  <h2>Three people. You'll always reach one of us.</h2>
+  <div class="team">
+    <div class="person"><div class="face">Z</div><h3>Zak</h3><p>Sales and clients</p></div>
+    <div class="person"><div class="face">M</div><h3>Max</h3><p>Design and building</p></div>
+    <div class="person"><div class="face">E</div><h3>Ethan</h3><p>Partner</p></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="contact">
+    <h2>Want to see yours?</h2>
+    <p>Call or text and we'll put together a free mockup for your business. No pressure, no obligation.</p>
+    <a class="phone" href="tel:+19095835672">(909) 583-5672</a>
+    <a class="btn" href="tel:+19095835672">Get a free mockup</a>
+  </div>
+</section>
+
+<footer><img src="symbol.svg" alt=""><br>© Sitestead · Redlands, CA</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

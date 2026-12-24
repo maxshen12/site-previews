@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample Contractor Site · Sitestead</title>
+<meta name="description" content="A sample contractor website design by Sitestead.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--moss:#2f3b2b;--olive:#55623f;--sage:#a3ad8c;--clay:#b86a45;--linen:#f5f1e8;--stone:#e7e0d0;--ink:#232821;--muted:#6c6f63}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--linen);color:var(--ink);font-family:Manrope,system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
+a{color:inherit}
+.sample{background:var(--moss);color:var(--linen);font-size:.78rem;text-align:center;padding:.5rem 1rem}
+nav{position:absolute;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;max-width:1200px;margin:auto;padding:1.4rem clamp(1rem,5vw,3rem);color:var(--linen)}
+.logo{font-family:"Cormorant Garamond",serif;font-size:1.7rem;font-weight:600;letter-spacing:.02em}
+.logo small{display:block;font-family:Manrope;font-size:.62rem;letter-spacing:.32em;text-transform:uppercase;opacity:.8;margin-top:-.25rem}
+nav ul{display:flex;gap:2rem;list-style:none;font-size:.88rem;font-weight:500}
+nav ul a{text-decoration:none;opacity:.85} nav ul a:hover{opacity:1}
+.btn{display:inline-block;background:var(--clay);color:#fff;text-decoration:none;font-weight:600;font-size:.92rem;padding:1rem 1.8rem;border-radius:4px;transition:.2s}
+.btn:hover{background:#9c5535}
+.btn.line{background:transparent;border:1px solid currentColor}
+.btn.line:hover{background:var(--linen);color:var(--moss)}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;color:var(--linen);overflow:hidden;background:var(--moss)}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .layer{animation:drift 14s ease-in-out infinite alternate}
+.hero .layer.b{animation-duration:18s}
+@keyframes drift{to{transform:translateX(-30px)}}
+.hero .inner{position:relative;z-index:2;max-width:1200px;margin:auto;width:100%;padding:0 clamp(1rem,5vw,3rem) clamp(3rem,8vw,6rem)}
+.hero .kicker{font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;opacity:.85}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(3rem,8vw,6.2rem);line-height:.98;margin:1rem 0 1.4rem;max-width:14ch}
+.hero p{max-width:30rem;font-size:1.1rem;opacity:.9}
+.hero .ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2rem}
+.facts{background:var(--stone)}
+.facts .row{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));padding:0 clamp(1rem,5vw,3rem)}
+.facts .row div{padding:1.8rem 1rem;border-right:1px solid #d3c9b3}
+.facts .row div:last-child{border:0}
+.facts b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.6rem;font-weight:600;color:var(--moss)}
+.facts span{font-size:.85rem;color:var(--muted)}
+section{max-width:1200px;margin:auto;padding:clamp(3.5rem,9vw,6.5rem) clamp(1rem,5vw,3rem)}
+.eyebrow{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--clay);font-weight:600}
+h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(2.4rem,5vw,3.8rem);line-height:1.05;color:var(--moss);margin:.6rem 0 2.6rem}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:#d3c9b3;border:1px solid #d3c9b3}
+.svc{background:var(--linen);padding:2.4rem;transition:.3s}
+.svc:hover{background:#fff}
+.svc .n{font-family:"Cormorant Garamond",serif;font-size:1.1rem;color:var(--clay)}
+.svc h3{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:1.8rem;color:var(--moss);margin:.3rem 0}
+.svc p{color:var(--muted)}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:1rem}
+.ph{border-radius:6px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:1.1rem;color:var(--linen);font-size:.82rem;letter-spacing:.08em}
+.ph:nth-child(1){grid-row:span 2;background:linear-gradient(180deg,#8fa07a 0%,#55623f 55%,#2f3b2b 100%)}
+.ph:nth-child(2){background:linear-gradient(160deg,#c9b48e,#8a7454)}
+.ph:nth-child(3){background:linear-gradient(160deg,#a3ad8c,#55623f)}
+.ph:nth-child(4){background:linear-gradient(160deg,#d8a283,#b86a45)}
+.ph:nth-child(5){background:linear-gradient(160deg,#6f7b5c,#2f3b2b)}
+.ph::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 2px,transparent 2px 14px)}
+.ph span{position:relative;background:rgba(0,0,0,.25);padding:.25rem .6rem;border-radius:3px}
+.process{display:grid;grid-template-columns:1fr 1.2fr;gap:4rem;align-items:start}
+.process ol{list-style:none;counter-reset:p}
+.process li{counter-increment:p;display:grid;grid-template-columns:56px 1fr;gap:1rem;padding:1.4rem 0;border-top:1px solid #d3c9b3}
+.process li::before{content:"0" counter(p);font-family:"Cormorant Garamond",serif;font-size:2rem;color:var(--clay);line-height:1}
+.process h3{font-size:1.05rem;font-weight:600}
+.process p{color:var(--muted)}
+.quote{background:var(--moss);color:var(--linen)}
+.quote .wrap{max-width:1200px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.quote h2{color:var(--linen)}
+form{display:grid;gap:.9rem}
+input,select,textarea{width:100%;font:inherit;padding:.95rem 1rem;border-radius:4px;border:1px solid rgba(245,241,232,.25);background:rgba(245,241,232,.06);color:var(--linen)}
+input::placeholder,textarea::placeholder{color:rgba(245,241,232,.55)}
+select option{color:var(--ink)}
+form .btn{border:0;cursor:pointer}
+footer{text-align:center;padding:2.5rem 1rem;color:var(--muted);font-size:.85rem}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}
+@media(max-width:860px){nav ul{display:none}.process,.quote .wrap{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px}.ph:nth-child(1){grid-column:span 2;grid-row:auto}}
+</style>
+</head>
+<body>
+<div class="sample"><b>Sample design by Sitestead.</b> This is an example business, not a real company.</div>
+
+<header class="hero">
+  <nav>
+    <div class="logo">Ridgeline<small>Landscape Co.</small></div>
+    <ul><li><a href="#services">Services</a></li><li><a href="#work">Our Work</a></li><li><a href="#quote">Free Quote</a></li></ul>
+  </nav>
+  <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b48a"/><stop offset=".55" stop-color="#b98663"/><stop offset="1" stop-color="#7a6a4f"/></linearGradient></defs>
+    <rect width="1440" height="900" fill="url(#sky)"/>
+    <circle cx="1080" cy="300" r="90" fill="#f3d9b0" opacity=".85"/>
+    <path class="layer b" d="M-60 520 C200 420 380 470 560 430 S920 360 1120 420 S1400 380 1520 430 V900 H-60Z" fill="#8a8a64"/>
+    <path class="layer" d="M-60 610 C180 540 420 600 640 560 S1040 500 1260 560 S1460 540 1520 560 V900 H-60Z" fill="#55623f"/>
+    <path d="M-60 720 C260 660 520 720 800 690 S1260 640 1520 690 V900 H-60Z" fill="#2f3b2b"/>
+    <rect width="1440" height="900" fill="url(#sky)" opacity="0"/>
+    <rect y="560" width="1440" height="340" fill="#1d241a" opacity=".35"/>
+  </svg>
+  <div class="inner">
+    <div class="kicker">Landscaping · Redlands &amp; the Inland Empire</div>
+    <h1>Yards worth coming home to.</h1>
+    <p>Drought-smart design, hardscape and weekly care for homes across the Inland Empire. Licensed, insured and local.</p>
+    <div class="ctas"><a class="btn" href="#quote">Get a free quote</a><a class="btn line" href="tel:+19095550100">(909) 555-0100</a></div>
+  </div>
+</header>
+
+<div class="facts"><div class="row">
+  <div><b>Free</b><span>On-site estimates</span></div>
+  <div><b>Licensed</b><span>CA License #000000</span></div>
+  <div><b>Local</b><span>Serving the Inland Empire</span></div>
+  <div><b>Same week</b><span>Callbacks on every quote</span></div>
+</div></div>
+
+<section id="services" class="reveal">
+  <div class="eyebrow">What we do</div>
+  <h2>Services</h2>
+  <div class="services">
+    <div class="svc"><span class="n">i.</span><h3>Landscape Design</h3><p>Plans built around how you use your yard, with plants that handle Inland Empire summers.</p></div>
+    <div class="svc"><span class="n">ii.</span><h3>Drought-Smart Lawns</h3><p>Turf replacement, native plants and drip irrigation that cut your water bill.</p></div>
+    <div class="svc"><span class="n">iii.</span><h3>Hardscape</h3><p>Patios, pavers, retaining walls and walkways, built to last.</p></div>
+    <div class="svc"><span class="n">iv.</span><h3>Weekly Care</h3><p>Mowing, trimming, cleanup and irrigation checks on a schedule that suits you.</p></div>
+  </div>
+</section>
+
+<section id="work" class="reveal">
+  <div class="eyebrow">Recent projects</div>
+  <h2>Our work</h2>
+  <div class="gallery">
+    <div class="ph"><span>Your best project photo goes here</span></div>
+    <div class="ph"><span>Paver patio</span></div>
+    <div class="ph"><span>Native garden</span></div>
+    <div class="ph"><span>Before &amp; after</span></div>
+    <div class="ph"><span>Retaining wall</span></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="process">
+    <div><div class="eyebrow">How it works</div><h2>From first call to finished yard</h2></div>
+    <ol>
+      <li><div><h3>Free estimate</h3><p>We come out, walk the yard with you and listen to what you want.</p></div></li>
+      <li><div><h3>Clear quote</h3><p>You get a written price and timeline. No surprises.</p></div></li>
+      <li><div><h3>We build it</h3><p>Our crew shows up on time and keeps the job site clean.</p></div></li>
+      <li><div><h3>We take care of it</h3><p>Add weekly care so it looks this good all year.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<div class="quote reveal" id="quote"><section class="wrap">
+  <div>
+    <div class="eyebrow" style="color:var(--sage)">Free quote</div>
+    <h2>Tell us about your yard</h2>
+    <p style="opacity:.85">Send a few details and we'll call you back within a business day to set up a free estimate.</p>
+  </div>
+  <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Thanks! (sample form)';">
+    <input placeholder="Your name" aria-label="Your name">
+    <input placeholder="Phone number" aria-label="Phone number" type="tel">
+    <select aria-label="Service"><option>What do you need?</option><option>Landscape design</option><option>Drought-smart lawn</option><option>Hardscape</option><option>Weekly care</option></select>
+    <textarea rows="3" placeholder="Anything else we should know?" aria-label="Details"></textarea>
+    <button class="btn" type="submit">Request my free quote</button>
+  </form>
+</section></div>
+
+<footer>Sample contractor site designed by Sitestead · sitesteadweb.com</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
