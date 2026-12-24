@@ -171,9 +171,15 @@ footer .barcode{width:160px;height:28px;margin:0}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none;clip-path:none}}
 .ig{width:1.05em;height:1.05em;vertical-align:-.18em;margin-right:.35em;fill:none;stroke:currentColor;stroke-width:1.8}
-.heroim{display:flex;align-items:center;justify-content:center;background:var(--paper);padding:1.6rem}
-.heroim img{width:auto;height:100%;max-width:100%;object-fit:contain;border:1px solid var(--ink)}
-@media(max-width:900px){.heroim{padding:0;background:none}.heroim img{width:100%;height:100%;object-fit:cover;border:0}}
+.heroim{display:flex;align-items:center;justify-content:center;padding:1.8rem 1.8rem 2.1rem;background:var(--paper) radial-gradient(circle,rgba(22,21,19,.13) 1px,transparent 1.2px) 0 0/14px 14px}
+.win{height:100%;aspect-ratio:.76;display:flex;flex-direction:column;border:1px solid var(--ink);background:var(--slip);box-shadow:5px 5px 0 var(--ink);max-width:100%}
+.win .tb{flex:none;display:flex;align-items:center;gap:.5rem;padding:.32rem .45rem .32rem .6rem;border-bottom:1px solid var(--ink);font-size:11px;color:#22303a;
+  background:linear-gradient(#ffffff 0%,#e4f0f6 48%,#c9dfea 52%,#dcebf2 100%);box-shadow:inset 0 1px 0 #fff}
+.win .tb span{flex:1}
+.win .tb i{width:13px;height:13px;border:1px solid #22303a;background:linear-gradient(#fff,#cfe2ec);box-shadow:inset 0 1px 0 #fff}
+.win .tb i:last-child{background:linear-gradient(#f3d2cd,#c2362b)}
+.shot .heroim .win img{animation:none;flex:1 1 0;min-height:0;width:100%;height:auto;object-fit:cover;object-position:50% 100%;display:block}
+@media(max-width:900px){.heroim{padding:1.2rem 1.2rem 1.5rem}.win{height:auto;width:100%;aspect-ratio:auto}.shot .heroim .win img{flex:none;aspect-ratio:4/5;height:auto}}
 </style>
 </head>
 <body>
@@ -197,7 +203,7 @@ footer .barcode{width:160px;height:28px;margin:0}
     <div class="btns"><a href="https://hojiredlands.square.site/s/order" target="_blank" rel="noopener">order ahead</a></div></div>
   </div>
   <div class="cell shot">
-    <div class="im heroim"><img src="img/iced-hojicha.jpg" alt="An iced tea on a white stand next to a fern"></div>
+    <div class="im heroim"><div class="win"><div class="tb"><span>001_hojicha.jpg</span><i></i><i></i><i></i></div><img src="img/iced-hojicha.jpg" alt="An iced tea on a white stand next to a fern"></div></div>
     <div class="capt"><span>001</span><span>hojicha</span></div>
   </div>
 </header>
