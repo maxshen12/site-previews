@@ -3,126 +3,193 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chop & Stach Vintage Barber · Highland</title>
-<meta name="description" content="Traditional men's haircuts and straight razor shaves with hot towel and hot lather in Highland, CA. Walk-ins welcome.">
+<title>Chop &amp; Stach Barber · Highland</title>
+<meta name="description" content="Chop & Stach, an old-school barber shop in Stoney Creek Village, Highland CA. Traditional cuts, fades, straight razor shaves and hot towels. Walk-ins welcome.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Rye&family=Oswald:wght@400;500;600&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Barlow+Condensed:wght@500;600&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#efe4cf;--paper:#f6eedd;--ox:#7a1f1f;--ox-d:#561414;--brass:#b8893b;--char:#1d1a17;--ink:#2b2520;--muted:#6d6155}
+:root{
+  --bg:#171a17;--bg-2:#1f231f;--cream:#ece3d2;--muted:#a9a293;--line:rgba(236,227,210,.14);
+  --brass:#b8925a;--ox:#8a2f25;--ease:cubic-bezier(.2,.7,.2,1);
+  --serif:"Libre Caslon Display",Georgia,serif;--cond:"Barlow Condensed",sans-serif;--sans:Barlow,system-ui,sans-serif;
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font-family:Lora,Georgia,serif;line-height:1.7;overflow-x:hidden}
+body{background:var(--bg);color:var(--cream);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
-.preview{background:var(--char);color:var(--cream);font-family:Oswald;font-size:.78rem;letter-spacing:.06em;text-align:center;padding:.5rem 1rem}
-.pole{height:12px;background:repeating-linear-gradient(-45deg,var(--ox) 0 14px,var(--paper) 14px 28px,#24426b 28px 42px,var(--paper) 42px 56px);background-size:79px 12px;animation:pole 3s linear infinite}
-@keyframes pole{to{background-position:79px 0}}
-nav{display:flex;justify-content:space-between;align-items:center;max-width:1180px;margin:auto;padding:1.2rem clamp(1rem,5vw,3rem);font-family:Oswald;letter-spacing:.14em;text-transform:uppercase}
-.logo{font-family:Rye;font-size:1.5rem;letter-spacing:.02em;text-transform:none;text-decoration:none;color:var(--ox)}
-nav ul{display:flex;gap:2rem;list-style:none;font-size:.88rem}
-nav ul a{text-decoration:none} nav ul a:hover{color:var(--ox)}
-.btn{display:inline-block;font-family:Oswald;font-weight:500;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;background:var(--ox);color:var(--cream);padding:1rem 2rem;border:2px solid var(--ox);transition:.25s}
-.btn:hover{background:var(--ox-d);border-color:var(--ox-d)}
-.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
-.btn.ghost:hover{background:var(--ink);color:var(--cream)}
+img{display:block;max-width:100%}
+.preview{background:#0e100e;color:var(--muted);font-size:.76rem;text-align:center;padding:.45rem 1rem}
+.wrap{max-width:1180px;margin:auto;padding-inline:clamp(1.2rem,5vw,3rem)}
+.label{font-family:var(--cond);font-weight:600;font-size:.82rem;letter-spacing:.32em;text-transform:uppercase;color:var(--brass)}
 
-.hero{background:var(--char);color:var(--cream);position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0,rgba(184,137,59,.25),transparent 60%)}
-.hero .in{position:relative;max-width:1180px;margin:auto;padding:clamp(3.5rem,9vw,6.5rem) clamp(1rem,5vw,3rem);text-align:center}
-.badge{display:inline-block;border:2px solid var(--brass);color:var(--brass);font-family:Oswald;letter-spacing:.3em;text-transform:uppercase;font-size:.8rem;padding:.4rem 1.2rem;margin-bottom:1.4rem}
-.stache{display:block;width:150px;margin:0 auto 1rem;fill:var(--brass);animation:twirl 4s ease-in-out infinite}
-@keyframes twirl{50%{transform:scaleX(1.06) translateY(-2px)}}
-h1{font-family:Rye;font-weight:400;font-size:clamp(3rem,9vw,6.6rem);line-height:1;color:var(--cream);text-shadow:4px 4px 0 var(--ox)}
-.est{display:flex;align-items:center;justify-content:center;gap:1rem;margin:1.2rem 0 1.6rem;font-family:Oswald;letter-spacing:.4em;text-transform:uppercase;color:var(--brass);font-size:.95rem}
-.est::before,.est::after{content:"";width:60px;height:2px;background:var(--brass)}
-.hero p.lede{font-style:italic;font-size:1.2rem;max-width:36rem;margin:0 auto 2.2rem;color:#d8ccb4}
-.hero .btn.ghost{color:var(--cream);border-color:var(--cream)}
-.hero .btn.ghost:hover{background:var(--cream);color:var(--char)}
-.hero .ctas{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+nav{position:absolute;left:0;right:0;z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:1.4rem}
+.logo{text-decoration:none;text-align:center;line-height:1}
+.logo b{display:block;font-family:var(--serif);font-weight:400;font-size:1.7rem}
+.logo small{display:block;font-family:var(--cond);font-size:.62rem;letter-spacing:.42em;color:var(--brass);margin-top:.3rem;text-transform:uppercase}
+nav ul{display:flex;gap:2.2rem;list-style:none;font-family:var(--cond);font-weight:500;font-size:.95rem;letter-spacing:.2em;text-transform:uppercase}
+nav ul a{text-decoration:none;color:rgba(236,227,210,.8)}
+nav ul a:hover{color:var(--cream)}
+.btn{display:inline-block;text-decoration:none;font-family:var(--cond);font-weight:600;letter-spacing:.2em;text-transform:uppercase;font-size:.9rem;padding:.9rem 1.6rem;background:var(--brass);color:#171a17;border:1px solid var(--brass);transition:background .25s,color .25s}
+.btn:hover{background:transparent;color:var(--brass)}
+.btn.ghost{background:transparent;color:var(--cream);border-color:rgba(236,227,210,.45)}
+.btn.ghost:hover{border-color:var(--cream)}
 
-section{max-width:1180px;margin:auto;padding:clamp(3.5rem,8vw,6rem) clamp(1rem,5vw,3rem)}
-.head{text-align:center;margin-bottom:3rem}
-.head span{font-family:Oswald;letter-spacing:.35em;text-transform:uppercase;color:var(--ox);font-size:.85rem}
-h2{font-family:Rye;font-weight:400;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.1;margin-top:.4rem}
-.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
-.svc{background:var(--cream);border:2px solid var(--ink);padding:2.2rem 1.8rem;text-align:center;position:relative;transition:transform .3s,box-shadow .3s}
-.svc::before{content:"";position:absolute;inset:7px;border:1px solid rgba(43,37,32,.35);pointer-events:none}
-.svc:hover{transform:translateY(-5px);box-shadow:8px 8px 0 var(--ox)}
-.svc svg{width:54px;height:54px;stroke:var(--ox);fill:none;stroke-width:1.6;margin-bottom:1rem}
-.svc h3{font-family:Oswald;font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:1.3rem;margin-bottom:.5rem}
-.svc p{color:var(--muted)}
+/* hero: their shop, full bleed */
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;filter:saturate(.75) contrast(1.05) brightness(.62)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(23,26,23,.75),rgba(23,26,23,.1) 65%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,26,23,.55) 0%,rgba(23,26,23,.15) 35%,rgba(23,26,23,.92) 88%,var(--bg) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:clamp(3rem,8vh,5rem)}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(3.4rem,9vw,7.2rem);line-height:.95;letter-spacing:-.01em;margin:1rem 0 1.4rem}
+.hero h1 i{font-style:normal;color:var(--brass)}
+.hero p{max-width:34rem;font-size:1.1rem;color:rgba(236,227,210,.85)}
+.ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2rem}
+.facts{display:flex;gap:clamp(1.5rem,4vw,3.5rem);flex-wrap:wrap;margin-top:3rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+.facts div{font-family:var(--cond);letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;color:var(--muted)}
+.facts b{display:block;font-family:var(--serif);font-weight:400;letter-spacing:0;text-transform:none;font-size:1.6rem;color:var(--cream);line-height:1.2}
 
-.walk{background:var(--ox);color:var(--cream)}
-.walk section{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;align-items:center}
-.walk h2{color:var(--cream)}
-.walk p{font-size:1.1rem;color:#f0dcc8;margin-top:1rem}
-.ticket{background:var(--paper);color:var(--ink);padding:2rem;text-align:center;border:2px dashed var(--ox);outline:8px solid var(--paper);transform:rotate(2deg)}
-.ticket b{display:block;font-family:Rye;font-size:2rem;color:var(--ox)}
-.ticket span{font-family:Oswald;letter-spacing:.2em;text-transform:uppercase;font-size:.85rem}
+section{padding-block:clamp(5rem,10vw,8rem)}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,5vw,3.8rem);line-height:1.02;margin-top:.9rem}
+h2 i{font-style:normal;color:var(--brass)}
 
-.visit{display:grid;grid-template-columns:1fr 1.1fr;gap:3rem;align-items:center}
-.visit dl div{padding:1rem 0;border-bottom:2px dotted #c9b99c}
-.visit dt{font-family:Oswald;letter-spacing:.25em;text-transform:uppercase;color:var(--ox);font-size:.8rem}
-.visit dd{font-size:1.15rem}
-.map{border:2px solid var(--ink);padding:8px;background:var(--cream);aspect-ratio:1.15}
-.map iframe{width:100%;height:100%;border:0;filter:sepia(.5) contrast(1.05)}
-footer{background:var(--char);color:var(--cream);text-align:center;padding:2.2rem 1rem;font-family:Oswald;letter-spacing:.18em;text-transform:uppercase;font-size:.82rem}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}.reveal.in{opacity:1;transform:none}
-@media(max-width:860px){nav ul{display:none}.services,.walk section,.visit{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+/* services: a printed price-card style list (no prices) */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,7vw,6rem);align-items:center}
+.photo{position:relative}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:saturate(.8)}
+.photo::after{content:"";position:absolute;inset:14px;border:1px solid rgba(236,227,210,.35);pointer-events:none}
+.photo figcaption{position:absolute;left:-1px;bottom:-1px;background:var(--bg);padding:.7rem 1.1rem 0 0;font-family:var(--cond);font-size:.75rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+.list{margin-top:2rem}
+.svc{display:grid;grid-template-columns:3rem 1fr;gap:.4rem 1rem;padding:1.4rem 0;border-top:1px solid var(--line)}
+.svc:last-child{border-bottom:1px solid var(--line)}
+.svc span{font-family:var(--cond);color:var(--brass);letter-spacing:.12em;padding-top:.35rem}
+.svc h3{font-family:var(--serif);font-weight:400;font-size:1.6rem;line-height:1.2}
+.svc p{grid-column:2;color:var(--muted)}
+
+/* gallery */
+.dark{background:var(--bg-2);border-block:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:280px 280px;gap:12px;margin-top:2.6rem}
+.gal figure{margin:0;overflow:hidden;position:relative}
+.gal .tall{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;filter:saturate(.8);transition:transform 1.2s var(--ease),filter .6s}
+.gal figure:hover img{transform:scale(1.04);filter:saturate(1)}
+.gal figcaption{position:absolute;left:0;bottom:0;padding:.6rem .9rem;background:linear-gradient(0deg,rgba(0,0,0,.6),transparent);width:100%;font-family:var(--cond);font-size:.75rem;letter-spacing:.26em;text-transform:uppercase}
+.headrow{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap}
+.headrow p{max-width:26rem;color:var(--muted)}
+
+/* walk-ins band */
+.walk{text-align:center}
+.walk .rule{display:flex;align-items:center;justify-content:center;gap:1rem;color:var(--brass);margin-bottom:1.2rem}
+.walk .rule::before,.walk .rule::after{content:"";width:60px;height:1px;background:var(--brass);opacity:.6}
+.walk h2{font-size:clamp(2.8rem,7vw,5.2rem)}
+.walk p{max-width:32rem;margin:1.2rem auto 2rem;color:var(--muted);font-size:1.08rem}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(2rem,6vw,5rem)}
+.row{padding:1.1rem 0;border-top:1px solid var(--line)}
+.row .label{font-size:.72rem;display:block;margin-bottom:.3rem}
+.row a{text-decoration:none}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;max-width:22rem}
+.hours li.off{color:var(--muted)}
+.map{min-height:420px;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;filter:grayscale(1) invert(.9) contrast(.85) sepia(.25)}
+
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding-block:2.2rem;color:var(--muted);font-size:.9rem}
+footer b{font-family:var(--serif);font-weight:400;font-size:1.3rem;color:var(--cream)}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+  nav ul{display:none}
+  .split,.visit{grid-template-columns:1fr}
+  .gal{grid-template-columns:1fr 1fr;grid-template-rows:220px 220px}
+  .gal .tall{grid-column:span 2;grid-row:auto}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="preview">Concept preview: a free website design made for Chop &amp; Stach Vintage Barber. Not yet the official site.</div>
-<div class="pole" aria-hidden="true"></div>
-<nav>
-  <a class="logo" href="#">Chop &amp; Stach</a>
-  <ul><li><a href="#services">Services</a></li><li><a href="#visit">Visit</a></li></ul>
-  <a class="btn" href="tel:+19099075847" style="padding:.7rem 1.3rem">Call</a>
-</nav>
+<div class="preview">Concept preview: a free website design made for Chop &amp; Stach Barber. Not yet the official site.</div>
+
+<nav><div class="wrap">
+  <a class="logo" href="#"><b>Chop &amp; Stach</b><small>Barber · Highland</small></a>
+  <ul><li><a href="#services">Services</a></li><li><a href="#shop">The shop</a></li><li><a href="#visit">Visit</a></li></ul>
+  <a class="btn" href="tel:+19099075847">Call</a>
+</div></nav>
 
 <header class="hero">
-  <div class="in">
-    <span class="badge">Vintage Barber</span>
-    <svg class="stache" viewBox="0 0 200 60" aria-hidden="true"><path d="M100 22c-8-14-26-18-40-10-10 6-18 18-32 18-10 0-18-6-20-12-2 10 6 26 24 28 22 2 38-10 52-16 8-3 12-4 16-2 4-2 8-1 16 2 14 6 30 18 52 16 18-2 26-18 24-28-2 6-10 12-20 12-14 0-22-12-32-18-14-8-32-4-40 10z"/></svg>
-    <h1>Chop &amp; Stach</h1>
-    <div class="est">Highland, California</div>
-    <p class="lede">Traditional men's haircuts and straight razor shaves, finished with a hot towel and hot lather. The way a barbershop should be.</p>
-    <div class="ctas"><a class="btn" href="tel:+19099075847">Call (909) 907-5847</a><a class="btn ghost" href="#services">Our services</a></div>
+  <img src="img/shop.jpg" alt="Inside the Chop & Stach barber shop">
+  <div class="wrap">
+    <span class="label">Old-school barber shop · Stoney Creek Village</span>
+    <h1>Chop <i>&amp;</i> Stach</h1>
+    <p>Traditional men's haircuts, clean fades and straight razor shaves, finished with a hot towel. The way a barbershop should be.</p>
+    <div class="ctas"><a class="btn" href="tel:+19099075847">Call (909) 907-5847</a><a class="btn ghost" href="#visit">Hours &amp; directions</a></div>
+    <div class="facts">
+      <div><b>4.3 ★</b>142 Google reviews</div>
+      <div><b>Walk-ins</b>welcome</div>
+      <div><b>Tue – Sat</b>open from 9 AM</div>
+    </div>
   </div>
 </header>
-<div class="pole" aria-hidden="true"></div>
 
-<section id="services">
-  <div class="head reveal"><span>The Chair</span><h2>Services</h2></div>
-  <div class="services">
-    <div class="svc reveal"><svg viewBox="0 0 48 48"><circle cx="14" cy="36" r="6"/><circle cx="34" cy="36" r="6"/><path d="M18 32L36 6M30 32L12 6"/></svg><h3>Traditional Cut</h3><p>Classic men's haircuts, clean and sharp, done with care.</p></div>
-    <div class="svc reveal"><svg viewBox="0 0 48 48"><path d="M6 30h26l10-8H16z"/><path d="M32 30v6"/></svg><h3>Straight Razor Shave</h3><p>A close, old-school shave with a straight edge razor.</p></div>
-    <div class="svc reveal"><svg viewBox="0 0 48 48"><path d="M12 18c0-4 4-4 4-8M24 18c0-4 4-4 4-8M36 18c0-4 4-4 4-8"/><rect x="6" y="24" width="36" height="14" rx="3"/></svg><h3>Hot Towel &amp; Lather</h3><p>Hot towel and hot lather service to relax and finish it right.</p></div>
+<section id="services" class="wrap">
+  <div class="split">
+    <figure class="photo reveal"><img src="img/chair.jpg" alt="A client in the barber chair" loading="lazy"><figcaption>In the chair</figcaption></figure>
+    <div class="reveal">
+      <span class="label">The services</span>
+      <h2>Sharp cuts. <i>Close</i> shaves.</h2>
+      <div class="list">
+        <div class="svc"><span>01</span><h3>Traditional cut</h3><p>Classic men's haircuts, clean and sharp, done with care.</p></div>
+        <div class="svc"><span>02</span><h3>Fades</h3><p>Skin fades, tapers and everything in between.</p></div>
+        <div class="svc"><span>03</span><h3>Straight razor shave</h3><p>A close, old-school shave with a straight edge razor.</p></div>
+        <div class="svc"><span>04</span><h3>Hot towel &amp; lather</h3><p>Hot towel and hot lather to relax and finish it right.</p></div>
+      </div>
+    </div>
   </div>
 </section>
 
-<div class="walk reveal"><section>
-  <div><h2>Walk-ins welcome.</h2><p>Come on in. If you'd rather not wait, give us a call and set up an appointment for quicker service.</p></div>
-  <div class="ticket"><span>Now serving</span><b>Walk-ins</b><span>Call ahead to skip the wait</span></div>
+<div class="dark" id="shop"><section class="wrap">
+  <div class="headrow reveal">
+    <div><span class="label">The shop</span><h2>Pull up a <i>chair</i></h2></div>
+    <p>Classic barber chairs, wood floors and a neon sign or two. A neighborhood shop in Stoney Creek Village.</p>
+  </div>
+  <div class="gal reveal">
+    <figure class="tall"><img src="img/shop.jpg" alt="The barber shop floor and chairs" loading="lazy"><figcaption>The floor</figcaption></figure>
+    <figure><img src="img/fade.jpg" alt="A fresh fade" loading="lazy" style="object-position:50% 30%"><figcaption>Fresh fade</figcaption></figure>
+    <figure><img src="img/chair.jpg" alt="A cut in progress" loading="lazy" style="object-position:50% 20%"><figcaption>At work</figcaption></figure>
+  </div>
 </section></div>
 
-<section id="visit" class="reveal">
-  <div class="visit">
-    <div>
-      <div class="head" style="text-align:left;margin-bottom:1.4rem"><span>Find the pole</span><h2>Visit the shop</h2></div>
-      <dl>
-        <div><dt>Address</dt><dd>7354 Stoney Creek Dr<br>Highland, CA</dd></div>
-        <div><dt>Phone</dt><dd><a href="tel:+19099075847">(909) 907-5847</a></dd></div>
-        <div><dt>Hours</dt><dd>Call or check Google for today's hours</dd></div>
-      </dl>
-    </div>
-    <div class="map"><iframe loading="lazy" title="Map to Chop and Stach" src="https://www.google.com/maps?q=7354+Stoney+Creek+Dr,+Highland,+CA&output=embed"></iframe></div>
-  </div>
+<section class="wrap walk reveal">
+  <div class="rule label">No appointment needed</div>
+  <h2>Walk-ins <i>welcome.</i></h2>
+  <p>Come on in and grab a seat. If you'd rather not wait, give us a call ahead.</p>
+  <a class="btn" href="tel:+19099075847">Call (909) 907-5847</a>
 </section>
 
-<footer>© Chop &amp; Stach Vintage Barber · Highland, CA</footer>
+<div class="dark" id="visit"><section class="wrap">
+  <div class="visit">
+    <div class="reveal">
+      <span class="label">Visit</span>
+      <h2>Find the <i>shop</i></h2>
+      <div style="margin-top:2rem">
+        <div class="row"><span class="label">Address</span>7354 Stoney Creek Dr<br>Highland, CA 92346 · Stoney Creek Village</div>
+        <div class="row"><span class="label">Phone</span><a href="tel:+19099075847">(909) 907-5847</a></div>
+        <div class="row"><span class="label">Hours</span>
+          <ul class="hours"><li><span>Tue – Fri</span><span>9 AM – 6 PM</span></li><li><span>Saturday</span><span>9 AM – 4 PM</span></li><li class="off"><span>Sun – Mon</span><span>Closed</span></li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="map reveal"><iframe loading="lazy" title="Map to Chop and Stach" src="https://www.google.com/maps?q=7354+Stoney+Creek+Dr,+Highland,+CA+92346&output=embed"></iframe></div>
+  </div>
+</section></div>
+
+<footer><div class="wrap"><span><b>Chop &amp; Stach</b> &nbsp;Barber · Highland, CA</span><span>Cuts · Fades · Shaves · Hot towels</span></div></footer>
 <script>
-const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
 </body>
