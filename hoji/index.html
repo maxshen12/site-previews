@@ -184,31 +184,39 @@ footer .barcode{width:160px;height:28px;margin:0}
 @media(max-width:900px){.heroim{padding:1.2rem 1.2rem 1.5rem}.win{height:auto;width:100%;aspect-ratio:auto}.shot .heroim .win img{flex:none;aspect-ratio:4/5;height:auto}}
 
 /* motion: boxy / stepped / techy */
-@keyframes boot{0%{transform:scaleY(.012) scaleX(.2);opacity:1}40%{transform:scaleY(.012) scaleX(1)}100%{transform:none}}
+@keyframes boot{0%{transform:scaleY(.012) scaleX(.2)}40%{transform:scaleY(.012) scaleX(1)}100%{transform:none}}
 @keyframes shad{from{box-shadow:0 0 0 var(--ink)}to{box-shadow:5px 5px 0 var(--ink)}}
-@keyframes wipe{from{clip-path:inset(0 calc(100% - 1px) 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes wl{from{clip-path:inset(0 100% 0 0);opacity:1}to{clip-path:inset(0);opacity:1}}
+@keyframes wr{from{clip-path:inset(0 0 0 100%);opacity:1}to{clip-path:inset(0);opacity:1}}
+@keyframes wd{from{clip-path:inset(0 0 100% 0);opacity:1}to{clip-path:inset(0);opacity:1}}
+@keyframes wu{from{clip-path:inset(100% 0 0 0);opacity:1}to{clip-path:inset(0);opacity:1}}
+@keyframes wc{from{clip-path:inset(0 50%);opacity:1}to{clip-path:inset(0);opacity:1}}
+@keyframes wy{from{clip-path:inset(50% 0);opacity:1}to{clip-path:inset(0);opacity:1}}
+@keyframes gl{0%{opacity:0}15%{opacity:1;transform:translateX(-6px);clip-path:inset(30% 0 40% 0)}30%{opacity:0}45%{opacity:1;transform:translateX(4px);clip-path:inset(0 0 55% 0)}60%{opacity:1;transform:none;clip-path:inset(45% 0 0 0)}100%{opacity:1;transform:none;clip-path:inset(0)}}
 @keyframes blink{50%{opacity:0}}
 @keyframes scan{from{transform:translateY(-100%)}to{transform:translateY(105%)}}
-.js .win{transform-origin:50% 50%;animation:boot .9s steps(9,end) .25s both,shad .3s steps(3,end) 1.2s both}
-.js .win img{animation:wipe .9s steps(10,end) 1.15s both}
-.js .hero h1 span{animation:wipe .6s steps(6,end) .9s both}
-.js .hero .slip>*{animation:wipe .7s steps(7,end) both}
-.js .hero .slip>*:nth-child(1){animation-delay:.1s}.js .hero .slip>*:nth-child(2){animation-delay:.3s}.js .hero .slip>*:nth-child(3){animation-delay:.55s}
-.cur{display:inline-block;width:.55em;height:1em;background:currentColor;vertical-align:-.15em;margin-left:2px;animation:blink 1s steps(1) infinite}
-.js .rv{clip-path:inset(0 calc(100% - 1px) 0 0)}
-.js .rv.in{animation:wipe .65s steps(8,end) var(--d,0s) both}
+@keyframes inv{0%,100%{background:transparent;color:inherit}50%{background:var(--ink);color:var(--paper)}}
+.js .win{transform-origin:50% 50%;animation:boot .5s steps(6,end) .15s both,shad .2s steps(2,end) .7s both}
+.js .win img{animation:wd .45s steps(6,end) .65s both}
+.js .hero h1 span{animation:wl .35s steps(4,end) .6s both}
+.js .hero .slip>*{animation:wl .4s steps(5,end) both}
+.js .hero .slip>*:nth-child(1){animation-delay:.05s}.js .hero .slip>*:nth-child(2){animation:wu .4s steps(5,end) .2s both}.js .hero .slip>*:nth-child(3){animation:wr .4s steps(5,end) .35s both}
+.cur{display:inline-block;width:.55em;height:1em;background:currentColor;vertical-align:-.12em;margin-left:3px;animation:blink 1s steps(1) infinite}
+.hero h1 .cur{width:.45em;height:.85em;background:var(--red);vertical-align:-.05em}
+.js .rv{opacity:0}
+.js .rv.in{animation:var(--a,wl) var(--t,.38s) steps(var(--s,5),end) var(--d,0s) both}
 .js .photos .im,.js .merch .im,.js .journal .ph{position:relative}
 .js .scan:after{content:"";position:absolute;left:0;right:0;top:0;height:100%;background:linear-gradient(transparent 0,transparent 92%,var(--red) 92%,var(--red) 100%);mix-blend-mode:multiply;pointer-events:none;opacity:0}
-.js .rv.in .scan:after{opacity:.85;animation:scan .8s steps(10,end) var(--d,0s) both}
-.photos .cell,.merch .pic,.journal article{transition:background .15s}
+.js .rv.in .scan:after{opacity:.85;animation:scan .5s steps(8,end) var(--d,0s) both}
+.flip{animation:inv .18s steps(1) 2}
+.photos .lab,.merch .lab,.journal .meta{transition:background .1s steps(1),color .1s steps(1)}
 .photos .cell:hover .lab,.merch .pic:hover .lab,.journal article:hover .meta{background:var(--ink);color:var(--paper)}
-.photos .lab,.merch .lab,.journal .meta{transition:background .12s steps(2),color .12s steps(2)}
-.btns a{transition:background .12s steps(2),color .12s steps(2)}
-.cats .cell{transition:background .12s steps(2),color .12s steps(2);cursor:default}
+.btns a{transition:background .1s steps(1),color .1s steps(1)}
+.cats .cell{transition:background .1s steps(1),color .1s steps(1);cursor:default}
 .cats .cell:hover{background:var(--ink);color:var(--paper)}
-.gcard{transition:transform .2s steps(3),box-shadow .2s steps(3)}
+.gcard{transition:transform .15s steps(2),box-shadow .15s steps(2)}
 .gcard:hover{box-shadow:9px 9px 0 var(--ink)}
-@media(prefers-reduced-motion:reduce){.js .rv{clip-path:none}.js .scan:after{display:none}.cur{animation:none}}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1}.js .scan:after{display:none}.cur{animation:none}}
 </style>
 </head>
 <body>
@@ -361,22 +369,35 @@ document.querySelectorAll('.it[data-img]').forEach(it=>it.addEventListener('clic
 document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
 
 (()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-const CH='!<>-_/[]{}=+*^?#01';
-const scramble=el=>{const t=el.textContent;if(!t.trim())return;let f=0;const n=14;const id=setInterval(()=>{f++;el.textContent=t.split('').map((c,i)=>c===' '||i<t.length*f/n?c:CH[Math.random()*CH.length|0]).join('');if(f>=n){clearInterval(id);el.textContent=t}},38)};
-const tb=document.querySelector('.win .tb span');if(tb){const t=tb.textContent;tb.textContent='';let i=0;setTimeout(()=>{const id=setInterval(()=>{tb.textContent=t.slice(0,++i);if(i>=t.length){clearInterval(id);tb.insertAdjacentHTML('beforeend','<span class="cur"></span>');setTimeout(()=>tb.querySelector('.cur')?.remove(),2600)}},45)},1250)}
-const rv=[];
-const add=(el,d)=>{el.classList.add('rv');el.style.setProperty('--d',d+'s');rv.push(el)};
-document.querySelectorAll('.cats .cell,.photos .cell,.merch>.cell,.journal article,.jhead .cell,.two .cell,.gift>.cell,.visit>.cell,footer>.cell,.menu>.cell').forEach(el=>{const i=[...el.parentElement.children].indexOf(el);add(el,Math.min(i,6)*.07)});
+const CH='!<>-_/[]{}=+*^?#01',DG='0123456789';
+const scramble=(el,set=CH,n=9)=>{const t=el.textContent;if(!t.trim()||el._s)return;el._s=1;let f=0;const id=setInterval(()=>{f++;el.textContent=t.split('').map((c,i)=>c===' '||c==='.'||i<t.length*f/n?c:set[Math.random()*set.length|0]).join('');if(f>=n){clearInterval(id);el.textContent=t;el._s=0}},30)};
+const type=(el,ms=38,keep=false,delay=0)=>{const t=el.textContent;el.textContent='\u00a0';setTimeout(()=>{el.textContent='';const c=document.createElement('span');c.className='cur';const tx=document.createTextNode('');el.append(tx,c);let i=0;const id=setInterval(()=>{tx.data=t.slice(0,++i);if(i>=t.length){clearInterval(id);if(!keep)setTimeout(()=>c.remove(),1800)}},ms)},delay)};
+/* hero: title bar types, blinking cursor stays at end of headline */
+const tb=document.querySelector('.win .tb span');if(tb)type(tb,32,false,700);
+const h1=document.querySelector('.hero h1');if(h1){const c=document.createElement('span');c.className='cur';h1.append(c)}
+/* reveal setup: mixed directions per cell */
+const DIRS=['wl','wd','wr','wu','wc','wy','gl'];
+const rv=[];let k=0;
+const add=(el,d,a,t,st)=>{el.classList.add('rv');el.style.setProperty('--d',d+'s');el.style.setProperty('--a',a);if(t)el.style.setProperty('--t',t+'s');if(st)el.style.setProperty('--s',st);rv.push(el)};
+document.querySelectorAll('.cats .cell,.photos .cell,.merch>.cell,.journal article,.jhead .cell,.two .cell,.gift>.cell,.visit>.cell,footer>.cell,.menu .right').forEach(el=>{const i=[...el.parentElement.children].indexOf(el);const a=DIRS[(k++*5+i*3)%DIRS.length];add(el,Math.min(i,5)*.05,a,a==='gl'?.42:0,a==='gl'?7:0)});
+/* receipt prints top-down, line by line */
+document.querySelectorAll('.menu .receipt>*').forEach((el,i)=>add(el,Math.min(i,24)*.028,'wd',.16,2));
 document.querySelectorAll('.photos .im,.merch .im,.journal .ph').forEach(el=>el.classList.add('scan'));
-const io2=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');io2.unobserve(t);
+/* headings that type themselves */
+const typers=new Set([...document.querySelectorAll('.big,.receipt h3>span:first-child')]);
+typers.forEach(el=>{el._t=el.textContent});
+const fire=t=>{if(t.classList.contains('in'))return;t.classList.add('in');
  const d=parseFloat(t.style.getPropertyValue('--d'))||0;
- t.querySelectorAll('.scan').forEach(x=>x.style.setProperty('--d',(d+.2)+'s'));
- setTimeout(()=>t.querySelectorAll('.lab span,.meta span,.capt span').forEach(scramble),d*1000+250);
- setTimeout(()=>{t.classList.remove('rv','in');t.querySelectorAll('.scan').forEach(x=>x.classList.remove('scan'))},d*1000+1400)}),{threshold:0,rootMargin:'0px 0px -40px 0px'});
-rv.forEach(el=>io2.observe(el));
-const sweep=()=>{const H=innerHeight-30;for(let i=rv.length-1;i>=0;i--){const el=rv[i];if(el.classList.contains('in')){rv.splice(i,1);continue}if(el.offsetParent===null){el.classList.remove('rv');rv.splice(i,1);continue}const r=el.getBoundingClientRect();if(r.top<H&&r.bottom>0){io2.unobserve(el);el.classList.add('in');const d=parseFloat(el.style.getPropertyValue('--d'))||0;el.querySelectorAll('.scan').forEach(x=>x.style.setProperty('--d',(d+.2)+'s'));setTimeout(()=>el.querySelectorAll('.lab span,.meta span,.capt span').forEach(scramble),d*1000+250);setTimeout(()=>{el.classList.remove('rv','in');el.querySelectorAll('.scan').forEach(x=>x.classList.remove('scan'))},d*1000+1400);rv.splice(i,1)}}};
-addEventListener('scroll',sweep,{passive:true});addEventListener('resize',sweep);setTimeout(sweep,300);
-document.querySelectorAll('.photos .cell,.merch .pic,.journal article').forEach(c=>c.addEventListener('mouseenter',()=>c.querySelectorAll('.lab span,.meta span').forEach(scramble)));
+ t.querySelectorAll('.scan').forEach(x=>x.style.setProperty('--d',(d+.12)+'s'));
+ setTimeout(()=>{t.querySelectorAll('.lab span,.meta span,.capt span').forEach(x=>scramble(x));t.querySelectorAll('.l span').forEach(x=>scramble(x,DG,7));
+  [t,...t.querySelectorAll('*')].filter(x=>typers.has(x)).forEach(x=>{typers.delete(x);type(x,30,false)})},d*1000+120);
+ setTimeout(()=>{t.classList.remove('rv','in');t.querySelectorAll('.scan').forEach(x=>x.classList.remove('scan'))},d*1000+900)};
+const sweep=()=>{const H=innerHeight-30;document.querySelectorAll('.rv:not(.in)').forEach(el=>{const r=el.getBoundingClientRect();if(r.height===0&&r.width===0)return;if(r.top<H&&r.bottom>0)fire(el)})};
+addEventListener('scroll',sweep,{passive:true});addEventListener('resize',sweep);addEventListener('load',sweep);setTimeout(sweep,150);setInterval(sweep,600);
+/* hover: labels re-scramble, tiles flash-invert like a toggle */
+document.querySelectorAll('.photos .cell,.merch .pic,.journal article').forEach(c=>c.addEventListener('mouseenter',()=>c.querySelectorAll('.lab span,.meta span').forEach(x=>scramble(x))));
+document.querySelectorAll('.receipt .it').forEach(it=>it.addEventListener('mouseenter',()=>{const p=it.querySelector('.l span');if(p)scramble(p,DG,6)}));
+document.querySelectorAll('.btns a,nav a.cell').forEach(b=>b.addEventListener('mouseenter',()=>{b.classList.remove('flip');void b.offsetWidth;b.classList.add('flip')}));
 })();
 </script>
 </body>
