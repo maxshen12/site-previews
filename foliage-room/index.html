@@ -20,19 +20,27 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem
 nav ul{display:flex;gap:2rem;list-style:none;font-size:.95rem}
 nav ul a{text-decoration:none}
 nav .call{font-weight:700;color:var(--clay);text-decoration:none}
-.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:4vw;padding:4.5rem 5vw 4rem;align-items:center}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:5vw;padding:4.5rem 5vw 5rem;align-items:center;background:var(--leaf);color:var(--cream);overflow:hidden}
 .eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;color:var(--clay);font-weight:700}
-.hero h1{font-family:"DM Serif Display";font-weight:400;font-size:clamp(2.8rem,5.6vw,4.8rem);line-height:1.02;color:var(--leaf);margin:.6rem 0 1.2rem}
-.hero h1 em{font-style:normal;color:var(--clay)}
-.hero p{font-size:1.12rem;max-width:30rem;color:#3f4b42}
+.hero .eyebrow{color:#e3a882}
+.hero h1{font-family:"DM Serif Display";font-weight:400;font-size:clamp(2.8rem,5.6vw,4.8rem);line-height:1.02;color:var(--cream);margin:.6rem 0 1.2rem}
+.hero h1 em{font-style:italic;color:#c9dcb9}
+.hero p{font-size:1.12rem;max-width:30rem;color:#d5ddd0}
+.hero .btn{background:var(--cream);color:var(--leaf)}
+.hero .btn:hover{background:#fff}
+.hero .link{border-color:var(--cream)}
+.hero .link:hover{color:#e3a882;border-color:#e3a882}
 .actions{display:flex;gap:1rem;margin-top:2rem;flex-wrap:wrap;align-items:center}
 .btn{background:var(--leaf);color:#fff;text-decoration:none;padding:.9rem 1.5rem;border-radius:4px;font-weight:700}
 .link{text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:2px}
-.stat{margin-top:2.4rem;display:flex;gap:2.4rem;font-size:.9rem;color:#56615a}
-.stat b{display:block;font-family:"DM Serif Display";font-weight:400;font-size:2rem;color:var(--leaf);line-height:1}
+.stat{margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid rgba(247,243,234,.2);display:flex;gap:2.6rem;font-size:.9rem;color:#b9c6b5;max-width:30rem}
+.stat b{display:block;font-family:"DM Serif Display";font-weight:400;font-size:2.2rem;color:var(--cream);line-height:1}
 .heroimg{position:relative}
-.heroimg img{display:block;width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:4px}
-.heroimg .tag{position:absolute;left:-1.2rem;bottom:1.6rem;background:var(--cream);padding:.9rem 1.2rem;border-radius:4px;box-shadow:0 8px 24px rgba(0,0,0,.12);font-size:.9rem;max-width:15rem}
+.heroimg img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.heroimg .frame{border-radius:46% 6px 46% 6px!important}
+.heroimg .mini{position:absolute;left:-2.4rem;bottom:-1.6rem;width:34%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:8px solid var(--leaf);box-shadow:0 0 0 2px #c9dcb9;animation:pop .8s cubic-bezier(.2,.7,.2,1) 1.3s both}
+.heroimg .mini img{aspect-ratio:1}
+.heroimg .tag{position:absolute;right:-.6rem;top:2rem;left:auto;bottom:auto;color:var(--ink);background:var(--cream);padding:.9rem 1.2rem;border-radius:4px;box-shadow:0 8px 24px rgba(0,0,0,.12);font-size:.9rem;max-width:15rem}
 .heroimg .tag b{display:block;color:var(--leaf)}
 section{padding:5rem 5vw}
 h2{font-family:"DM Serif Display";font-weight:400;font-size:clamp(2rem,3.6vw,3rem);color:var(--leaf);line-height:1.05;margin:.5rem 0 1rem}
@@ -46,10 +54,17 @@ h2{font-family:"DM Serif Display";font-weight:400;font-size:clamp(2rem,3.6vw,3re
 .shopimgs{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .shopimgs img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
 .shopimgs img:nth-child(2){margin-top:3rem}
+.offer{display:grid;grid-template-columns:1fr 1fr;gap:0 2rem;margin-top:1.8rem;border-top:1px solid #d6d0c2}
+.offer div{padding:1.1rem 0;border-bottom:1px solid #d6d0c2}
+.offer b{display:block;font-family:"DM Serif Display";font-weight:400;font-size:1.35rem;color:var(--leaf)}
+.offer span{font-size:.92rem;color:#5d675f}
+.shop .when{display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap;margin-top:1.8rem}
+.shop .when p{font-size:.95rem;color:#4a554d}
+.shop .when p b{color:var(--leaf)}
 .why{list-style:none;margin-top:1.6rem;display:grid;gap:1rem}
 .why li{padding-left:1.4rem;position:relative}
 .why li:before{content:"";position:absolute;left:0;top:.6rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--clay)}
-.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:0;overflow:hidden}
 .strip img{width:100%;height:280px;object-fit:cover}
 .visit{display:grid;grid-template-columns:1fr 1.2fr;gap:4vw}
 .hours{margin-top:1.4rem;width:100%;border-collapse:collapse;font-size:1rem}
@@ -64,7 +79,9 @@ footer b{font-family:"DM Serif Display";font-weight:400;font-size:1.3rem;color:#
  nav ul{display:none}
  .hero,.shop,.visit{grid-template-columns:1fr}
  .hero{padding:3rem 6vw}
- .heroimg .tag{left:.8rem;bottom:.8rem}
+ .heroimg .tag{right:.6rem;top:.8rem}
+ .heroimg .mini{left:.4rem;bottom:-1rem;width:30%}
+ .offer{grid-template-columns:1fr}
  .pgrid{grid-template-columns:1fr 1fr;gap:1rem}
  .strip{grid-template-columns:1fr 1fr}.strip img{height:180px}
  section{padding:3.6rem 6vw}
@@ -110,6 +127,7 @@ footer b{font-family:"DM Serif Display";font-weight:400;font-size:1.3rem;color:#
  </div>
  <div class="heroimg">
   <div class="frame"><img src="img/hero.jpg" alt="The shop floor filled with plants"></div>
+  <div class="mini"><img src="img/jewel.jpg" alt="Jewel orchids"></div>
   <div class="tag"><b>414 Tennessee St, Ste P</b>Inside the Elite Detailing building</div>
  </div>
 </header>
@@ -130,8 +148,16 @@ footer b{font-family:"DM Serif Display";font-weight:400;font-size:1.3rem;color:#
   <img class="reveal" style="--d:.18s" src="img/stand.jpg" alt="Wicker plant stand" loading="lazy">
  </div>
  <div class="reveal" style="--d:.1s">
+  <div class="eyebrow">Visit us</div>
   <h2>The shop</h2>
   <p class="lead">Inside the Elite Detailing building at 414 Tennessee St, Suite P.</p>
+  <div class="offer">
+   <div><b>Rare plants</b><span>Alocasias, jewel orchids and more.</span></div>
+   <div><b>Houseplants</b><span>Everyday, easy-care plants.</span></div>
+   <div><b>Care advice</b><span>Ask about any plant in the shop.</span></div>
+   <div><b>Gifts</b><span>Plants and plant gifts.</span></div>
+  </div>
+  <div class="when"><a class="btn" href="#visit">See hours</a><p><b>Tuesday – Sunday</b> · Closed Mondays</p></div>
  </div>
 </section>
 

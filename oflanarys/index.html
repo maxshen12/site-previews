@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>document.documentElement.classList.add("js")</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>O'Flanary's Emporium · Hand-painted gifts &amp; painting classes · Redlands</title>
@@ -74,6 +75,22 @@ footer b{font-family:"Libre Caslon Text";color:var(--ink)}
  section{padding:3.6rem 6vw}
  nav{gap:1.2rem}
 }
+</style>
+<style>
+/* motion */
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.js .hero .txt>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.js .hero .txt>*:nth-child(1){animation-delay:.35s}.js .hero .txt>*:nth-child(2){animation-delay:.47s}.js .hero .txt>*:nth-child(3){animation-delay:.59s}.js .hero .txt>*:nth-child(4){animation-delay:.71s}
+.hero h1 b{position:relative;white-space:nowrap}
+.hero h1 b:after{content:"";position:absolute;left:0;right:.2em;bottom:-.06em;height:3px;background:var(--red);transform-origin:left;animation:ul .8s cubic-bezier(.2,.7,.2,1) 1.2s both}
+@keyframes ul{from{transform:scaleX(0)}to{transform:none}}
+.shelf figure{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.shelf figure:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 18px 30px -18px rgba(42,36,32,.5)}
+.shelf figure img{transition:filter .35s}
+.js .rv{opacity:0;translate:0 26px;rotate:var(--rr,0deg);transition:opacity .9s cubic-bezier(.2,.7,.2,1),translate .9s cubic-bezier(.2,.7,.2,1),rotate .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;translate:none;rotate:0deg}
+.js .shelf figure.rv{--rr:-3deg}.js .shelf figure.rv:nth-child(even){--rr:3deg}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;translate:none;rotate:0deg;clip-path:none}}
 </style>
 </head>
 <body>
@@ -149,5 +166,19 @@ footer b{font-family:"Libre Caslon Text";color:var(--ink)}
 </section>
 
 <footer><b>O'Flanary's Emporium</b> · 409 Orange St, Redlands · (909) 793-9712</footer>
+<script>
+(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const items=[];
+const grid=el=>{const d=getComputedStyle(el).display;return(d.includes('grid')||d.includes('flex'))&&el.children.length>=2&&el.tagName!=='UL'};
+const add=(el,d)=>{if(el.offsetHeight<4)return;el.classList.add('rv');el.style.setProperty('--d',d+'s');items.push(el)};
+const mark=(el,depth)=>{[...el.children].forEach(c=>{
+ if(grid(c)&&depth>0||c.classList.contains('shelf')||c.classList.contains('pair')||c.classList.contains('hours')){[...c.children].forEach((g,i)=>add(g,Math.min(i,5)*.1))}
+ else if(depth<1&&c.children.length>1)mark(c,depth+1);
+ else add(c,0)})};
+document.querySelectorAll('body>section').forEach(s=>mark(s,0));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');io.unobserve(t);
+ setTimeout(()=>{t.classList.remove('rv','in');t.style.removeProperty('--d')},1600)}),{threshold:.12,rootMargin:'0px 0px -50px 0px'});
+items.forEach(el=>io.observe(el))})();
+</script>
 </body>
 </html>
