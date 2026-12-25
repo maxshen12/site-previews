@@ -399,10 +399,10 @@ addEventListener('scroll',sweep,{passive:true});addEventListener('resize',sweep)
 /* hover: labels re-scramble, tiles flash-invert like a toggle */
 /* passive glitches: every few seconds something on screen briefly breaks up */
 const GT='.hero h1 span,.htr,.stamp,.gcard .nm,.jhead .cell:first-child,.big,.receipt .head b,.cats .cell,.capt';
-const GI='.win img,.photos .im img,.merch .im img,.journal .ph img,.visit.row>.im img';
+const GI='.win img';
 const vis=el=>{const r=el.getBoundingClientRect();return r.height>0&&r.bottom>60&&r.top<innerHeight-20&&!el.closest('.rv')};
 const hit=(el,c)=>{el.classList.remove(c);void el.offsetWidth;el.classList.add(c);setTimeout(()=>el.classList.remove(c),420)};
-const zap=()=>{if(!document.hidden){const img=Math.random()<.45;const pool=[...document.querySelectorAll(img?GI:GT)].filter(vis);if(pool.length){const el=pool[Math.random()*pool.length|0];const c=img?'gxi':'gx';hit(el,c);if(Math.random()<.3)setTimeout(()=>hit(el,c),480)}}
+const zap=()=>{if(!document.hidden){const img=Math.random()<.12;const pool=[...document.querySelectorAll(img?GI:GT)].filter(vis);if(pool.length){const el=pool[Math.random()*pool.length|0];const c=img?'gxi':'gx';hit(el,c);if(Math.random()<.3)setTimeout(()=>hit(el,c),480)}}
  setTimeout(zap,1800+Math.random()*2800)};
 setTimeout(()=>document.documentElement.classList.add('settled'),1600);setTimeout(zap,2200);
 /* HOJI 喫茶 outline glitches on its own, fast and often */
