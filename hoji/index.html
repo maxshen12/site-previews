@@ -216,7 +216,12 @@ footer .barcode{width:160px;height:28px;margin:0}
 .cats .cell:hover{background:var(--ink);color:var(--paper)}
 .gcard{transition:transform .15s steps(2),box-shadow .15s steps(2)}
 .gcard:hover{box-shadow:9px 9px 0 var(--ink)}
-@media(prefers-reduced-motion:reduce){.js .rv{opacity:1}.js .scan:after{display:none}.cur{animation:none}}
+@keyframes gxt{0%,100%{transform:none;text-shadow:none;clip-path:none}10%{transform:translate(-3px,0);text-shadow:3px 0 var(--red),-3px 0 #19b8c4;clip-path:inset(10% 0 55% 0)}25%{transform:translate(4px,0);clip-path:inset(60% 0 8% 0)}40%{transform:translate(-2px,1px);text-shadow:-2px 0 var(--red),2px 0 #19b8c4;clip-path:inset(30% 0 30% 0)}55%{transform:none;text-shadow:2px 0 var(--red),-2px 0 #19b8c4;clip-path:none}70%{transform:translate(2px,0);clip-path:inset(0 0 70% 0)}85%{transform:none;text-shadow:none;clip-path:none}}
+@keyframes gxi{0%,100%{transform:none;filter:none;clip-path:none}12%{transform:translate(-8px,0);filter:contrast(1.6) saturate(1.8) hue-rotate(-25deg);clip-path:inset(18% 0 52% 0)}26%{transform:translate(6px,0);clip-path:inset(62% 0 10% 0)}38%{transform:none;filter:none;clip-path:none}52%{transform:translate(-4px,0);filter:invert(.12) contrast(1.4);clip-path:inset(40% 0 35% 0)}66%{transform:none;filter:none;clip-path:none}}
+html.js.settled .win,html.js.settled .win img,html.js.settled .hero h1 span,html.js.settled .hero .slip>*:nth-child(n){animation:none}
+.gx{animation:gxt .32s steps(1,end) 1!important}
+.gxi{animation:gxi .36s steps(1,end) 1!important}
+@media(prefers-reduced-motion:reduce){.gx,.gxi{animation:none!important}.js .rv{opacity:1}.js .scan:after{display:none}.cur{animation:none}}
 </style>
 </head>
 <body>
@@ -376,7 +381,7 @@ const type=(el,ms=38,keep=false,delay=0)=>{const t=el.textContent;el.textContent
 const tb=document.querySelector('.win .tb span');if(tb)type(tb,32,true,700);
 const h1=document.querySelector('.hero h1');if(h1){const c=document.createElement('span');c.className='cur';h1.append(c)}
 /* reveal setup: mixed directions per cell */
-const DIRS=['wl','wd','wr','wu','wc','wy'];
+const DIRS=['wl','wd','wr','wu','wc','wy','gl'];
 const rv=[];let k=0;
 const add=(el,d,a,t,st)=>{el.classList.add('rv');el.style.setProperty('--d',d+'s');el.style.setProperty('--a',a);if(t)el.style.setProperty('--t',t+'s');if(st)el.style.setProperty('--s',st);rv.push(el)};
 document.querySelectorAll('.cats .cell,.photos .cell,.merch>.cell,.journal article,.jhead .cell,.two .cell,.gift>.cell,.visit>.cell,footer>.cell,.menu .right').forEach(el=>{const i=[...el.parentElement.children].indexOf(el);const a=DIRS[(k++*5+i*3)%DIRS.length];add(el,Math.min(i,5)*.05,a,a==='gl'?.42:0,a==='gl'?7:0)});
@@ -393,6 +398,14 @@ const fire=t=>{if(t.classList.contains('in'))return;t.classList.add('in');
 const sweep=()=>{const H=innerHeight-30;document.querySelectorAll('.rv:not(.in)').forEach(el=>{const r=el.getBoundingClientRect();if(r.height===0&&r.width===0)return;if(r.top<H&&r.bottom>0)fire(el)})};
 addEventListener('scroll',sweep,{passive:true});addEventListener('resize',sweep);addEventListener('load',sweep);setTimeout(sweep,150);setInterval(sweep,600);
 /* hover: labels re-scramble, tiles flash-invert like a toggle */
+/* passive glitches: every few seconds something on screen briefly breaks up */
+const GT='.hero h1 span,.merch .ol,.htr,.stamp,.gcard .nm,.jhead .cell:first-child,.big,.receipt .head b,.cats .cell,.capt';
+const GI='.win img,.photos .im img,.merch .im img,.journal .ph img,.visit.row>.im img';
+const vis=el=>{const r=el.getBoundingClientRect();return r.height>0&&r.bottom>60&&r.top<innerHeight-20&&!el.closest('.rv')};
+const hit=(el,c)=>{el.classList.remove(c);void el.offsetWidth;el.classList.add(c);setTimeout(()=>el.classList.remove(c),420)};
+const zap=()=>{if(!document.hidden){const img=Math.random()<.45;const pool=[...document.querySelectorAll(img?GI:GT)].filter(vis);if(pool.length){const el=pool[Math.random()*pool.length|0];const c=img?'gxi':'gx';hit(el,c);if(Math.random()<.3)setTimeout(()=>hit(el,c),480)}}
+ setTimeout(zap,1800+Math.random()*2800)};
+setTimeout(()=>document.documentElement.classList.add('settled'),1600);setTimeout(zap,2200);
 })();
 </script>
 </body>
