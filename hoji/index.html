@@ -223,6 +223,22 @@ html.js.settled .win,html.js.settled .win img,html.js.settled .hero h1 span,html
 .gxf{animation:gxt .17s steps(1,end) 1!important}
 .gxi{animation:gxi .36s steps(1,end) 1!important}
 @media(prefers-reduced-motion:reduce){.gx,.gxi{animation:none!important}.js .rv{opacity:1}.js .scan:after{display:none}.cur{animation:none}}
+nav .tog{display:none;font:inherit;font-size:12px;background:var(--paper);color:var(--ink);border:0;cursor:pointer;align-items:center;justify-content:space-between;gap:.6rem;text-align:left}
+nav .tog i{width:14px;height:10px;border-block:1.5px solid currentColor;position:relative;flex:none}
+nav .tog i:after{content:"";position:absolute;left:0;right:0;top:50%;border-top:1.5px solid currentColor;transform:translateY(-50%)}
+nav.open .tog{background:var(--ink);color:var(--paper)}
+nav.open .tog i{border-color:transparent}nav.open .tog i:after{transform:translateY(-50%) rotate(45deg)}
+nav.open .tog i:before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1.5px solid currentColor;transform:translateY(-50%) rotate(-45deg)}
+@media(max-width:900px){
+  nav.row{grid-template-columns:auto 1fr auto}
+  nav .brand{grid-row:1;grid-column:1}nav .tog{display:flex;grid-row:1;grid-column:2}nav .go{grid-row:1;grid-column:3}
+  nav.row>.cell+.cell{border-top:0;border-left:var(--b)}
+  nav.open a.cell:not(.brand):not(.go){display:flex;grid-column:1/-1;border-left:0!important;border-top:var(--b);padding-block:.95rem;font-size:14px;background:var(--paper)}
+  nav.open a.cell:not(.brand):not(.go):before{content:"0" counter(nv);counter-increment:nv;color:var(--red);font-size:11px;width:2.2rem}
+  nav.open{counter-reset:nv}
+  .js nav.open a.cell:not(.brand):not(.go){animation:wl .22s steps(3,end) both}
+  nav.open a.cell:nth-of-type(3){animation-delay:.03s!important}nav.open a.cell:nth-of-type(4){animation-delay:.06s!important}nav.open a.cell:nth-of-type(5){animation-delay:.09s!important}nav.open a.cell:nth-of-type(6){animation-delay:.12s!important}
+}
 </style>
 </head>
 <body>
@@ -230,6 +246,7 @@ html.js.settled .win,html.js.settled .win img,html.js.settled .hero h1 span,html
 
 <nav class="row">
   <a class="cell brand" href="#"><span class="stamp jp"><span><small>hoji</small>茶馆</span></span><b>hoji</b></a>
+  <button class="cell tog" type="button" aria-expanded="false" aria-label="Open menu"><span>menu</span><i></i></button>
   <a class="cell" href="#menu">menu</a>
   <a class="cell" href="#room">photos</a>
   <a class="cell" href="#journal">journal</a>
@@ -358,6 +375,7 @@ html.js.settled .win,html.js.settled .win img,html.js.settled .hero h1 span,html
 </div>
 
 <script>
+{const nv=document.querySelector('nav.row'),tg=nv.querySelector('.tog');const set=o=>{nv.classList.toggle('open',o);tg.setAttribute('aria-expanded',o);tg.setAttribute('aria-label',o?'Close menu':'Open menu');tg.querySelector('span').textContent=o?'close':'menu'};tg.addEventListener('click',()=>set(!nv.classList.contains('open')));nv.querySelectorAll('a.cell:not(.brand):not(.go)').forEach(a=>a.addEventListener('click',()=>set(false)));addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.05});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 const vimg=document.getElementById('vimg'),vname=document.getElementById('vname');
