@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>document.documentElement.classList.add("js")</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Noah's Arf · Dog grooming on Redlands Blvd</title>
@@ -61,6 +62,15 @@ footer b{font-family:"Young Serif";font-weight:400;color:var(--navy);font-size:1
  .visit{grid-template-columns:1fr}
  section{padding:3.6rem 6vw}
 }
+</style>
+<style>
+/* scroll reveal */
+.js .rv{opacity:0;translate:0 22px;transition:opacity .8s cubic-bezier(.2,.7,.2,1),translate .8s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;translate:none}
+@keyframes heroin{from{opacity:0;translate:0 14px}to{opacity:1;translate:none}}
+.js .hero>*{animation:heroin .9s cubic-bezier(.2,.7,.2,1) both}
+.js .hero>*:nth-child(2){animation-delay:.15s}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;translate:none;transition:none}.js .hero>*{animation:none}}
 </style>
 </head>
 <body>
@@ -126,5 +136,19 @@ footer b{font-family:"Young Serif";font-weight:400;color:var(--navy);font-size:1
 </section>
 
 <footer><span><b>Noah's Arf</b> · Dog grooming</span><span>216 E Redlands Blvd, Redlands · (909) 335-1938</span></footer>
+<script>
+(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const items=[];
+const grid=el=>{const d=getComputedStyle(el).display;return(d.includes('grid')||d.includes('flex'))&&el.children.length>=3};
+const add=(el,d)=>{if(el.offsetHeight<4)return;el.classList.add('rv');el.style.transitionDelay=d+'s';items.push(el)};
+const mark=(el,depth)=>{[...el.children].forEach(c=>{
+ if(grid(c)){[...c.children].forEach((g,i)=>add(g,Math.min(i,5)*.08))}
+ else if(depth<1&&c.children.length>1&&[...c.children].some(grid))mark(c,depth+1);
+ else add(c,0)})};
+document.querySelectorAll('body>section,body>.facts,body>.room').forEach(s=>mark(s,0));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');io.unobserve(t);
+ setTimeout(()=>{t.classList.remove('rv','in');t.style.transitionDelay=''},1400)}),{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+items.forEach(el=>io.observe(el))})();
+</script>
 </body>
 </html>
