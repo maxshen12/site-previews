@@ -373,7 +373,7 @@ const CH='!<>-_/[]{}=+*^?#01',DG='0123456789';
 const scramble=(el,set=CH,n=9)=>{const t=el.textContent;if(!t.trim()||el._s)return;el._s=1;let f=0;const id=setInterval(()=>{f++;el.textContent=t.split('').map((c,i)=>c===' '||c==='.'||i<t.length*f/n?c:set[Math.random()*set.length|0]).join('');if(f>=n){clearInterval(id);el.textContent=t;el._s=0}},30)};
 const type=(el,ms=38,keep=false,delay=0)=>{const t=el.textContent;el.textContent='\u00a0';setTimeout(()=>{el.textContent='';const c=document.createElement('span');c.className='cur';const tx=document.createTextNode('');el.append(tx,c);let i=0;const id=setInterval(()=>{tx.data=t.slice(0,++i);if(i>=t.length){clearInterval(id);if(!keep)setTimeout(()=>c.remove(),1800)}},ms)},delay)};
 /* hero: title bar types, blinking cursor stays at end of headline */
-const tb=document.querySelector('.win .tb span');if(tb)type(tb,32,false,700);
+const tb=document.querySelector('.win .tb span');if(tb)type(tb,32,true,700);
 const h1=document.querySelector('.hero h1');if(h1){const c=document.createElement('span');c.className='cur';h1.append(c)}
 /* reveal setup: mixed directions per cell */
 const DIRS=['wl','wd','wr','wu','wc','wy','gl'];
