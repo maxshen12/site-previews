@@ -376,28 +376,23 @@ const type=(el,ms=38,keep=false,delay=0)=>{const t=el.textContent;el.textContent
 const tb=document.querySelector('.win .tb span');if(tb)type(tb,32,true,700);
 const h1=document.querySelector('.hero h1');if(h1){const c=document.createElement('span');c.className='cur';h1.append(c)}
 /* reveal setup: mixed directions per cell */
-const DIRS=['wl','wd','wr','wu','wc','wy','gl'];
+const DIRS=['wl','wd','wr','wu','wc','wy'];
 const rv=[];let k=0;
 const add=(el,d,a,t,st)=>{el.classList.add('rv');el.style.setProperty('--d',d+'s');el.style.setProperty('--a',a);if(t)el.style.setProperty('--t',t+'s');if(st)el.style.setProperty('--s',st);rv.push(el)};
 document.querySelectorAll('.cats .cell,.photos .cell,.merch>.cell,.journal article,.jhead .cell,.two .cell,.gift>.cell,.visit>.cell,footer>.cell,.menu .right').forEach(el=>{const i=[...el.parentElement.children].indexOf(el);const a=DIRS[(k++*5+i*3)%DIRS.length];add(el,Math.min(i,5)*.05,a,a==='gl'?.42:0,a==='gl'?7:0)});
 /* receipt prints top-down, line by line */
 document.querySelectorAll('.menu .receipt>*').forEach((el,i)=>add(el,Math.min(i,24)*.028,'wd',.16,2));
-document.querySelectorAll('.photos .im,.merch .im,.journal .ph').forEach(el=>el.classList.add('scan'));
 /* headings that type themselves */
 const typers=new Set([...document.querySelectorAll('.big,.receipt h3>span:first-child')]);
 typers.forEach(el=>{el._t=el.textContent});
 const fire=t=>{if(t.classList.contains('in'))return;t.classList.add('in');
  const d=parseFloat(t.style.getPropertyValue('--d'))||0;
  t.querySelectorAll('.scan').forEach(x=>x.style.setProperty('--d',(d+.12)+'s'));
- setTimeout(()=>{t.querySelectorAll('.lab span,.meta span,.capt span').forEach(x=>scramble(x));t.querySelectorAll('.l span').forEach(x=>scramble(x,DG,7));
-  [t,...t.querySelectorAll('*')].filter(x=>typers.has(x)).forEach(x=>{typers.delete(x);type(x,30,false)})},d*1000+120);
+ setTimeout(()=>{[t,...t.querySelectorAll('*')].filter(x=>typers.has(x)).forEach(x=>{typers.delete(x);type(x,30,false)})},d*1000+120);
  setTimeout(()=>{t.classList.remove('rv','in');t.querySelectorAll('.scan').forEach(x=>x.classList.remove('scan'))},d*1000+900)};
 const sweep=()=>{const H=innerHeight-30;document.querySelectorAll('.rv:not(.in)').forEach(el=>{const r=el.getBoundingClientRect();if(r.height===0&&r.width===0)return;if(r.top<H&&r.bottom>0)fire(el)})};
 addEventListener('scroll',sweep,{passive:true});addEventListener('resize',sweep);addEventListener('load',sweep);setTimeout(sweep,150);setInterval(sweep,600);
 /* hover: labels re-scramble, tiles flash-invert like a toggle */
-document.querySelectorAll('.photos .cell,.merch .pic,.journal article').forEach(c=>c.addEventListener('mouseenter',()=>c.querySelectorAll('.lab span,.meta span').forEach(x=>scramble(x))));
-document.querySelectorAll('.receipt .it').forEach(it=>it.addEventListener('mouseenter',()=>{const p=it.querySelector('.l span');if(p)scramble(p,DG,6)}));
-document.querySelectorAll('.btns a,nav a.cell').forEach(b=>b.addEventListener('mouseenter',()=>{b.classList.remove('flip');void b.offsetWidth;b.classList.add('flip')}));
 })();
 </script>
 </body>
