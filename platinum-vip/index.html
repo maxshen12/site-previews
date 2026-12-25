@@ -21,10 +21,10 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:1.1rem
 nav ul{display:flex;list-style:none;gap:1.8rem;font-weight:500;font-size:.95rem}
 nav ul a{text-decoration:none}
 .call{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:.6rem 1.1rem;border-radius:4px}
-.hero{position:relative;overflow:hidden;display:grid;grid-template-columns:.9fr 1.1fr;grid-template-rows:100%;background:var(--graphite);height:clamp(500px,calc(100vh - 150px),640px);border-bottom:4px solid var(--orange)}
-.hero .t{position:relative;z-index:2;padding:3rem 3vw 3rem 5vw;display:flex;flex-direction:column;justify-content:center}
+.hero{position:relative;overflow:hidden;display:grid;grid-template-columns:.9fr 1.1fr;background:var(--graphite);min-height:clamp(520px,calc(100vh - 150px),680px);border-bottom:4px solid var(--orange)}
+.hero .t{position:relative;z-index:2;padding:4rem 3vw 4rem 5vw;display:flex;flex-direction:column;justify-content:center}
 .k{font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:.74rem;color:var(--orange)}
-.hero h1{font-family:Kanit;font-weight:600;font-size:clamp(2.6rem,5vw,4.3rem);line-height:1.02;margin:.8rem 0 1.2rem;color:#fff}
+.hero h1{font-family:Kanit;font-weight:600;font-size:clamp(2.4rem,4.3vw,4rem);line-height:1.02;margin:.8rem 0 1.2rem;color:#fff}
 .hero p{max-width:27rem;font-size:1.08rem;color:#c9cbce}
 .hero .btn.g{background:transparent;box-shadow:inset 0 0 0 2px #fff}
 .btns{display:flex;gap:.8rem;margin-top:2rem;flex-wrap:wrap}
@@ -55,11 +55,23 @@ h2{font-family:Kanit;font-weight:600;font-size:clamp(2rem,3.6vw,3rem);line-heigh
 .svc div{border:1px solid #e1e1e1;border-top:4px solid var(--orange);padding:1.5rem;border-radius:4px}
 .svc h3{font-family:Kanit;font-weight:500;font-size:1.3rem;color:var(--graphite)}
 .svc p{color:#5a5d61;font-size:.96rem;margin-top:.3rem}
-.ba{background:var(--graphite);color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center}
-.ba h2{color:#fff}.ba .lead{color:#c9cbce}
-.ba .pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.ba figure img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
-.ba figcaption{font-family:Kanit;font-weight:500;margin-top:.4rem;color:#ffb08f;text-transform:uppercase;letter-spacing:.1em;font-size:.85rem}
+.ba{background:var(--graphite);color:#fff;display:grid;grid-template-columns:.9fr 1.1fr;gap:5vw;align-items:center;position:relative;overflow:hidden}
+.ba:before{content:"";position:absolute;right:-8vw;top:-20%;width:46vw;height:140%;background:#3a3c40;transform:skewX(-14deg)}
+.ba>*{position:relative}
+.ba h2{color:#fff;font-size:clamp(2.2rem,4vw,3.4rem);line-height:1.02}.ba h2 span{color:var(--orange)}
+.ba .lead{color:#c9cbce;margin-top:1rem;max-width:26rem}
+.ba .steps{list-style:none;margin:1.8rem 0 2rem;display:grid;gap:.7rem;counter-reset:s}
+.ba .steps li{counter-increment:s;display:flex;align-items:center;gap:.9rem;color:#e4e5e7;font-weight:500}
+.ba .steps li:before{content:"0" counter(s);font-family:Kanit;font-weight:600;color:var(--orange);border:1.5px solid var(--orange);width:2.2rem;height:2.2rem;display:grid;place-items:center;border-radius:4px;font-size:.85rem}
+.cmp{position:relative;aspect-ratio:4/3;border-radius:6px;overflow:hidden;box-shadow:16px 16px 0 var(--orange);--x:50%;user-select:none;touch-action:pan-y}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.cmp .bf{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+.cmp .bar:after{content:"\2194";position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-size:1.3rem;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp .tg{position:absolute;top:1rem;font-family:Kanit;font-weight:600;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;background:rgba(20,21,23,.75);padding:.35rem .7rem;border-radius:3px;pointer-events:none}
+.cmp .tg.l{left:1rem}.cmp .tg.r{right:1rem;background:var(--orange)}
+.ba .hint{font-size:.85rem;color:#9a9da2;margin-top:1.6rem;text-align:right}
 .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2.2rem}
 .gallery figure{position:relative;overflow:hidden;border-radius:4px;background:var(--graphite)}
 .gallery img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .6s ease}
@@ -134,11 +146,21 @@ footer b{font-family:Kanit;font-weight:600;color:var(--orange);text-transform:up
 
 <section class="ba">
  <div>
-  <h2>Headlight restoration</h2>
+  <div class="k">Before &amp; after</div>
+  <h2>Headlight <span>restoration</span></h2>
+  <p class="lead">Cloudy, yellowed lenses brought back to clear.</p>
+  <ul class="steps"><li>Cloudy, yellowed lens</li><li>Lens restored</li><li>Clear again</li></ul>
+  <a class="btn o" href="tel:+19097981140">Call for a quote</a>
  </div>
- <div class="pair">
-  <figure><img src="img/lens_before.jpg" alt="Headlight before restoration" loading="lazy"><figcaption>Before</figcaption></figure>
-  <figure><img src="img/lens_after.jpg" alt="Headlight after restoration" loading="lazy"><figcaption>After</figcaption></figure>
+ <div>
+  <div class="cmp">
+   <img src="img/lens_after.jpg" alt="Headlight after restoration" loading="lazy">
+   <img class="bf" src="img/lens_before.jpg" alt="Headlight before restoration" loading="lazy">
+   <span class="tg l">Before</span><span class="tg r">After</span>
+   <div class="bar"></div>
+   <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after">
+  </div>
+  <p class="hint">Drag to compare</p>
  </div>
 </section>
 
@@ -191,5 +213,6 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
  setTimeout(()=>{t.classList.remove('rv','in');t.style.transitionDelay=''},1400)}),{threshold:.1,rootMargin:'0px 0px -40px 0px'});
 items.forEach(el=>io.observe(el))})();
 </script>
+<script>document.querySelectorAll('.cmp').forEach(c=>{const i=c.querySelector('input');i.addEventListener('input',()=>c.style.setProperty('--x',i.value+'%'))})</script>
 </body>
 </html>
