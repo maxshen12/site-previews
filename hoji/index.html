@@ -220,6 +220,7 @@ footer .barcode{width:160px;height:28px;margin:0}
 @keyframes gxi{0%,100%{transform:none;filter:none;clip-path:none}12%{transform:translate(-8px,0);filter:contrast(1.6) saturate(1.8) hue-rotate(-25deg);clip-path:inset(18% 0 52% 0)}26%{transform:translate(6px,0);clip-path:inset(62% 0 10% 0)}38%{transform:none;filter:none;clip-path:none}52%{transform:translate(-4px,0);filter:invert(.12) contrast(1.4);clip-path:inset(40% 0 35% 0)}66%{transform:none;filter:none;clip-path:none}}
 html.js.settled .win,html.js.settled .win img,html.js.settled .hero h1 span,html.js.settled .hero .slip>*:nth-child(n){animation:none}
 .gx{animation:gxt .32s steps(1,end) 1!important}
+.gxf{animation:gxt .17s steps(1,end) 1!important}
 .gxi{animation:gxi .36s steps(1,end) 1!important}
 @media(prefers-reduced-motion:reduce){.gx,.gxi{animation:none!important}.js .rv{opacity:1}.js .scan:after{display:none}.cur{animation:none}}
 </style>
@@ -397,13 +398,16 @@ const sweep=()=>{const H=innerHeight-30;document.querySelectorAll('.rv:not(.in)'
 addEventListener('scroll',sweep,{passive:true});addEventListener('resize',sweep);addEventListener('load',sweep);setTimeout(sweep,150);setInterval(sweep,600);
 /* hover: labels re-scramble, tiles flash-invert like a toggle */
 /* passive glitches: every few seconds something on screen briefly breaks up */
-const GT='.hero h1 span,.merch .ol,.htr,.stamp,.gcard .nm,.jhead .cell:first-child,.big,.receipt .head b,.cats .cell,.capt';
+const GT='.hero h1 span,.htr,.stamp,.gcard .nm,.jhead .cell:first-child,.big,.receipt .head b,.cats .cell,.capt';
 const GI='.win img,.photos .im img,.merch .im img,.journal .ph img,.visit.row>.im img';
 const vis=el=>{const r=el.getBoundingClientRect();return r.height>0&&r.bottom>60&&r.top<innerHeight-20&&!el.closest('.rv')};
 const hit=(el,c)=>{el.classList.remove(c);void el.offsetWidth;el.classList.add(c);setTimeout(()=>el.classList.remove(c),420)};
 const zap=()=>{if(!document.hidden){const img=Math.random()<.45;const pool=[...document.querySelectorAll(img?GI:GT)].filter(vis);if(pool.length){const el=pool[Math.random()*pool.length|0];const c=img?'gxi':'gx';hit(el,c);if(Math.random()<.3)setTimeout(()=>hit(el,c),480)}}
  setTimeout(zap,1800+Math.random()*2800)};
 setTimeout(()=>document.documentElement.classList.add('settled'),1600);setTimeout(zap,2200);
+/* HOJI 喫茶 outline glitches on its own, fast and often */
+const kz=()=>{if(!document.hidden){document.querySelectorAll('.merch .ol').forEach(el=>{if(vis(el)&&Math.random()<.7){const n=1+(Math.random()*3|0);for(let j=0;j<n;j++)setTimeout(()=>{el.classList.remove('gxf');void el.offsetWidth;el.classList.add('gxf');setTimeout(()=>el.classList.remove('gxf'),190)},j*210)}})}setTimeout(kz,700+Math.random()*1300)};
+setTimeout(kz,1500);
 })();
 </script>
 </body>
