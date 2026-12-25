@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BK Subs · Sandwiches &amp; frozen yogurt · Loma Linda</title>
+<meta name="description" content="BK Subs on Anderson St in Loma Linda. Pastrami, turkey avocado, the New Yorker, the Texas, plus frozen yogurt. Dine in, take out or delivery.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#e46f25;--green:#3d7a3a;--teal:#0f7f7c;--cream:#fbf5ea;--ink:#1d1b18}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Barlow,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+img{display:block;max-width:100%}
+a{color:inherit}
+.preview{background:var(--ink);color:#eee;font-size:.76rem;text-align:center;padding:.45rem 1rem}
+nav{background:var(--green);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:.9rem 4vw}
+.brand{font-family:"Barlow Condensed";font-weight:800;font-size:1.9rem;letter-spacing:.02em;text-decoration:none;line-height:1}
+.brand span{color:#ffc88f}
+nav ul{display:flex;list-style:none;gap:1.6rem;font-weight:500}
+nav ul a{text-decoration:none}
+nav .ph{font-family:"Barlow Condensed";font-weight:800;font-size:1.25rem;text-decoration:none;background:var(--orange);padding:.35rem .9rem;border-radius:6px}
+.hero{display:grid;grid-template-columns:1fr 1fr}
+.hero .t{background:var(--orange);color:#fff;padding:4.2rem 4vw;display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-family:"Barlow Condensed";font-weight:800;text-transform:uppercase;font-size:clamp(3rem,6.6vw,5.8rem);line-height:.9}
+.hero p{font-size:1.15rem;max-width:28rem;margin:1.3rem 0 1.8rem}
+.hero .btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{font-family:"Barlow Condensed";font-weight:800;font-size:1.2rem;text-transform:uppercase;letter-spacing:.03em;text-decoration:none;padding:.75rem 1.4rem;border-radius:6px}
+.btn.w{background:#fff;color:var(--orange)}.btn.g{background:var(--ink);color:#fff}
+.hero .stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero .stats b{display:block;font-family:"Barlow Condensed";font-weight:800;font-size:2.1rem;line-height:1}
+.hero img{width:100%;height:100%;min-height:540px;object-fit:cover}
+section{padding:5rem 4vw}
+h2{font-family:"Barlow Condensed";font-weight:800;text-transform:uppercase;font-size:clamp(2.4rem,4.4vw,3.6rem);line-height:.95;margin-bottom:.8rem}
+.lead{max-width:38rem;font-size:1.05rem;color:#4b463f}
+.board{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;margin-top:2.4rem;align-items:start}
+.list{background:#fff;border:3px solid var(--ink);border-radius:10px;padding:1.6rem 1.8rem}
+.list h3{font-family:"Barlow Condensed";font-weight:800;text-transform:uppercase;font-size:1.5rem;color:var(--teal);border-bottom:3px solid var(--ink);padding-bottom:.4rem;margin-bottom:.4rem}
+.list div{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-bottom:1px dashed #cbbfae}
+.list div:last-child{border:0}
+.list b{font-family:"Barlow Condensed";font-weight:600;font-size:1.3rem;text-transform:uppercase}
+.list span{font-size:.9rem;color:#6b6358;text-align:right}
+.list small{display:block;margin-top:1rem;font-size:.85rem;color:#7a7166}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
+.yogurt{background:var(--teal);color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.yogurt .lead{color:#d7f0ee}
+.yogurt .imgs{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.yogurt .imgs img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px}
+.room{display:grid;grid-template-columns:repeat(4,1fr)}
+.room img{width:100%;height:300px;object-fit:cover}
+.visit{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem}
+.hours div{display:flex;justify-content:space-between;padding:.6rem 0;border-bottom:2px solid #e7dccb;font-weight:500}
+.visit iframe{width:100%;height:420px;border:3px solid var(--ink);border-radius:10px}
+.order{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.4rem}
+.order span{border:2px solid var(--ink);border-radius:6px;padding:.35rem .8rem;font-weight:700;font-size:.9rem}
+footer{background:var(--green);color:#e6f0e5;padding:2rem 4vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+footer b{font-family:"Barlow Condensed";font-weight:800;font-size:1.4rem;color:#fff}
+@media(max-width:900px){
+ nav ul{display:none}
+ .hero,.board,.yogurt,.visit{grid-template-columns:1fr}
+ .hero .t{padding:3rem 6vw}
+ .hero img{min-height:320px;max-height:400px}
+ .room{grid-template-columns:1fr 1fr}.room img{height:170px}
+ section{padding:3.6rem 6vw}
+}
+</style>
+</head>
+<body>
+<div class="preview">Concept preview: a free website design made for BK Subs. Not yet the official site.</div>
+<nav>
+ <a class="brand" href="#">BK <span>Subs</span></a>
+ <ul><li><a href="#menu">Menu</a></li><li><a href="#yogurt">Frozen yogurt</a></li><li><a href="#visit">Hours</a></li></ul>
+ <a class="ph" href="tel:+19097967827">(909) 796-7827</a>
+</nav>
+
+<header class="hero">
+ <div class="t">
+  <h1>Big subs.<br>Loma Linda.</h1>
+  <p>Pastrami, turkey avocado, the New Yorker and the Texas, stacked to order on Anderson St. Save room for frozen yogurt.</p>
+  <div class="btns"><a class="btn w" href="#menu">See the menu</a><a class="btn g" href="tel:+19097967827">Call in an order</a></div>
+  <div class="stats"><span><b>4.4★</b>450 Google reviews</span><span><b>7 days</b>a week</span></div>
+ </div>
+ <img src="img/sub.jpg" alt="A stacked sub sandwich">
+</header>
+
+<section id="menu">
+ <h2>The subs people order</h2>
+ <p class="lead">Straight from what customers mention most in their reviews. The full board, with sizes, can go here.</p>
+ <div class="board">
+  <div class="list">
+   <h3>Favorites</h3>
+   <div><b>Pastrami</b><span>Most-mentioned sandwich</span></div>
+   <div><b>Turkey Avocado</b><span></span></div>
+   <div><b>Roast Beef</b><span></span></div>
+   <div><b>The New Yorker</b><span></span></div>
+   <div><b>The Texas</b><span></span></div>
+   <div><b>Salami &amp; Provolone</b><span></span></div>
+   <div><b>Tuna</b><span></span></div>
+   <small>Menu items taken from Google reviews. We'd list your full menu.</small>
+  </div>
+  <div class="pics">
+   <img src="img/pastrami.jpg" alt="Pastrami sub" loading="lazy">
+   <img src="img/sub2.jpg" alt="Sub sandwich" loading="lazy">
+   <img src="img/cut.jpg" alt="Sub cut in half" loading="lazy">
+   <img src="img/twin.jpg" alt="Two subs" loading="lazy">
+  </div>
+ </div>
+</section>
+
+<section class="yogurt" id="yogurt">
+ <div>
+  <h2>Frozen yogurt, too</h2>
+  <p class="lead">It's right there on the sign: sandwiches and frozen yogurt. Grab a cup after lunch.</p>
+ </div>
+ <div class="imgs">
+  <img src="img/sign.jpg" alt="BK Subs pole sign" loading="lazy">
+  <img src="img/counter.jpg" alt="The counter" loading="lazy">
+ </div>
+</section>
+
+<div class="room">
+ <img src="img/booths.jpg" alt="Teal booths" loading="lazy">
+ <img src="img/room.jpg" alt="Dining room" loading="lazy">
+ <img src="img/tray.jpg" alt="Tray of food" loading="lazy">
+ <img src="img/booths2.jpg" alt="Booth seating" loading="lazy">
+</div>
+
+<section class="visit" id="visit">
+ <div>
+  <h2>Hours</h2>
+  <p>10540 Anderson St, Loma Linda, CA 92354<br><a href="tel:+19097967827">(909) 796-7827</a></p>
+  <div class="hours" style="margin-top:1.2rem">
+   <div><span>Monday – Friday</span><b>10 AM – 7 PM</b></div>
+   <div><span>Saturday</span><b>10:30 AM – 6 PM</b></div>
+   <div><span>Sunday</span><b>11 AM – 6 PM</b></div>
+  </div>
+  <div class="order"><span>Dine in</span><span>Take out</span><span>Delivery</span></div>
+ </div>
+ <iframe title="Map to BK Subs" loading="lazy" src="https://maps.google.com/maps?q=BK+Subs+10540+Anderson+St+Loma+Linda+CA&output=embed"></iframe>
+</section>
+
+<footer><b>BK Subs</b><span>10540 Anderson St, Loma Linda · (909) 796-7827</span></footer>
+</body>
+</html>

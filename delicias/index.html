@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delicias La Michoacana · Ice cream &amp; antojitos · Redlands</title>
+<meta name="description" content="Delicias La Michoacana on Orange St in Redlands. Mangonadas, Tostilocos, elotes, chicharrones preparados and ice cream. Open daily 12 to 8.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#e5197e;--teal:#16a6a6;--lime:#8cc63f;--ink:#1d1a1c;--cream:#fff8f0;--soft:#fde3ef}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Archivo,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+img{display:block;max-width:100%}
+a{color:inherit}
+.preview{background:var(--ink);color:#f3e9ee;font-size:.76rem;text-align:center;padding:.45rem 1rem}
+.bands{display:grid;grid-template-columns:repeat(3,1fr);height:8px}.bands i:nth-child(1){background:var(--pink)}.bands i:nth-child(2){background:var(--teal)}.bands i:nth-child(3){background:var(--lime)}
+nav{display:flex;align-items:center;justify-content:space-between;padding:1rem 4vw;gap:1rem}
+.brand{font-family:"Archivo Black";font-size:1.15rem;line-height:1.05;text-decoration:none}
+.brand small{display:block;font-family:Archivo;font-weight:500;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}
+nav ul{display:flex;gap:1.4rem;list-style:none;font-weight:500;font-size:.95rem}
+nav ul a{text-decoration:none}
+.call{background:var(--pink);color:#fff;text-decoration:none;font-weight:700;padding:.6rem 1.1rem;border-radius:999px;font-size:.9rem;white-space:nowrap}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:560px}
+.hero .txt{background:var(--teal);color:#fff;padding:4rem 4vw;display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-family:"Archivo Black";font-size:clamp(2.6rem,5.4vw,4.6rem);line-height:.95;letter-spacing:-.01em}
+.hero h1 span{color:#ffe14d}
+.hero p{max-width:30rem;margin:1.3rem 0 1.8rem;font-size:1.1rem;opacity:.95}
+.hero .row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:.85rem 1.4rem;border-radius:999px}
+.btn.y{background:#ffe14d;color:var(--ink)}.btn.o{border:2px solid #fff;color:#fff}
+.hero .meta{margin-top:2.2rem;font-size:.9rem;display:flex;gap:1.6rem;flex-wrap:wrap;opacity:.95}
+.hero .meta b{display:block;font-size:1.5rem;font-family:"Archivo Black"}
+.hero .pic{background:var(--pink);padding:2.2rem;display:flex;align-items:center;justify-content:center}
+.hero .pic img{width:100%;max-width:440px;aspect-ratio:4/5;object-fit:cover;border-radius:18px;box-shadow:10px 10px 0 var(--lime)}
+section{padding:5rem 4vw}
+.kicker{font-weight:700;color:var(--pink);letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+h2{font-family:"Archivo Black";font-size:clamp(2rem,3.6vw,3rem);line-height:1;margin:.5rem 0 1rem}
+.lead{max-width:38rem;font-size:1.05rem;color:#4a4347}
+.menu{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2.4rem}
+.item{background:#fff;border-radius:16px;overflow:hidden;border:2px solid var(--ink)}
+.item img{aspect-ratio:1;object-fit:cover;width:100%}
+.item div{padding:.9rem 1rem 1.1rem}
+.item h3{font-family:"Archivo Black";font-size:1.1rem;line-height:1.1}
+.item p{font-size:.9rem;color:#5b5358;margin-top:.3rem}
+.item:nth-child(4n+1) div{border-top:6px solid var(--pink)}.item:nth-child(4n+2) div{border-top:6px solid var(--teal)}.item:nth-child(4n+3) div{border-top:6px solid var(--lime)}.item:nth-child(4n) div{border-top:6px solid #ffe14d}
+.item.flav{background:#ffe14d;display:flex;align-items:flex-end}.item.flav div{border-top:0!important;padding:1.3rem}.item.flav p{color:var(--ink);font-size:.95rem;line-height:1.5}
+.note{margin-top:1.4rem;font-size:.85rem;color:#6d6469}
+.inside{background:var(--soft);display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:center}
+.inside .grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:220px 220px;gap:.8rem}
+.inside .grid img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.inside .grid img:first-child{grid-row:span 2}
+.quotes{display:grid;gap:.8rem;margin-top:1.6rem}
+.quotes span{background:#fff;border-left:6px solid var(--teal);padding:.8rem 1rem;border-radius:0 10px 10px 0;font-size:.98rem}
+.visit{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem;align-items:start}
+.hours{margin-top:1.4rem;border-top:2px solid var(--ink)}
+.hours div{display:flex;justify-content:space-between;padding:.6rem 0;border-bottom:1px dashed #cbbfc5}
+.addr{font-size:1.15rem;font-weight:700;margin-top:.6rem}
+.visit iframe{width:100%;height:380px;border:2px solid var(--ink);border-radius:16px}
+footer{background:var(--ink);color:#e9dfe4;padding:2.4rem 4vw;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.9rem}
+footer b{color:#fff}
+@media(max-width:900px){
+ nav ul{display:none}
+ .hero{grid-template-columns:1fr}
+ .hero .txt{padding:3rem 6vw}
+ .hero .pic{padding:1.6rem 6vw 2.2rem}
+ .menu{grid-template-columns:1fr 1fr;gap:.8rem}
+ .inside,.visit{grid-template-columns:1fr;gap:2rem}
+ .inside .grid{grid-template-rows:160px 160px}
+ section{padding:3.6rem 6vw}
+}
+</style>
+</head>
+<body>
+<div class="preview">Concept preview: a free website design made for Delicias La Michoacana. Not yet the official site.</div>
+<div class="bands"><i></i><i></i><i></i></div>
+<nav>
+ <a class="brand" href="#">Delicias La Michoacana<small>Ice cream · Redlands</small></a>
+ <ul><li><a href="#menu">Menu</a></li><li><a href="#inside">The shop</a></li><li><a href="#visit">Visit</a></li></ul>
+ <a class="call" href="tel:+19096740111">(909) 674-0111</a>
+</nav>
+
+<header class="hero">
+ <div class="txt">
+  <h1>Ice cream, <span>mangonadas</span> &amp; antojitos on Orange St.</h1>
+  <p>Fresh nieves, Tostilocos, elotes and chicharrones preparados, made to order in a bright little shop in Redlands.</p>
+  <div class="row"><a class="btn y" href="#menu">See the menu</a><a class="btn o" href="#visit">Get directions</a></div>
+  <div class="meta"><span><b>4.9★</b>78 Google reviews</span><span><b>12–8</b>open every day</span></div>
+ </div>
+ <div class="pic"><img src="img/hero.jpg" alt="Cups of nieve in mango, lime and strawberry"></div>
+</header>
+
+<section id="menu">
+ <div class="kicker">What people come back for</div>
+ <h2>Sweet, spicy, cold.</h2>
+ <p class="lead">A few favorites from the counter, plus chicharrones preparados and more. The full menu, with every flavor, can go right here.</p>
+ <div class="menu">
+  <div class="item"><img src="img/cup.jpg" alt="Mangonada" loading="lazy"><div><h3>Mangonadas</h3><p>Mango, chamoy and Tajín.</p></div></div>
+  <div class="item"><img src="img/fruit.jpg" alt="Fruit with chamoy" loading="lazy"><div><h3>Fruta con chamoy</h3><p>Fresh fruit, chamoy and chile.</p></div></div>
+  <div class="item"><img src="img/elote.jpg" alt="Elote" loading="lazy"><div><h3>Elotes</h3><p>Corn with mayo, cheese and chile.</p></div></div>
+  <div class="item"><img src="img/pepino.jpg" alt="Cucumber cups with chamoy" loading="lazy"><div><h3>Pepino cups</h3><p>Cucumber, lime and chamoy.</p></div></div>
+  <div class="item"><img src="img/cone.jpg" alt="Ice cream cone with toppings" loading="lazy"><div><h3>Ice cream</h3><p>Cones and cups, loaded up.</p></div></div>
+  <div class="item"><img src="img/spread.jpg" alt="Spread of snacks and ice cream" loading="lazy"><div><h3>Tostilocos &amp; more</h3><p>The most talked-about item in the reviews.</p></div></div>
+  <div class="item"><img src="img/spread2.jpg" alt="Ice cream and fruit cups" loading="lazy"><div><h3>Cups &amp; cones</h3><p>Pick a few and share.</p></div></div>
+  <div class="item flav"><div><h3>Raspados</h3><p>Café, tamarindo, guayaba, vainilla, fresa, nuez, frutas, rompope, limón, chicle, piña, ciruela pasa, piña con chile, mango con chile, passion fruit, star fruit, jamaica, uva, cherry and lechera.</p></div></div>
+ </div>
+ <p class="note">Photos from customers on Google. We'd swap in your own.</p>
+</section>
+
+<section class="inside" id="inside">
+ <div class="grid">
+  <img src="img/inside.jpg" alt="Inside the shop" loading="lazy">
+  <img src="img/inside2.jpg" alt="Seating area" loading="lazy">
+  <img src="img/front.jpg" alt="Storefront" loading="lazy">
+ </div>
+ <div>
+  <div class="kicker">The shop</div>
+  <h2>Pink, teal and lime walls.</h2>
+  <p class="lead">Grab a table, bring the family, and take your time picking. Here's what customers keep saying:</p>
+  <div class="quotes">
+   <span>"Cleanliness" comes up in 13 reviews.</span>
+   <span>"Family-friendly" shows up again and again.</span>
+   <span>Order online for curbside pickup or delivery.</span>
+  </div>
+ </div>
+</section>
+
+<section id="visit" class="visit">
+ <div>
+  <div class="kicker">Visit</div>
+  <h2>Come say hi.</h2>
+  <p class="addr">1554 Orange St, Redlands, CA 92374</p>
+  <p><a href="tel:+19096740111">(909) 674-0111</a></p>
+  <div class="hours">
+   <div><span>Monday – Sunday</span><b>12 – 8 PM</b></div>
+  </div>
+ </div>
+ <iframe title="Map to Delicias La Michoacana" loading="lazy" src="https://maps.google.com/maps?q=Delicias+La+Michoacana+1554+Orange+St+Redlands+CA&output=embed"></iframe>
+</section>
+
+<footer>
+ <span><b>Delicias La Michoacana</b> · 1554 Orange St, Redlands</span>
+ <span>Open daily 12–8 · <a href="tel:+19096740111">(909) 674-0111</a></span>
+</footer>
+</body>
+</html>

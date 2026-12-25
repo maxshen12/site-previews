@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infinite Blendz Hair Studio · Fades &amp; designs · Grand Terrace</title>
+<meta name="description" content="Infinite Blendz Hair Studio on Barton Rd in Grand Terrace. Fades, clean cuts and designs, with a welcoming crew and online booking.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--black:#0e0e0e;--char:#1b1b1b;--grey:#9a9a9a;--white:#f5f5f2;--warm:#c8b79a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--black);color:var(--white);line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit}
+.preview{background:var(--white);color:var(--black);font-size:.76rem;text-align:center;padding:.45rem 1rem}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 5vw;border-bottom:1px solid #2a2a2a}
+.brand{font-family:Syncopate;font-size:1.05rem;letter-spacing:.08em;text-decoration:none;line-height:1.2}
+.brand small{display:block;font-family:Inter;font-weight:500;font-size:.68rem;letter-spacing:.42em;color:var(--grey)}
+nav ul{display:flex;list-style:none;gap:2rem;font-size:.92rem;color:#cfcfcf}
+nav ul a{text-decoration:none}
+.book{background:var(--white);color:var(--black);text-decoration:none;font-weight:700;padding:.65rem 1.2rem;font-size:.9rem}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;min-height:600px}
+.hero .t{padding:4.5rem 5vw;display:flex;flex-direction:column;justify-content:center}
+.k{font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--warm);font-weight:700}
+.hero h1{font-family:Syncopate;text-transform:uppercase;font-size:clamp(2.2rem,4.6vw,3.9rem);line-height:1.08;margin:1rem 0 1.3rem;letter-spacing:.01em}
+.hero p{max-width:30rem;color:#c9c9c9;font-size:1.08rem}
+.btns{display:flex;gap:.8rem;margin-top:2rem;flex-wrap:wrap}
+.btn{text-decoration:none;font-weight:700;padding:.9rem 1.5rem}
+.btn.w{background:var(--white);color:var(--black)}.btn.o{border:1px solid #555}
+.stats{display:flex;gap:2.6rem;margin-top:2.6rem;flex-wrap:wrap}
+.stats b{display:block;font-family:Syncopate;font-size:1.7rem;line-height:1.1}
+.stats span{color:var(--grey);font-size:.88rem}
+.hero img{width:100%;height:100%;object-fit:cover}
+section{padding:5rem 5vw}
+h2{font-family:Syncopate;text-transform:uppercase;font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.15;margin:.6rem 0 1rem}
+.lead{max-width:36rem;color:#bdbdbd;font-size:1.05rem}
+.cuts{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2.4rem}
+.cuts img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:grayscale(.15)}
+.note{font-size:.85rem;color:#7d7d7d;margin-top:1.2rem}
+.svc{background:var(--white);color:var(--black)}
+.svc .k{color:#7a6a4f}.svc .lead{color:#4a4a4a}
+.rows{margin-top:2rem;border-top:2px solid var(--black)}
+.rows div{display:grid;grid-template-columns:1fr 2fr;gap:2rem;padding:1.2rem 0;border-bottom:1px solid #cfcfca}
+.rows b{font-family:Syncopate;font-size:1rem;letter-spacing:.04em}
+.rows p{color:#4a4a4a}
+.crew{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center}
+.crew img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.big{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem}
+.big div{border:1px solid #333;padding:1.1rem}
+.big b{display:block;font-family:Syncopate;font-size:1.6rem}
+.big span{font-size:.86rem;color:var(--grey)}
+.visit{display:grid;grid-template-columns:1fr 1.2fr;gap:4vw;border-top:1px solid #2a2a2a}
+.hours div{display:flex;justify-content:space-between;padding:.6rem 0;border-bottom:1px solid #2a2a2a}
+.visit iframe{width:100%;height:420px;border:0;filter:grayscale(1) invert(.9) contrast(.9)}
+footer{padding:2rem 5vw;border-top:1px solid #2a2a2a;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;color:var(--grey);font-size:.88rem}
+footer b{font-family:Syncopate;color:var(--white);font-size:.9rem;letter-spacing:.06em}
+@media(max-width:900px){
+ nav ul{display:none}
+ .hero,.crew,.visit{grid-template-columns:1fr}
+ .hero .t{padding:3rem 6vw}
+ .hero img{max-height:440px}
+ .cuts{grid-template-columns:1fr 1fr}
+ .rows div{grid-template-columns:1fr;gap:.3rem}
+ .big{grid-template-columns:1fr}
+ section{padding:3.6rem 6vw}
+}
+</style>
+</head>
+<body>
+<div class="preview">Concept preview: a free website design made for Infinite Blendz Hair Studio. Not yet the official site.</div>
+<nav>
+ <a class="brand" href="#">Infinite Blendz<small>Hair studio</small></a>
+ <ul><li><a href="#cuts">Cuts</a></li><li><a href="#services">Services</a></li><li><a href="#visit">Hours</a></li></ul>
+ <a class="book" href="https://infinite-blendz-hair-studio.fullcap.net">Book now</a>
+</nav>
+
+<header class="hero">
+ <div class="t">
+  <div class="k">Grand Terrace · Barton Rd</div>
+  <h1>Clean fades. Sharp designs.</h1>
+  <p>A welcoming barbershop in the Grand Terrace Shopping Center, known for detailed fades and designs.</p>
+  <div class="btns"><a class="btn w" href="https://infinite-blendz-hair-studio.fullcap.net">Book online</a><a class="btn o" href="tel:+19092224030">(909) 222-4030</a></div>
+  <div class="stats"><div><b>4.9</b><span>Google rating</span></div><div><b>347</b><span>reviews</span></div></div>
+ </div>
+ <img src="img/front.jpg" alt="Infinite Blendz storefront with the IB logo on the window">
+</header>
+
+<section id="cuts">
+ <div class="k">The work</div>
+ <h2>Recent cuts</h2>
+ <p class="lead">Fades, tapers and designs fresh out of the chair.</p>
+ <div class="cuts">
+  <img src="img/fade1.jpg" alt="Skin fade" loading="lazy">
+  <img src="img/design.jpg" alt="Hair design" loading="lazy">
+  <img src="img/fade2.jpg" alt="Fade" loading="lazy">
+  <img src="img/fade4.jpg" alt="Fade" loading="lazy">
+  <img src="img/crop.jpg" alt="Textured crop" loading="lazy">
+  <img src="img/fade5.jpg" alt="Fade" loading="lazy">
+ </div>
+ <p class="note">Photos from customers on Google. We'd swap in your own.</p>
+</section>
+
+<section class="svc" id="services">
+ <div class="k">Services</div>
+ <h2>What to book</h2>
+ <p class="lead">Pick a barber and a time on the booking page. Prices can be listed right here.</p>
+ <div class="rows">
+  <div><b>Fades</b><p>Clean, detailed blends.</p></div>
+  <div><b>Designs</b><p>Lines and patterns cut in by hand.</p></div>
+  <div><b>Kids' cuts</b><p>A favorite with parents in the reviews.</p></div>
+  <div><b>Longer hair</b><p>Cuts and styling for longer hair, too.</p></div>
+ </div>
+</section>
+
+<section class="crew">
+ <img src="img/working.jpg" alt="Barber at work" loading="lazy">
+ <div>
+  <div class="k">The shop</div>
+  <h2>Why people keep coming back</h2>
+  <p class="lead">What customers mention most in 347 reviews:</p>
+  <div class="big">
+   <div><b>90</b><span>mention the welcoming atmosphere</span></div>
+   <div><b>24</b><span>mention attention to detail</span></div>
+   <div><b>17</b><span>mention clean cuts</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div>
+  <div class="k">Visit</div>
+  <h2>Hours</h2>
+  <p>22481 Barton Rd, Grand Terrace, CA 92313<br><a href="tel:+19092224030">(909) 222-4030</a></p>
+  <div class="hours" style="margin-top:1.2rem">
+   <div><span>Tuesday – Friday</span><span>9 AM – 6 PM</span></div>
+   <div><span>Saturday</span><span>8 AM – 3 PM</span></div>
+   <div><span>Sunday &amp; Monday</span><span>Closed</span></div>
+  </div>
+ </div>
+ <iframe title="Map to Infinite Blendz" loading="lazy" src="https://maps.google.com/maps?q=Infinite+Blendz+Hair+Studio+22481+Barton+Rd+Grand+Terrace+CA&output=embed"></iframe>
+</section>
+
+<footer><b>INFINITE BLENDZ</b><span>22481 Barton Rd, Grand Terrace · (909) 222-4030</span></footer>
+</body>
+</html>

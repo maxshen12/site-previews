@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Platinum VIP Detailing · Redlands</title>
+<meta name="description" content="Platinum VIP Detailing on W Redlands Blvd. Interior and exterior detailing, paint correction, swirl removal, ceramic coating and engine cleaning. Family owned.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#ef5a24;--graphite:#2f3134;--steel:#6b6e73;--mist:#eceded;--white:#fff;--ink:#17181a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--white);color:var(--ink);line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit}
+.preview{background:var(--graphite);color:#e6e6e6;font-size:.76rem;text-align:center;padding:.45rem 1rem}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 5vw;border-bottom:1px solid #e3e3e3}
+.brand{font-family:Kanit;font-weight:600;font-size:1.5rem;text-transform:uppercase;text-decoration:none;color:var(--orange);letter-spacing:.02em;line-height:1}
+.brand small{display:block;font-family:Manrope;font-weight:700;font-size:.66rem;letter-spacing:.5em;color:var(--graphite)}
+nav ul{display:flex;list-style:none;gap:1.8rem;font-weight:500;font-size:.95rem}
+nav ul a{text-decoration:none}
+.call{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:.6rem 1.1rem;border-radius:4px}
+.hero{display:grid;grid-template-columns:1fr 1fr;background:var(--mist)}
+.hero .t{padding:4.5rem 5vw;display:flex;flex-direction:column;justify-content:center}
+.k{font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:.74rem;color:var(--orange)}
+.hero h1{font-family:Kanit;font-weight:600;font-size:clamp(2.6rem,5vw,4.3rem);line-height:1.02;margin:.8rem 0 1.2rem;color:var(--graphite)}
+.hero p{max-width:30rem;font-size:1.08rem;color:#45484c}
+.btns{display:flex;gap:.8rem;margin-top:2rem;flex-wrap:wrap}
+.btn{text-decoration:none;font-weight:700;padding:.9rem 1.4rem;border-radius:4px}
+.btn.o{background:var(--orange);color:#fff}.btn.g{background:var(--graphite);color:#fff}
+.stat{display:flex;gap:2.4rem;margin-top:2.4rem;flex-wrap:wrap;font-size:.9rem;color:var(--steel)}
+.stat b{display:block;font-family:Kanit;font-weight:600;font-size:2rem;color:var(--graphite);line-height:1.1}
+.hero img{width:100%;height:100%;min-height:560px;object-fit:cover}
+section{padding:5rem 5vw}
+h2{font-family:Kanit;font-weight:600;font-size:clamp(2rem,3.6vw,3rem);line-height:1.05;color:var(--graphite);margin:.5rem 0 1rem}
+.lead{max-width:36rem;color:#4d5054;font-size:1.05rem}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.4rem}
+.svc div{border:1px solid #e1e1e1;border-top:4px solid var(--orange);padding:1.5rem;border-radius:4px}
+.svc h3{font-family:Kanit;font-weight:500;font-size:1.3rem;color:var(--graphite)}
+.svc p{color:#5a5d61;font-size:.96rem;margin-top:.3rem}
+.ba{background:var(--graphite);color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center}
+.ba h2{color:#fff}.ba .lead{color:#c9cbce}
+.ba .pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.ba figure img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
+.ba figcaption{font-family:Kanit;font-weight:500;margin-top:.4rem;color:#ffb08f;text-transform:uppercase;letter-spacing:.1em;font-size:.85rem}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:2.2rem}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.gallery img:nth-child(1),.gallery img:nth-child(6){grid-column:span 2;aspect-ratio:auto;height:100%}
+.note{font-size:.85rem;color:#7a7d81;margin-top:1.2rem}
+.quote{background:var(--mist);text-align:center}
+.quote blockquote{font-family:Kanit;font-weight:500;font-size:clamp(1.5rem,2.8vw,2.2rem);color:var(--graphite);max-width:44rem;margin:0 auto;line-height:1.25}
+.quote cite{display:block;font-family:Manrope;font-style:normal;font-size:.88rem;color:var(--steel);margin-top:1rem}
+.visit{display:grid;grid-template-columns:1fr 1.2fr;gap:4vw}
+.hours div{display:flex;justify-content:space-between;padding:.6rem 0;border-bottom:1px solid #e3e3e3}
+.visit iframe{width:100%;height:420px;border:0;border-radius:4px}
+footer{background:var(--graphite);color:#c9cbce;padding:2rem 5vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.9rem}
+footer b{font-family:Kanit;font-weight:600;color:var(--orange);text-transform:uppercase;font-size:1.15rem}
+@media(max-width:900px){
+ nav ul{display:none}
+ .hero,.ba,.visit{grid-template-columns:1fr}
+ .hero .t{padding:3rem 6vw}
+ .hero img{min-height:320px;max-height:420px}
+ .svc{grid-template-columns:1fr}
+ .gallery{grid-template-columns:1fr 1fr}
+ .gallery img:nth-child(1),.gallery img:nth-child(6){grid-column:span 2;aspect-ratio:16/10}
+ section{padding:3.6rem 6vw}
+}
+</style>
+</head>
+<body>
+<div class="preview">Concept preview: a free website design made for Platinum VIP Detailing. Not yet the official site.</div>
+<nav>
+ <a class="brand" href="#">Platinum VIP<small>Detailing</small></a>
+ <ul><li><a href="#services">Services</a></li><li><a href="#work">Our work</a></li><li><a href="#visit">Hours</a></li></ul>
+ <a class="call" href="tel:+19097981140">(909) 798-1140</a>
+</nav>
+
+<header class="hero">
+ <div class="t">
+  <div class="k">Family owned · Redlands</div>
+  <h1>Better than a showroom shine.</h1>
+  <p>Interior and exterior detailing, paint correction and ceramic coating, done in our shop on W Redlands Blvd. Daily drivers, trucks and classics welcome.</p>
+  <div class="btns"><a class="btn o" href="tel:+19097981140">Call for a quote</a><a class="btn g" href="#work">See our work</a></div>
+  <div class="stat"><span><b>4.6★</b>105 Google reviews</span><span><b>Family</b>owned &amp; local</span></div>
+ </div>
+ <img src="img/hero.jpg" alt="A red Mustang in the Platinum VIP detailing bay">
+</header>
+
+<section id="services">
+ <div class="k">Services</div>
+ <h2>What we do</h2>
+ <p class="lead">From a deep interior clean to full paint correction. Packages and pricing can go right here.</p>
+ <div class="svc">
+  <div><h3>Interior detail</h3><p>A deep clean of seats, carpets and every surface inside.</p></div>
+  <div><h3>Exterior &amp; paint correction</h3><p>Swirl marks and scuffs removed for a clean, glossy finish.</p></div>
+  <div><h3>Ceramic coating</h3><p>Long-lasting protection once the paint is right.</p></div>
+  <div><h3>Engine cleaning</h3><p>A clean engine bay, top to bottom.</p></div>
+  <div><h3>Headlight restoration</h3><p>Cloudy, yellowed lenses brought back to clear.</p></div>
+  <div><h3>Trucks &amp; classics</h3><p>Lifted trucks, vintage pickups, sports cars and everything in between.</p></div>
+ </div>
+</section>
+
+<section class="ba">
+ <div>
+  <div class="k">Before &amp; after</div>
+  <h2>Headlights, restored.</h2>
+  <p class="lead">One of the quickest ways to make a car look newer. Faded, yellowed lenses come back clear.</p>
+ </div>
+ <div class="pair">
+  <figure><img src="img/lens_before.jpg" alt="Headlight before restoration" loading="lazy"><figcaption>Before</figcaption></figure>
+  <figure><img src="img/lens_after.jpg" alt="Headlight after restoration" loading="lazy"><figcaption>After</figcaption></figure>
+ </div>
+</section>
+
+<section id="work">
+ <div class="k">Recent work</div>
+ <h2>Out of the bay</h2>
+ <div class="gallery">
+  <img src="img/c10.jpg" alt="Classic red Chevy C10" loading="lazy">
+  <img src="img/mclaren.jpg" alt="McLaren" loading="lazy">
+  <img src="img/p911.jpg" alt="Silver Porsche 911" loading="lazy">
+  <img src="img/porsche.jpg" alt="Porsche Panamera" loading="lazy">
+  <img src="img/merc.jpg" alt="Black Mercedes" loading="lazy">
+  <img src="img/raptor.jpg" alt="Ford Raptor" loading="lazy">
+  <img src="img/interior.jpg" alt="Clean interior" loading="lazy">
+  <img src="img/convertible.jpg" alt="Red convertible" loading="lazy">
+ </div>
+ <p class="note">Photos from your Google page. We'd use whichever you like best.</p>
+</section>
+
+<section class="quote">
+ <blockquote>"Always comes out looking better than a showroom shine."</blockquote>
+ <cite>From a customer on Google</cite>
+</section>
+
+<section class="visit" id="visit">
+ <div>
+  <div class="k">Visit</div>
+  <h2>Hours &amp; location</h2>
+  <p>415 W Redlands Blvd, Redlands, CA 92373<br><a href="tel:+19097981140">(909) 798-1140</a></p>
+  <div class="hours" style="margin-top:1.2rem">
+   <div><span>Monday – Thursday</span><span>8 AM – 5 PM</span></div>
+   <div><span>Friday</span><span>Call ahead</span></div>
+   <div><span>Saturday &amp; Sunday</span><span>Closed</span></div>
+  </div>
+ </div>
+ <iframe title="Map to Platinum VIP Detailing" loading="lazy" src="https://maps.google.com/maps?q=415+W+Redlands+Blvd+Redlands+CA+92373&output=embed"></iframe>
+</section>
+
+<footer><b>Platinum VIP Detailing</b><span>415 W Redlands Blvd, Redlands · (909) 798-1140</span></footer>
+</body>
+</html>

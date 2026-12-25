@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noah's Arf · Dog grooming on Redlands Blvd</title>
+<meta name="description" content="Noah's Arf is a dog groomer on E Redlands Blvd. Baths, haircuts and nail trims from Tina and her crew. Open Monday to Saturday, 9 to 7.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1f3550;--sky:#d9ecf5;--butter:#f6d365;--paper:#fffdf7;--ink:#1c2633}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Nunito Sans",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit}
+.preview{background:var(--navy);color:#dfe8f1;font-size:.76rem;text-align:center;padding:.45rem 1rem}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 5vw}
+.brand{font-family:"Young Serif";font-size:1.6rem;text-decoration:none;color:var(--navy)}
+nav .r{display:flex;gap:1.6rem;align-items:center;font-weight:600;font-size:.95rem}
+nav .r a{text-decoration:none}
+.pill{background:var(--navy);color:#fff!important;padding:.6rem 1.1rem;border-radius:999px}
+.hero{margin:0 5vw;background:var(--sky);border-radius:28px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.hero .t{padding:4rem 3.5rem;display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-family:"Young Serif";font-weight:400;font-size:clamp(2.5rem,4.8vw,4rem);line-height:1.05;color:var(--navy)}
+.hero p{margin:1.2rem 0 1.8rem;font-size:1.1rem;max-width:28rem;color:#33465c}
+.hero .cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:.9rem 1.4rem;border-radius:999px}
+.btn.n{background:var(--navy);color:#fff}.btn.b{background:var(--butter);color:var(--ink)}
+.hero img{width:100%;height:100%;min-height:500px;object-fit:cover}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:2rem 5vw 0}
+.facts div{border:2px solid var(--navy);border-radius:18px;padding:1.2rem 1.4rem}
+.facts b{display:block;font-family:"Young Serif";font-weight:400;font-size:1.7rem;color:var(--navy)}
+section{padding:5rem 5vw}
+h2{font-family:"Young Serif";font-weight:400;font-size:clamp(2rem,3.4vw,2.8rem);line-height:1.1;color:var(--navy);margin-bottom:1rem}
+.lead{max-width:36rem;font-size:1.05rem;color:#3c4b5c}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.2rem}
+.svc div{background:#fff;border-radius:20px;padding:1.6rem;box-shadow:0 2px 0 var(--navy),0 0 0 2px var(--navy) inset}
+.svc h3{font-family:"Young Serif";font-weight:400;font-size:1.35rem;color:var(--navy);margin-bottom:.4rem}
+.svc p{color:#4a5867;font-size:.97rem}
+.dogs{background:var(--navy);color:#e6edf5}
+.dogs h2{color:#fff}.dogs .lead{color:#c9d6e3}
+.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.dgrid img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px}
+.note{font-size:.85rem;color:#a9bacb;margin-top:1rem}
+.words{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.2rem}
+.words blockquote{background:var(--sky);border-radius:20px;padding:1.6rem;font-size:1.02rem}
+.words cite{display:block;margin-top:.8rem;font-style:normal;font-weight:800;font-size:.85rem;color:var(--navy)}
+.visit{display:grid;grid-template-columns:1fr 1.2fr;gap:4vw;align-items:start}
+.hours div{display:flex;justify-content:space-between;padding:.6rem 0;border-bottom:1px solid #dfe3e8}
+.visit iframe{width:100%;height:400px;border:0;border-radius:24px}
+footer{padding:2rem 5vw;border-top:1px solid #e2e6ea;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.9rem;color:#56606b}
+footer b{font-family:"Young Serif";font-weight:400;color:var(--navy);font-size:1.1rem}
+@media(max-width:900px){
+ nav .r a:not(.pill){display:none}
+ .hero{grid-template-columns:1fr;margin:0 4vw}
+ .hero .t{padding:2.6rem 1.6rem}
+ .hero img{min-height:300px;max-height:380px}
+ .facts{grid-template-columns:1fr;margin:1.2rem 4vw 0}
+ .svc,.words{grid-template-columns:1fr}
+ .dgrid{grid-template-columns:1fr 1fr}
+ .visit{grid-template-columns:1fr}
+ section{padding:3.6rem 6vw}
+}
+</style>
+</head>
+<body>
+<div class="preview">Concept preview: a free website design made for Noah's Arf. Not yet the official site.</div>
+<nav>
+ <a class="brand" href="#">Noah's Arf</a>
+ <div class="r"><a href="#services">Services</a><a href="#visit">Hours</a><a class="pill" href="tel:+19093351938">Call to book</a></div>
+</nav>
+
+<header class="hero">
+ <div class="t">
+  <h1>Clean, happy dogs on Redlands Blvd.</h1>
+  <p>Baths, haircuts and nail trims from Tina and her crew. Locals have trusted them with their dogs for years.</p>
+  <div class="cta"><a class="btn n" href="tel:+19093351938">(909) 335-1938</a><a class="btn b" href="#visit">Hours &amp; directions</a></div>
+ </div>
+ <img src="img/hero.jpg" alt="A freshly groomed white dog with a blue collar">
+</header>
+
+<div class="facts">
+ <div><b>4.4★</b>59 Google reviews</div>
+ <div><b>Mon–Sat</b>9 AM to 7 PM</div>
+ <div><b>Call</b>to book a time</div>
+</div>
+
+<section id="services">
+ <h2>What we do</h2>
+ <p class="lead">Call to book or ask what your dog needs. Pricing and details can be listed right here.</p>
+ <div class="svc">
+  <div><h3>Full groom</h3><p>Bath, brush-out and haircut. Matted coats get the time they need.</p></div>
+  <div><h3>Brush-outs</h3><p>Tangles and thick coats worked out by hand.</p></div>
+  <div><h3>Nail trims</h3><p>Quick, gentle, and a favorite with reviewers. Even for dogs who hate it.</p></div>
+ </div>
+</section>
+
+<section class="dogs">
+ <h2>Recent regulars</h2>
+ <p class="lead">A few dogs that customers have shared after their visit.</p>
+ <div class="dgrid">
+  <img src="img/schnauzer.jpg" alt="Groomed schnauzer" loading="lazy">
+  <img src="img/pin.jpg" alt="Small dog after a groom" loading="lazy">
+  <img src="img/golden.jpg" alt="Golden dog after a groom" loading="lazy">
+ </div>
+ <p class="note">Photos from customers on Google. We'd swap in your own.</p>
+</section>
+
+<section>
+ <h2>What owners say</h2>
+ <div class="words">
+  <blockquote>"Tina and her crew are the best groomers we have ever been to. They treat your animals as if they were their own."<cite>Google review</cite></blockquote>
+  <blockquote>"The absolute best haircut Annie's ever gotten! Tina took the time to brush out Annie's mountain mess into a silky soft coat."<cite>Google review</cite></blockquote>
+  <blockquote>"They take great care of my dog and make sure his nails are trimmed well (which he hates)."<cite>Google review</cite></blockquote>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div>
+  <h2>Hours &amp; location</h2>
+  <p>216 E Redlands Blvd, Redlands, CA 92373<br><a href="tel:+19093351938">(909) 335-1938</a></p>
+  <div class="hours" style="margin-top:1.2rem">
+   <div><span>Monday – Saturday</span><b>9 AM – 7 PM</b></div>
+   <div><span>Sunday</span><b>Closed</b></div>
+  </div>
+ </div>
+ <iframe title="Map to Noah's Arf" loading="lazy" src="https://maps.google.com/maps?q=216+E+Redlands+Blvd+Redlands+CA+92373&output=embed"></iframe>
+</section>
+
+<footer><span><b>Noah's Arf</b> · Dog grooming</span><span>216 E Redlands Blvd, Redlands · (909) 335-1938</span></footer>
+</body>
+</html>
