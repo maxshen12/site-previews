@@ -21,17 +21,18 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:1.1rem
 nav ul{display:flex;list-style:none;gap:1.8rem;font-weight:500;font-size:.95rem}
 nav ul a{text-decoration:none}
 .call{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:.6rem 1.1rem;border-radius:4px}
-.hero{display:grid;grid-template-columns:1fr 1fr;background:var(--mist)}
-.hero .t{padding:4.5rem 5vw;display:flex;flex-direction:column;justify-content:center}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;background:var(--graphite);height:clamp(500px,calc(100vh - 150px),640px);border-bottom:4px solid var(--orange)}
+.hero .t{padding:3rem 5vw;display:flex;flex-direction:column;justify-content:center}
 .k{font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:.74rem;color:var(--orange)}
-.hero h1{font-family:Kanit;font-weight:600;font-size:clamp(2.6rem,5vw,4.3rem);line-height:1.02;margin:.8rem 0 1.2rem;color:var(--graphite)}
-.hero p{max-width:30rem;font-size:1.08rem;color:#45484c}
+.hero h1{font-family:Kanit;font-weight:600;font-size:clamp(2.6rem,5vw,4.3rem);line-height:1.02;margin:.8rem 0 1.2rem;color:#fff}
+.hero p{max-width:30rem;font-size:1.08rem;color:#c9cbce}
+.hero .btn.g{background:transparent;box-shadow:inset 0 0 0 2px #fff}
 .btns{display:flex;gap:.8rem;margin-top:2rem;flex-wrap:wrap}
 .btn{text-decoration:none;font-weight:700;padding:.9rem 1.4rem;border-radius:4px}
 .btn.o{background:var(--orange);color:#fff}.btn.g{background:var(--graphite);color:#fff}
-.stat{display:flex;gap:2.4rem;margin-top:2.4rem;flex-wrap:wrap;font-size:.9rem;color:var(--steel)}
-.stat b{display:block;font-family:Kanit;font-weight:600;font-size:2rem;color:var(--graphite);line-height:1.1}
-.hero img{width:100%;height:100%;min-height:560px;object-fit:cover}
+.stat{display:flex;gap:2.4rem;margin-top:2.4rem;flex-wrap:wrap;font-size:.9rem;color:#a4a7ab}
+.stat b{display:block;font-family:Kanit;font-weight:600;font-size:2rem;color:#fff;line-height:1.1}
+.hero img{width:100%;height:100%;min-height:0;object-fit:cover;object-position:50% 55%}
 section{padding:5rem 5vw}
 h2{font-family:Kanit;font-weight:600;font-size:clamp(2rem,3.6vw,3rem);line-height:1.05;color:var(--graphite);margin:.5rem 0 1rem}
 .lead{max-width:36rem;color:#4d5054;font-size:1.05rem}
@@ -44,9 +45,12 @@ h2{font-family:Kanit;font-weight:600;font-size:clamp(2rem,3.6vw,3rem);line-heigh
 .ba .pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .ba figure img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
 .ba figcaption{font-family:Kanit;font-weight:500;margin-top:.4rem;color:#ffb08f;text-transform:uppercase;letter-spacing:.1em;font-size:.85rem}
-.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:2.2rem}
-.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
-.gallery img:nth-child(1),.gallery img:nth-child(6){grid-column:span 2;aspect-ratio:auto;height:100%}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2.2rem}
+.gallery figure{position:relative;overflow:hidden;border-radius:4px;background:var(--graphite)}
+.gallery img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .6s ease}
+.gallery figure:hover img{transform:scale(1.04)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.2rem 1rem .8rem;background:linear-gradient(transparent,rgba(23,24,26,.85));color:#fff;font-family:Kanit;font-weight:500;text-transform:uppercase;letter-spacing:.08em;font-size:.88rem}
+.gallery figcaption:before{content:"";display:inline-block;width:14px;height:2px;background:var(--orange);vertical-align:middle;margin-right:.55rem}
 .note{font-size:.85rem;color:#7a7d81;margin-top:1.2rem}
 .quote{background:var(--mist);text-align:center}
 .quote blockquote{font-family:Kanit;font-weight:500;font-size:clamp(1.5rem,2.8vw,2.2rem);color:var(--graphite);max-width:44rem;margin:0 auto;line-height:1.25}
@@ -59,11 +63,12 @@ footer b{font-family:Kanit;font-weight:600;color:var(--orange);text-transform:up
 @media(max-width:900px){
  nav ul{display:none}
  .hero,.ba,.visit{grid-template-columns:1fr}
+ .hero{height:auto}
  .hero .t{padding:3rem 6vw}
- .hero img{min-height:320px;max-height:420px}
+ .hero img{height:340px}
  .svc{grid-template-columns:1fr}
- .gallery{grid-template-columns:1fr 1fr}
- .gallery img:nth-child(1),.gallery img:nth-child(6){grid-column:span 2;aspect-ratio:16/10}
+ .gallery{grid-template-columns:1fr 1fr;gap:.7rem}
+ .gallery figcaption{font-size:.75rem;padding:1.6rem .7rem .6rem}
  section{padding:3.6rem 6vw}
 }
 </style>
@@ -122,14 +127,14 @@ footer b{font-family:Kanit;font-weight:600;color:var(--orange);text-transform:up
 <section id="work">
  <h2>Recent work</h2>
  <div class="gallery">
-  <img src="img/c10.jpg" alt="Classic red Chevy C10" loading="lazy">
-  <img src="img/mclaren.jpg" alt="McLaren" loading="lazy">
-  <img src="img/p911.jpg" alt="Silver Porsche 911" loading="lazy">
-  <img src="img/porsche.jpg" alt="Porsche Panamera" loading="lazy">
-  <img src="img/merc.jpg" alt="Black Mercedes" loading="lazy">
-  <img src="img/raptor.jpg" alt="Ford Raptor" loading="lazy">
-  <img src="img/interior.jpg" alt="Clean interior" loading="lazy">
-  <img src="img/convertible.jpg" alt="Red convertible" loading="lazy">
+  <figure><img src="img/c10.jpg" alt="Classic red Chevy C10" loading="lazy"><figcaption>Chevy C10</figcaption></figure>
+  <figure><img src="img/mclaren.jpg" alt="McLaren" loading="lazy"><figcaption>McLaren</figcaption></figure>
+  <figure><img src="img/p911.jpg" alt="Silver Porsche 911" loading="lazy"><figcaption>Porsche 911</figcaption></figure>
+  <figure><img src="img/porsche.jpg" alt="Porsche Panamera" loading="lazy"><figcaption>Panamera</figcaption></figure>
+  <figure><img src="img/merc.jpg" alt="Black Mercedes" loading="lazy"><figcaption>Mercedes</figcaption></figure>
+  <figure><img src="img/raptor.jpg" alt="Ford Raptor" loading="lazy"><figcaption>Ford Raptor</figcaption></figure>
+  <figure><img src="img/interior.jpg" alt="Clean interior" loading="lazy"><figcaption>Interior</figcaption></figure>
+  <figure><img src="img/convertible.jpg" alt="Red convertible" loading="lazy"><figcaption>Convertible</figcaption></figure>
  </div>
  <p class="note">Photos from your Google page. We'd use whichever you like best.</p>
 </section>
