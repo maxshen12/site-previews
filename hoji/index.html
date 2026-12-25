@@ -385,10 +385,8 @@ const DIRS=['wl','wd','wr','wu','wc','wy','gl'];
 const rv=[];let k=0;
 const add=(el,d,a,t,st)=>{el.classList.add('rv');el.style.setProperty('--d',d+'s');el.style.setProperty('--a',a);if(t)el.style.setProperty('--t',t+'s');if(st)el.style.setProperty('--s',st);rv.push(el)};
 document.querySelectorAll('.cats .cell,.photos .cell,.merch>.cell,.journal article,.jhead .cell,.two .cell,.gift>.cell,.visit>.cell,footer>.cell,.menu .right').forEach(el=>{const i=[...el.parentElement.children].indexOf(el);const a=DIRS[(k++*5+i*3)%DIRS.length];add(el,Math.min(i,5)*.05,a,a==='gl'?.42:0,a==='gl'?7:0)});
-/* receipt prints top-down, line by line */
-document.querySelectorAll('.menu .receipt>*').forEach((el,i)=>add(el,Math.min(i,24)*.028,'wd',.16,2));
 /* headings that type themselves */
-const typers=new Set([...document.querySelectorAll('.big,.receipt h3>span:first-child')]);
+const typers=new Set([...document.querySelectorAll('.big')]);
 typers.forEach(el=>{el._t=el.textContent});
 const fire=t=>{if(t.classList.contains('in'))return;t.classList.add('in');
  const d=parseFloat(t.style.getPropertyValue('--d'))||0;
