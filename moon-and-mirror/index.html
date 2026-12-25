@@ -43,15 +43,12 @@ nav ul a:hover:after{transform:none}
 .stars{margin-top:2.4rem;display:flex;align-items:center;gap:.8rem;font-size:.92rem;color:#d9c6bd}
 .stars b{color:#fff;font-family:Marcellus;font-weight:400;font-size:1.9rem}
 .stars i{font-style:normal;color:var(--gold);letter-spacing:.15em}
-.orb{position:relative;z-index:1;justify-self:center;width:min(100%,470px);aspect-ratio:1}
-.orb .ph{position:absolute;inset:9%;border-radius:50%;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
-.orb .ph img{width:100%;height:100%;object-fit:cover}
-.orb .ring{position:absolute;inset:0;border-radius:50%;border:1.5px dashed rgba(217,169,58,.7);animation:spin 60s linear infinite}
-.orb .ring:before,.orb .ring:after{content:"";position:absolute;width:14px;height:14px;border-radius:50%;background:var(--gold);top:50%;left:-7px;margin-top:-7px;box-shadow:0 0 18px rgba(217,169,58,.8)}
-.orb .ring:after{left:auto;right:-5px;width:9px;height:9px;margin-top:-4.5px;background:var(--sky);box-shadow:0 0 14px rgba(90,169,214,.8)}
-.orb .mark{position:absolute;right:2%;bottom:6%;width:30%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:5px solid var(--brown);box-shadow:0 0 0 2px var(--gold)}
+.orb{position:relative;z-index:1;justify-self:center;width:min(100%,400px);aspect-ratio:4/5}
+.orb .ph{position:absolute;inset:0;border-radius:999px 999px 18px 18px;overflow:hidden;box-shadow:0 34px 60px -30px rgba(0,0,0,.75)}
+.orb .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.orb .ring{position:absolute;inset:-14px;border-radius:999px 999px 28px 28px;border:1.5px solid rgba(217,169,58,.65);pointer-events:none}
+.orb .mark{position:absolute;left:-12%;bottom:8%;width:34%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:6px solid var(--brown);box-shadow:0 0 0 2px var(--gold),0 18px 30px -14px rgba(0,0,0,.6)}
 .orb .mark img{width:100%;height:100%;object-fit:cover}
-@keyframes spin{to{transform:rotate(360deg)}}
 
 section{padding:5.5rem 5vw}
 h2{font-family:Marcellus;font-weight:400;font-size:clamp(2rem,3.6vw,3rem);line-height:1.1;color:var(--brown);margin:.5rem 0 0}
@@ -101,10 +98,10 @@ footer b{font-family:Marcellus;font-weight:400;color:#fff;font-size:1.15rem}
 @keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .js .hero .f{opacity:0;animation:fade .8s var(--ease) forwards}
 .js .orb .ph{animation:moon 1.4s var(--ease) .2s both}
-@keyframes moon{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(50% at 50% 50%)}}
+@keyframes moon{from{clip-path:inset(100% 0 0 0 round 999px 999px 18px 18px)}to{clip-path:inset(0 0 0 0 round 999px 999px 18px 18px)}}
 .js .orb .ph img{animation:zoom 2.2s var(--ease) .2s both}
 @keyframes zoom{from{transform:scale(1.25)}to{transform:none}}
-.js .orb .ring{opacity:0;animation:ringin 1s ease .8s forwards,spin 60s linear infinite}
+.js .orb .ring{opacity:0;animation:ringin 1s ease .9s forwards}
 @keyframes ringin{to{opacity:1}}
 .js .orb .mark{animation:pop .8s cubic-bezier(.2,.7,.2,1.3) 1.2s both}
 @keyframes pop{from{opacity:0;transform:scale(.3) rotate(-40deg)}to{opacity:1;transform:none}}
@@ -119,7 +116,8 @@ footer b{font-family:Marcellus;font-weight:400;color:#fff;font-size:1.15rem}
  .hero,.yuni,.visit{grid-template-columns:1fr}
  .hero{padding:3rem 6vw 3.6rem;gap:2.6rem}
  .hero:before{width:120vw;height:120vw;right:-50vw;top:72%}
- .orb{width:84%}
+ .orb{width:76%}
+ .orb .mark{left:-8%}
  .work{grid-template-columns:1fr 1fr;gap:.7rem}
  .work figcaption{font-size:.75rem}
  .svc{grid-template-columns:1fr}
