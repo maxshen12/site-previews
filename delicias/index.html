@@ -47,9 +47,16 @@ h2{font-family:"Archivo Black";font-size:clamp(2rem,3.6vw,3rem);line-height:1;ma
 .item.flav{background:#ffe14d;display:flex;align-items:flex-end}.item.flav div{border-top:0!important;padding:1.3rem}.item.flav p{color:var(--ink);font-size:.95rem;line-height:1.5}
 .note{margin-top:1.4rem;font-size:.85rem;color:#6d6469}
 .inside{background:var(--soft);display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:center}
-.inside .grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:220px 220px;gap:.8rem}
+.inside .grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:250px 250px;gap:.8rem}
 .inside .grid img{width:100%;height:100%;object-fit:cover;border-radius:14px}
 .inside .grid img:first-child{grid-row:span 2}
+.board{background:var(--teal);color:#fff;border-radius:22px;padding:2.6rem 2.8rem;box-shadow:10px 10px 0 var(--pink)}
+.board .kicker{color:#ffe14d}
+.words{list-style:none;margin:.9rem 0 1.4rem;font-family:"Archivo Black";font-size:clamp(2rem,3.6vw,3.2rem);line-height:1.02;text-transform:uppercase}
+.words li:nth-child(3n+1){color:#fff}.words li:nth-child(3n+2){color:#ffe14d}.words li:nth-child(3n){color:#d4f59a}
+.board .small{font-size:1rem;max-width:30rem;opacity:.95}
+.ways{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.ways span{background:#fff;color:var(--ink);font-weight:700;font-size:.85rem;padding:.4rem .85rem;border-radius:999px}
 .quotes{display:grid;gap:.8rem;margin-top:1.6rem}
 .quotes span{background:#fff;border-left:6px solid var(--teal);padding:.8rem 1rem;border-radius:0 10px 10px 0;font-size:.98rem}
 .visit{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem;align-items:start}
@@ -67,6 +74,7 @@ footer b{color:#fff}
  .menu{grid-template-columns:1fr 1fr;gap:.8rem}
  .inside,.visit{grid-template-columns:1fr;gap:2rem}
  .inside .grid{grid-template-rows:160px 160px}
+ .board{padding:2rem 1.6rem;box-shadow:6px 6px 0 var(--pink)}
  section{padding:3.6rem 6vw}
 }
 </style>
@@ -113,8 +121,13 @@ footer b{color:#fff}
   <img src="img/front.jpg" alt="Storefront" loading="lazy">
  </div>
  <div>
-  <h2>The shop</h2>
-  <p class="lead2">Dine in, or order online for curbside pickup or delivery.</p> </div>
+  <div class="board">
+   <div class="kicker">The shop</div>
+   <ul class="words"><li>Paletas</li><li>Tostilocos</li><li>Aguas</li><li>Nachos</li><li>Nieves</li><li>Sandwich</li></ul>
+   <p class="small">Straight off the sign out front. Pull up a chair inside, or order online for curbside pickup or delivery.</p>
+   <div class="ways"><span>Dine in</span><span>Curbside</span><span>Delivery</span><span>Open daily 12–8</span></div>
+  </div>
+ </div>
 </section>
 
 <section id="visit" class="visit">
