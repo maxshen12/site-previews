@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script>document.documentElement.classList.add("js")</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>hoji 茶馆 · tea room, redlands</title>
@@ -181,6 +182,33 @@ footer .barcode{width:160px;height:28px;margin:0}
 .win .tb i:last-child{background:var(--slip)}
 .shot .heroim .win img{animation:none;flex:1 1 0;min-height:0;width:100%;height:auto;object-fit:cover;object-position:50% 100%;display:block}
 @media(max-width:900px){.heroim{padding:1.2rem 1.2rem 1.5rem}.win{height:auto;width:100%;aspect-ratio:auto}.shot .heroim .win img{flex:none;aspect-ratio:4/5;height:auto}}
+
+/* motion: boxy / stepped / techy */
+@keyframes boot{0%{transform:scaleY(.012) scaleX(.2);opacity:1}40%{transform:scaleY(.012) scaleX(1)}100%{transform:none}}
+@keyframes shad{from{box-shadow:0 0 0 var(--ink)}to{box-shadow:5px 5px 0 var(--ink)}}
+@keyframes wipe{from{clip-path:inset(0 calc(100% - 1px) 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes scan{from{transform:translateY(-100%)}to{transform:translateY(105%)}}
+.js .win{transform-origin:50% 50%;animation:boot .9s steps(9,end) .25s both,shad .3s steps(3,end) 1.2s both}
+.js .win img{animation:wipe .9s steps(10,end) 1.15s both}
+.js .hero h1 span{animation:wipe .6s steps(6,end) .9s both}
+.js .hero .slip>*{animation:wipe .7s steps(7,end) both}
+.js .hero .slip>*:nth-child(1){animation-delay:.1s}.js .hero .slip>*:nth-child(2){animation-delay:.3s}.js .hero .slip>*:nth-child(3){animation-delay:.55s}
+.cur{display:inline-block;width:.55em;height:1em;background:currentColor;vertical-align:-.15em;margin-left:2px;animation:blink 1s steps(1) infinite}
+.js .rv{clip-path:inset(0 calc(100% - 1px) 0 0)}
+.js .rv.in{animation:wipe .65s steps(8,end) var(--d,0s) both}
+.js .photos .im,.js .merch .im,.js .journal .ph{position:relative}
+.js .scan:after{content:"";position:absolute;left:0;right:0;top:0;height:100%;background:linear-gradient(transparent 0,transparent 92%,var(--red) 92%,var(--red) 100%);mix-blend-mode:multiply;pointer-events:none;opacity:0}
+.js .rv.in .scan:after{opacity:.85;animation:scan .8s steps(10,end) var(--d,0s) both}
+.photos .cell,.merch .pic,.journal article{transition:background .15s}
+.photos .cell:hover .lab,.merch .pic:hover .lab,.journal article:hover .meta{background:var(--ink);color:var(--paper)}
+.photos .lab,.merch .lab,.journal .meta{transition:background .12s steps(2),color .12s steps(2)}
+.btns a{transition:background .12s steps(2),color .12s steps(2)}
+.cats .cell{transition:background .12s steps(2),color .12s steps(2);cursor:default}
+.cats .cell:hover{background:var(--ink);color:var(--paper)}
+.gcard{transition:transform .2s steps(3),box-shadow .2s steps(3)}
+.gcard:hover{box-shadow:9px 9px 0 var(--ink)}
+@media(prefers-reduced-motion:reduce){.js .rv{clip-path:none}.js .scan:after{display:none}.cur{animation:none}}
 </style>
 </head>
 <body>
@@ -331,6 +359,25 @@ document.querySelectorAll('.it[data-img]').forEach(it=>it.addEventListener('clic
   lb.querySelector('img').src=it.dataset.img;lb.querySelector('.cap span').textContent=it.querySelector('b').textContent;lb.classList.add('on');
 }));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+
+(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const CH='!<>-_/[]{}=+*^?#01';
+const scramble=el=>{const t=el.textContent;if(!t.trim())return;let f=0;const n=14;const id=setInterval(()=>{f++;el.textContent=t.split('').map((c,i)=>c===' '||i<t.length*f/n?c:CH[Math.random()*CH.length|0]).join('');if(f>=n){clearInterval(id);el.textContent=t}},38)};
+const tb=document.querySelector('.win .tb span');if(tb){const t=tb.textContent;tb.textContent='';let i=0;setTimeout(()=>{const id=setInterval(()=>{tb.textContent=t.slice(0,++i);if(i>=t.length){clearInterval(id);tb.insertAdjacentHTML('beforeend','<span class="cur"></span>');setTimeout(()=>tb.querySelector('.cur')?.remove(),2600)}},45)},1250)}
+const rv=[];
+const add=(el,d)=>{el.classList.add('rv');el.style.setProperty('--d',d+'s');rv.push(el)};
+document.querySelectorAll('.cats .cell,.photos .cell,.merch>.cell,.journal article,.jhead .cell,.two .cell,.gift>.cell,.visit>.cell,footer>.cell,.menu>.cell').forEach(el=>{const i=[...el.parentElement.children].indexOf(el);add(el,Math.min(i,6)*.07)});
+document.querySelectorAll('.photos .im,.merch .im,.journal .ph').forEach(el=>el.classList.add('scan'));
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');io2.unobserve(t);
+ const d=parseFloat(t.style.getPropertyValue('--d'))||0;
+ t.querySelectorAll('.scan').forEach(x=>x.style.setProperty('--d',(d+.2)+'s'));
+ setTimeout(()=>t.querySelectorAll('.lab span,.meta span,.capt span').forEach(scramble),d*1000+250);
+ setTimeout(()=>{t.classList.remove('rv','in');t.querySelectorAll('.scan').forEach(x=>x.classList.remove('scan'))},d*1000+1400)}),{threshold:0,rootMargin:'0px 0px -40px 0px'});
+rv.forEach(el=>io2.observe(el));
+const sweep=()=>{const H=innerHeight-30;for(let i=rv.length-1;i>=0;i--){const el=rv[i];if(el.classList.contains('in')){rv.splice(i,1);continue}if(el.offsetParent===null){el.classList.remove('rv');rv.splice(i,1);continue}const r=el.getBoundingClientRect();if(r.top<H&&r.bottom>0){io2.unobserve(el);el.classList.add('in');const d=parseFloat(el.style.getPropertyValue('--d'))||0;el.querySelectorAll('.scan').forEach(x=>x.style.setProperty('--d',(d+.2)+'s'));setTimeout(()=>el.querySelectorAll('.lab span,.meta span,.capt span').forEach(scramble),d*1000+250);setTimeout(()=>{el.classList.remove('rv','in');el.querySelectorAll('.scan').forEach(x=>x.classList.remove('scan'))},d*1000+1400);rv.splice(i,1)}}};
+addEventListener('scroll',sweep,{passive:true});addEventListener('resize',sweep);setTimeout(sweep,300);
+document.querySelectorAll('.photos .cell,.merch .pic,.journal article').forEach(c=>c.addEventListener('mouseenter',()=>c.querySelectorAll('.lab span,.meta span').forEach(scramble)));
+})();
 </script>
 </body>
 </html>
