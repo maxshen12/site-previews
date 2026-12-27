@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Family Air Systems · Highland, CA</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,800;1,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#1e3149;--siding:#7d9cc0;--sky:#dfe8f2;--trim:#fbfaf7;--brick:#a44f37;--ink:#1a2330}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -13,21 +13,21 @@ html{scroll-behavior:smooth;overflow-x:clip}
 body{font-family:"Work Sans",system-ui,sans-serif;color:var(--ink);background:var(--trim);line-height:1.6;overflow-x:clip}
 img{display:block;max-width:100%}a{color:inherit}
 .preview{background:#0f1a27;color:#c3cfdc;font-size:12.5px;text-align:center;padding:7px 14px}
-h1,h2,h3,.brand{font-family:Fraunces,Georgia,serif;font-weight:700;letter-spacing:-.01em}
+h1,h2,h3{font-family:Bitter,Georgia,serif;font-weight:800;letter-spacing:-.02em}
 nav{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
 .nav{max-width:1160px;margin:auto;display:flex;align-items:center;gap:26px;padding:15px 24px}
-.brand{font-size:21px;text-decoration:none}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none}.bm{width:40px;height:40px;background:var(--brick);display:grid;place-items:center;font:800 17px/1 Bitter;letter-spacing:-.02em;border-radius:3px;position:relative}.bm:after{content:"";position:absolute;left:7px;right:7px;bottom:7px;height:2px;background:rgba(255,255,255,.55)}.bt{font:800 19px/1 Bitter;letter-spacing:-.01em}.bt small{display:block;font:600 10.5px/1 "Work Sans";letter-spacing:.2em;text-transform:uppercase;color:var(--siding);margin-top:5px}
 .links{display:flex;gap:26px;margin-left:auto;font-size:15px}.links a{text-decoration:none;opacity:.85}
 .call{border:1.5px solid var(--siding);color:#fff;text-decoration:none;padding:9px 15px;border-radius:40px;font-weight:600;font-size:14.5px;white-space:nowrap}
 .tog{display:none;margin-left:auto;background:none;border:1.5px solid var(--siding);color:#fff;border-radius:40px;padding:7px 14px;font:600 13px "Work Sans"}
-.hero{background:var(--sky);overflow:hidden}
-.hero-in{max-width:1160px;margin:auto;display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center;padding:56px 24px;min-height:clamp(520px,calc(100vh - 150px),660px)}
-.kick{font-size:14px;font-weight:600;color:var(--brick);margin-bottom:16px}
-h1{font-size:clamp(40px,5vw,62px);line-height:1.04;margin-bottom:20px;color:var(--navy)}
-h1 em{font-style:italic;font-weight:500}
-.hero p{font-size:18px;color:#3d4b5c;max-width:450px;margin-bottom:28px}
+.hero{background:var(--navy);color:#fff;overflow:hidden;border-top:1px solid #2d4362}
+.hero-in{max-width:1160px;margin:auto;display:grid;grid-template-columns:1fr 1.05fr;gap:72px;align-items:center;padding:64px 24px 72px;min-height:clamp(520px,calc(100vh - 150px),660px)}
+.kick{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--siding);margin-bottom:20px}
+h1{font-size:clamp(42px,5.4vw,70px);line-height:1;margin-bottom:22px;color:var(--navy)}.hero h1{color:#fff}
+h1 em{font-style:italic;font-weight:600;color:#a9c6e8}
+.hero p{font-size:18px;color:#c3d0de;max-width:460px;margin-bottom:30px}
 .btn{display:inline-block;background:var(--brick);color:#fff;text-decoration:none;padding:14px 24px;border-radius:40px;font-weight:600}
-.btn.alt{background:none;color:var(--navy);border:1.5px solid var(--navy);margin-left:8px}
+.btn.alt{background:none;color:var(--navy);border:1.5px solid var(--navy);margin-left:8px}.hero .btn.alt{color:#fff;border-color:#5a7598}.shot{position:relative;height:500px}.shot:before{content:"";position:absolute;inset:26px -26px -26px 26px;border:2px solid #3b5679}.shot img{position:relative;width:100%;height:100%;object-fit:cover}.badge{position:absolute;left:-30px;bottom:34px;background:#fff;color:var(--ink);padding:16px 22px;display:flex;gap:14px;align-items:center;box-shadow:0 20px 44px rgba(0,0,0,.3)}.badge b{font:800 40px/1 Bitter;color:var(--navy)}.badge span{color:#f2b01e;font-size:15px;letter-spacing:2px;line-height:1.2}.badge small{display:block;color:#5a6572;font:500 13px "Work Sans";letter-spacing:0;margin-top:3px}.shot img{animation:drop .8s cubic-bezier(.2,.7,.2,1) both}.badge{animation:drop .7s .35s cubic-bezier(.2,.7,.2,1) both}
 .stack{position:relative;height:520px}
 .stack img{position:absolute;object-fit:cover;border:8px solid #fff;box-shadow:0 18px 40px rgba(30,49,73,.18)}
 .stack .a{width:58%;height:88%;left:0;top:4%}
@@ -46,7 +46,7 @@ h2{font-size:clamp(30px,3.6vw,44px);line-height:1.08;color:var(--navy)}
 .svc p{font-size:14.5px;color:#5a6572}
 .review{background:var(--navy);color:#fff}
 .rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}
-.score{font-family:Fraunces;font-size:110px;line-height:1;color:var(--siding)}
+.score{font-family:Bitter;font-size:110px;line-height:1;color:var(--siding)}
 .score small{display:block;font:500 15px "Work Sans";color:#b8c6d6;margin-top:10px}
 .rv blockquote{font-family:Fraunces;font-weight:500;font-size:clamp(22px,2.4vw,30px);line-height:1.3;margin-bottom:26px}
 .rv cite{font-style:normal;color:#b8c6d6;font-size:14px}
@@ -56,7 +56,7 @@ h2{font-size:clamp(30px,3.6vw,44px);line-height:1.08;color:var(--navy)}
 .info h3{font-size:22px;color:var(--navy);margin:0 0 12px}
 .row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed #d4dae2;font-size:15px}
 .row span:last-child{font-weight:500}
-.tel{display:block;font-family:Fraunces;font-size:30px;color:var(--brick);text-decoration:none;margin:26px 0 4px}
+.tel{display:block;font-family:Bitter;font-weight:800;font-size:30px;color:var(--brick);text-decoration:none;margin:26px 0 4px}
 iframe{width:100%;height:100%;min-height:380px;border:0}
 footer{text-align:center;padding:28px 20px;font-size:13.5px;color:#6b7684}
 [data-r]{opacity:0;transition:opacity .42s ease,transform .45s cubic-bezier(.2,.7,.2,1)}
@@ -65,20 +65,88 @@ footer{text-align:center;padding:28px 20px;font-size:13.5px;color:#6b7684}
 .stack img{animation:drop .7s cubic-bezier(.2,.7,.2,1) both}.stack .b{animation-delay:.12s}.stack .c{animation-delay:.24s}
 @keyframes drop{from{opacity:0;transform:translateY(26px)}}
 @media (prefers-reduced-motion:reduce){[data-r]{opacity:1;transform:none;transition:none}.stack img{animation:none}}
-@media (max-width:920px){.hero-in{grid-template-columns:1fr;min-height:0}.stack{height:420px}.svc{grid-template-columns:1fr 1fr}.rv,.visit .grid{grid-template-columns:1fr;gap:34px}.sec-head{display:block}.sec-head p{margin-top:10px}}
+@media (max-width:920px){.hero-in{grid-template-columns:1fr;min-height:0}.shot{height:400px;margin-right:26px}.svc{grid-template-columns:1fr 1fr}.rv,.visit .grid{grid-template-columns:1fr;gap:34px}.sec-head{display:block}.sec-head p{margin-top:10px}}
 @media (max-width:760px){
 .links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy);flex-direction:column;gap:0;padding:4px 24px 16px}.links a{padding:12px 0;border-bottom:1px solid #2d4362}
 body.open .links{display:flex}.tog{display:block}.nav .call{display:none}
-section{padding:60px 20px}.hero-in{padding:40px 20px}.stack{height:340px}.info{padding:26px 22px}.btn.alt{margin:10px 0 0}
+section{padding:60px 20px}.hero-in{padding:40px 20px}.shot{height:320px}.badge{left:-10px;bottom:20px;padding:12px 16px}.badge b{font-size:32px}.info{padding:26px 22px}.btn.alt{margin:10px 0 0}
 .score{font-size:80px}.svc{grid-template-columns:1fr}.svc img{aspect-ratio:4/3}
 }
+</style>
+<style id="x-mod">:root{--xb:var(--trim);--xs:#fff;--xs2:var(--sky);--xi:var(--ink);--xm:#4a5666;--xa:var(--brick);--xai:#fff;--xac:var(--brick);--xd:var(--navy);--xdi:#fff;--xdm:#b7c6d8;--xl:#d5dde7;--xfd:"Bitter",serif;--xfb:"Work Sans",sans-serif;--xr:6px;--xin:#fff}
+html,body{overflow-x:clip}
+.x-sec{padding:92px 24px}
+.x-w{max-width:1180px;margin:auto}
+.x-eye{font:600 12.5px/1.3 var(--xfb);letter-spacing:.14em;text-transform:uppercase;color:var(--xm);margin-bottom:12px}
+.x-h{font-family:var(--xfd);font-size:clamp(30px,3.7vw,48px);line-height:1.06;margin:0 0 22px;letter-spacing:-.01em;color:inherit}
+.x-about{background:var(--xb);color:var(--xi)}
+.x-ab{display:grid;grid-template-columns:1fr 1.05fr;gap:72px;align-items:center}
+.x-ab-img{position:relative;padding-bottom:78px}
+.x-ab-img img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--xr)}
+.x-cc{position:absolute;left:32px;right:32px;bottom:0;background:var(--xs);color:var(--xi);padding:26px 28px 24px;text-align:center;box-shadow:0 22px 48px rgba(0,0,0,.18);border-radius:var(--xr);border:1px solid var(--xl)}
+.x-cc span{display:block;font:500 13px var(--xfb);letter-spacing:.1em;text-transform:uppercase;color:var(--xm)}
+.x-cc b{display:block;font:500 21px/1.25 var(--xfd);margin:6px 0 8px}
+.x-cc a{font:700 clamp(26px,2.6vw,34px)/1.1 var(--xfd);color:var(--xac);text-decoration:none;letter-spacing:-.01em}
+.x-ab-txt p{font:400 17px/1.75 var(--xfb);color:var(--xm);margin:0 0 16px}
+.x-ab-txt p.x-strong{color:var(--xi);font-weight:600}
+.x-rev{background:var(--xs2);color:var(--xi);overflow:hidden}
+.x-rv{display:grid;grid-template-columns:290px 1fr;gap:56px;align-items:center}
+.x-score{display:flex;align-items:center;gap:14px;margin:4px 0 6px}
+.x-score b{font:700 66px/1 var(--xfd)}
+.x-stars{color:#f2b01e;font-size:19px;letter-spacing:3px;line-height:1}
+.x-score small{display:block;font:500 14px var(--xfb);color:var(--xm);margin-top:6px;letter-spacing:0}
+.x-arrows{display:flex;gap:10px;margin-top:28px}
+.x-arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--xi);background:transparent;color:var(--xi);font-size:18px;cursor:pointer;transition:background .2s,color .2s}
+.x-arrows button:hover{background:var(--xi);color:var(--xs2)}
+.x-view{--n:3;overflow:hidden;padding:26px 2px 8px;margin:-26px -2px -8px}
+.x-track{display:flex;gap:20px;transition:transform .8s cubic-bezier(.65,0,.25,1)}
+.x-card{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:38px 26px 24px;position:relative;display:flex;flex-direction:column;min-height:300px}
+.x-av{position:absolute;top:-22px;left:50%;transform:translateX(-50%);width:44px;height:44px;border-radius:50%;background:var(--xa);color:var(--xai);display:grid;place-items:center;font:700 18px var(--xfb);font-style:normal;border:3px solid var(--xs2)}
+.x-card h3{font:600 20px/1.25 var(--xfd);text-align:center;margin:6px 0 8px;color:var(--xi)}
+.x-card .x-st{text-align:center;color:#f2b01e;font-size:13px;letter-spacing:2px}
+.x-card time{display:block;text-align:center;font:400 13px var(--xfb);color:var(--xm);margin:2px 0 14px}
+.x-card p{font:400 15px/1.65 var(--xfb);color:var(--xm);flex:1;margin:0}
+.x-card strong{display:block;text-align:right;margin-top:18px;font:600 15px var(--xfb);color:var(--xi)}
+.x-ph{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));margin:0;position:relative;border-radius:var(--xr);overflow:hidden;background:var(--xd);aspect-ratio:4/5}
+.x-ph img{width:100%;height:100%;object-fit:cover}
+.x-ph figcaption{position:absolute;left:12px;bottom:12px;background:var(--xd);color:var(--xdi);font:500 12.5px var(--xfb);padding:6px 10px;border-radius:calc(var(--xr)/2)}
+.x-why{background:var(--xd);color:var(--xdi)}
+.x-wy{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+.x-why .x-eye{color:var(--xdm)}
+.x-wy-txt>p{font:400 16.5px/1.75 var(--xfb);color:var(--xdm);margin:0 0 22px;max-width:520px}
+.x-list{list-style:none;margin:0;padding:0;max-width:520px}
+.x-list li{padding:12px 0 12px 30px;position:relative;border-top:1px solid rgba(255,255,255,.14);font:500 15.5px var(--xfb)}
+.x-list li:before{content:"";position:absolute;left:2px;top:17px;width:11px;height:11px;background:var(--xa);transform:rotate(45deg)}
+.x-wcs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.x-wc{background:var(--xs);color:var(--xi);padding:32px 24px 28px;text-align:center;border-radius:var(--xr);border:1px solid var(--xl)}
+.x-wc svg{width:42px;height:42px;stroke:var(--xac);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;display:block;margin:0 auto 16px}
+.x-wc h3{font:600 20px/1.2 var(--xfd);margin:0 0 8px;color:var(--xi)}
+.x-wc p{font:400 14.5px/1.55 var(--xfb);color:var(--xm);margin:0}
+.x-form{background:var(--xb);color:var(--xi)}
+.x-fm{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.x-fm-side>p{font:400 16.5px/1.75 var(--xfb);color:var(--xm);margin:0 0 26px}
+.x-big{display:inline-block;font:700 30px/1.1 var(--xfd);text-decoration:none;color:var(--xi);margin-bottom:6px}
+.x-fm-side small{display:block;font:500 14px var(--xfb);color:var(--xm)}
+.x-f{background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;box-shadow:0 20px 50px rgba(0,0,0,.06)}
+.x-f label{display:flex;flex-direction:column;gap:7px;font:600 13.5px var(--xfb);color:var(--xi)}
+.x-f .x-full{grid-column:1/-1}
+.x-f input,.x-f select,.x-f textarea{font:400 15px var(--xfb);padding:13px 14px;border:1px solid var(--xl);border-radius:calc(var(--xr)/1.5);background:var(--xin);color:var(--xi);width:100%;box-sizing:border-box}
+.x-f input:focus,.x-f select:focus,.x-f textarea:focus{outline:2px solid var(--xac);outline-offset:1px}
+.x-f textarea{min-height:112px;resize:vertical}
+.x-f button{grid-column:1/-1;justify-self:start;background:var(--xa);color:var(--xai);border:0;padding:16px 28px;font:600 15.5px var(--xfb);border-radius:var(--xr);cursor:pointer;letter-spacing:.02em}
+.x-note{grid-column:1/-1;font:400 14px/1.5 var(--xfb);background:var(--xs2);color:var(--xi);padding:12px 14px;border-left:3px solid var(--xa);margin:0}
+.x-note[hidden]{display:none}
+@media (max-width:1100px){.x-view{--n:2}}
+.x-view.n1{--n:1}.x-view.n2{--n:2}.x-view.n1 .x-card{max-width:760px}.x-view.n1 .x-card p{font-size:17px}
+@media (max-width:900px){.x-ab,.x-rv,.x-wy,.x-fm{grid-template-columns:1fr;gap:40px}.x-ab-img{max-width:620px}}
+@media (max-width:640px){.x-sec{padding:66px 20px}.x-view,.x-view.n2{--n:1}.x-f{grid-template-columns:1fr;padding:22px}.x-wcs{grid-template-columns:1fr}.x-wc{padding:24px 20px;display:grid;grid-template-columns:42px 1fr;gap:4px 16px;text-align:left;align-items:start}.x-wc svg{margin:2px 0 0;grid-row:span 2;width:36px;height:36px}.x-cc{left:14px;right:14px;padding:20px 16px}.x-ab-img{padding-bottom:84px}.x-score b{font-size:54px}}
 </style>
 </head>
 <body>
 <div class="preview">Concept preview: a free website design made for Family Air Systems. Not yet the official site.</div>
 <nav><div class="nav">
-<a class="brand" href="#top">Family Air Systems</a>
-<div class="links"><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#visit">Hours &amp; contact</a></div>
+<a class="brand" href="#top"><span class="bm">FA</span><span class="bt">Family Air<small>Systems · Highland</small></span></a>
+<div class="links"><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#visit">Hours &amp; contact</a><a href="#contact">Get a quote</a></div>
 <a class="call" href="tel:+19099105125">(909) 910-5125</a>
 <button class="tog" aria-label="Menu">Menu</button>
 </div></nav>
@@ -90,11 +158,7 @@ section{padding:60px 20px}.hero-in{padding:40px 20px}.stack{height:340px}.info{p
 <p data-r="u">Family Air Systems services, repairs and installs AC systems for homes around Highland, from backyard condensers to rooftop units.</p>
 <div data-r="u"><a class="btn" href="tel:+19099105125">Call (909) 910-5125</a><a class="btn alt" href="#services">Our work</a></div>
 </div>
-<div class="stack">
-<img class="a" src="img/p1.jpg" alt="New AC condensers beside a blue house">
-<img class="b" src="img/p4.jpg" alt="Rooftop package unit">
-<img class="c" src="img/p3.jpg" alt="Condenser on a paver pad">
-</div>
+<div class="shot"><img src="img/p1.jpg" alt="New AC condensers beside a blue house"><div class="badge"><b>4.8</b><span>★★★★★<small>Google rating</small></span></div></div>
 </div></header>
 
 <section id="services"><div class="wrap">
@@ -106,15 +170,32 @@ section{padding:60px 20px}.hero-in{padding:40px 20px}.stack{height:340px}.info{p
 </div>
 </div></section>
 
-<section class="review" id="reviews"><div class="wrap rv">
-<div data-r="l"><div class="score">4.8<small>★★★★★ on Google · 6 reviews</small></div></div>
-<div data-r="r">
-<blockquote>“They came out to service my AC and were able to take care of everything the same day!”</blockquote>
-<cite>Guendy R., Google review</cite>
-<div class="more">“Arturo was great to work with! He was professional, knowledgeable, and clearly committed to providing quality service.” <br><cite>Jason P., Google review</cite></div>
-</div>
-</div></section>
 
+<!--x:start-->
+<section class="x-sec x-about" id="about"><div class="x-w x-ab">
+<div class="x-ab-img" data-r="l"><img src="img/pa.jpg" alt="Condenser opened up for service" loading="lazy"><div class="x-cc"><span>Highland heating &amp; air</span><b>Call for more information today</b><a href="tel:+19099105125">(909) 910-5125</a></div></div>
+<div class="x-ab-txt" data-r="r"><div class="x-eye">Serving Highland and nearby</div><h2 class="x-h">Same-day AC help in Highland.</h2><p>Family Air Systems services, repairs and replaces heating and air conditioning for homes in Highland and the surrounding area, including rooftop units and mini-splits.</p><p>Two of their Google reviews tell the same story: a call in the heat, a tech out that day, and the AC running again before they left. Their tech Arturo explains the repair as he goes.</p><p class="x-strong">Call Family Air Systems at (909) 910-5125.</p></div>
+</div></section>
+<section class="x-sec x-rev" id="reviews"><div class="x-w x-rv">
+<div data-r="l"><div class="x-eye">Reviews</div><h2 class="x-h">Reviews from Google</h2><div class="x-score"><b>4.8</b><div><div class="x-stars">★★★★★</div><small>6 Google reviews</small></div></div><div class="x-arrows"><button class="x-prev" aria-label="Previous review">&larr;</button><button class="x-next" aria-label="Next review">&rarr;</button></div></div>
+<div class="x-view" data-r="r"><div class="x-track"><article class="x-card"><i class="x-av">J</i><h3>“Professional and knowledgeable”</h3><div class="x-st">★★★★★</div><time>2 months ago · Google</time><p>Arturo was great to work with! He was professional, knowledgeable, and clearly committed to providing quality service. Communication was excellent.</p><strong>Jason Plattner</strong></article><article class="x-card"><i class="x-av">G</i><h3>“Great experience from start to finish!”</h3><div class="x-st">★★★★★</div><time>4 months ago · Google</time><p>They came out to service my AC and were able to take care of everything the same day! They made sure everything was working properly before they left.</p><strong>Guendy Rodriguez</strong></article><article class="x-card"><i class="x-av">J</i><h3>“Top notch customer service”</h3><div class="x-st">★★★★★</div><time>6 years ago · Google</time><p>Even though it was in the middle of a heat wave they were so responsive! John sent someone out to our home that same day.</p><strong>Julie Boucher</strong></article><article class="x-card"><i class="x-av">D</i><h3>“Art was great”</h3><div class="x-st">★★★★★</div><time>4 years ago · Google</time><p>Art was great… explained everything he was doing to fix the leak in my AC unit!</p><strong>Denise Seek</strong></article></div></div>
+</div></section>
+<section class="x-sec x-why"><div class="x-w x-wy">
+<div class="x-wy-txt" data-r="l"><div class="x-eye">Why trust us</div><h2 class="x-h">Why Highland trusts Family Air</h2><p>Family Air Systems has reviews going back seven years. Customers mention the same things: someone picks up, a tech comes out quickly, and the work gets explained.</p><ul class="x-list"><li>4.8 stars on Google</li><li>Same-day service, per customers</li><li>Repairs, maintenance and replacements</li><li>Mon–Fri 8–6 · Sat 8–1</li></ul></div>
+<div class="x-wcs"><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg><h3>Same-day visits</h3><p>Two reviewers had the AC fixed the same day they called.</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg><h3>Explained as it&#x27;s done</h3><p>&quot;Explained everything he was doing to fix the leak.&quot;</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.7 3 2.4 3.5 5.2"/></svg><h3>Referred by friends</h3><p>One customer called on a friend&#x27;s referral and won&#x27;t use anyone else.</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><h3>Rated 4.8</h3><p>Across Google reviews going back seven years.</p></div></div>
+</div></section>
+<section class="x-sec x-form" id="contact"><div class="x-w x-fm">
+<div class="x-fm-side" data-r="l"><div class="x-eye">Contact</div><h2 class="x-h">Connect with us today</h2><p>Tell Family Air what&#x27;s going on with your AC or heat and when you&#x27;re home. For no-cool emergencies, call.</p><a class="x-big" href="tel:+19099105125">(909) 910-5125</a><small>Mon–Fri 8–6 · Sat 8–1</small></div>
+<form class="x-f" data-r="r" novalidate>
+<label>First name<input name="first" autocomplete="given-name"></label><label>Last name<input name="last" autocomplete="family-name"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label>Email<input name="email" type="email" autocomplete="email"></label>
+<label class="x-full">Address<input name="address" autocomplete="street-address"></label><label class="x-full">What do you need?<select name="service"><option>AC service</option><option>AC repair</option><option>New system</option><option>Rooftop unit</option><option>Mini-split</option><option>Heating</option><option>Something else</option></select></label>
+<label class="x-full">How can we help?<textarea name="msg"></textarea></label>
+<button type="submit">Send message</button>
+<p class="x-note" hidden>This is a preview. On the finished site, this form sends straight to Family Air Systems.</p>
+</form>
+</div></section>
+<!--x:end-->
 <section class="visit" id="visit"><div class="wrap">
 <div class="sec-head" data-r="u"><h2>Hours &amp; contact</h2><p>1758 Rhone Ave, Highland, CA 92346</p></div>
 <div class="grid" data-r="u">
@@ -136,6 +217,20 @@ const chk=()=>{const h=innerHeight;R.forEach(e=>{if(e.getBoundingClientRect().to
 addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);addEventListener('load',chk);chk();
 document.querySelector('.tog').addEventListener('click',()=>document.body.classList.toggle('open'));
 document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('open')));
+</script>
+<script id="x-mod">
+(()=>{const v=document.querySelector('.x-view');if(!v)return;const t=v.querySelector('.x-track'),cs=[...t.children],ar=document.querySelector('.x-arrows');let i=0,tm;
+const n=()=>parseInt(getComputedStyle(v).getPropertyValue('--n'))||1;
+const go=d=>{const max=cs.length-n();if(ar)ar.style.display=max>0?'':'none';if(max<=0){i=0;t.style.transform='';return}i=(i+d+max+1)%(max+1);t.style.transform='translateX('+(-cs[i].offsetLeft)+'px)'};
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const start=()=>{clearInterval(tm);if(!rm)tm=setInterval(()=>go(1),5200)};
+document.querySelector('.x-prev')?.addEventListener('click',()=>{go(-1);start()});
+document.querySelector('.x-next')?.addEventListener('click',()=>{go(1);start()});
+v.addEventListener('mouseenter',()=>clearInterval(tm));v.addEventListener('mouseleave',start);
+let sx=0;v.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;clearInterval(tm)},{passive:true});
+v.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(dx<0?1:-1);start()});
+addEventListener('resize',()=>go(0));go(0);start()})();
+document.querySelectorAll('.x-f').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.x-note').hidden=false;f.querySelector('button').textContent='Preview only';}));
 </script>
 </body>
 </html>

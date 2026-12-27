@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pressure Wash Pros · Riverside / Jurupa Valley</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--char:#1b1d1f;--wet:#3a3e42;--conc:#e7e5e0;--light:#f4f3f0;--cone:#ff6a13;--mute:#6b6f73}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -13,37 +13,42 @@ html{scroll-behavior:smooth;overflow-x:clip}
 body{font-family:"IBM Plex Sans",system-ui,sans-serif;color:var(--char);background:var(--light);line-height:1.55;overflow-x:clip}
 img{display:block;max-width:100%}a{color:inherit}
 .preview{background:var(--cone);color:#1b1d1f;font-size:12.5px;font-weight:500;text-align:center;padding:7px 14px}
-h1,h2,h3,.brand{font-family:Sora,sans-serif;letter-spacing:-.025em}
+h1,h2,h3{font-family:"Big Shoulders Display",sans-serif;letter-spacing:.005em;text-transform:uppercase}
 nav{position:sticky;top:0;z-index:20;background:var(--char);color:#fff}
 .nav{max-width:1200px;margin:auto;display:flex;align-items:center;gap:26px;padding:13px 24px}
-.brand{font-weight:800;font-size:20px;text-decoration:none}
-.brand span{color:var(--cone)}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;line-height:1}.brand b{font:900 34px/0.8 "Big Shoulders Display";letter-spacing:.01em;color:var(--cone);font-style:italic;transform:skewX(-6deg)}.brand small{display:block;font:600 10.5px/1.25 "IBM Plex Sans";letter-spacing:.22em;text-transform:uppercase;color:#d3d5d7;border-left:2px solid var(--cone);padding-left:10px}
 .links{display:flex;gap:24px;margin-left:auto;font-size:15px}.links a{text-decoration:none;color:#c9cbcd}
 .call{background:var(--cone);color:var(--char);text-decoration:none;padding:10px 16px;font-weight:600;font-size:15px;white-space:nowrap}
 .tog{display:none;margin-left:auto;background:none;border:1px solid #555;color:#fff;padding:8px 12px;font:600 13px "IBM Plex Sans"}
-.hero{background:var(--char);color:#fff;padding:60px 24px 0}
+.hero{background:var(--char);color:#fff;padding:56px 24px 72px;position:relative;overflow:hidden}
 .hero-in{max-width:1200px;margin:auto}
-.top{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:end;margin-bottom:40px}
+.top{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
 .open{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--cone);margin-bottom:18px}
 .open i{width:8px;height:8px;border-radius:50%;background:var(--cone);animation:blink 1.6s infinite}
 @keyframes blink{50%{opacity:.25}}
-h1{font-size:clamp(40px,5.8vw,76px);font-weight:800;line-height:.98}
-.top p{font-size:17.5px;color:#bfc2c5;margin-bottom:24px}
+h1{font-size:clamp(48px,5.6vw,84px);font-weight:900;line-height:.88;margin-bottom:24px}h1 em{font-style:normal;color:var(--cone)}
+.top p{font-size:17.5px;color:#bfc2c5;margin-bottom:28px;max-width:470px}
 .btn{display:inline-block;background:var(--cone);color:var(--char);text-decoration:none;padding:14px 22px;font-weight:600}
 .btn.o{background:none;color:#fff;border:1px solid #666;margin-left:8px}
-.ba{position:relative;overflow:hidden;aspect-ratio:2.35/1;background:#000}
-.ba img{width:100%;height:100%;object-fit:cover;object-position:center;transform:scale(1.12)}
-.ba .t{position:absolute;top:16px;font:800 13px Sora;letter-spacing:.1em;text-transform:uppercase;background:var(--char);padding:6px 10px}
+.sl{position:relative}.sl:before{content:"";position:absolute;inset:22px -22px -22px 22px;background:var(--cone)}
+.ba{--p:50%;position:relative;overflow:hidden;aspect-ratio:566/550;background:#000;user-select:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .bf{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ba .hd{position:absolute;top:0;bottom:0;left:var(--p);width:3px;background:#fff;transform:translateX(-50%);pointer-events:none}
+.ba .hd:after{content:"\2194";position:absolute;top:50%;left:50%;width:50px;height:50px;border-radius:50%;background:#fff;color:var(--char);display:grid;place-items:center;font:700 22px/1 "IBM Plex Sans";transform:translate(-50%,-50%);box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba .t{position:absolute;top:16px;font:800 15px "Big Shoulders Display";pointer-events:none;letter-spacing:.1em;text-transform:uppercase;background:var(--char);padding:6px 10px}
 .ba .t.l{left:16px}.ba .t.r{right:16px;background:var(--cone);color:var(--char)}
 section{padding:86px 24px}
 .wrap{max-width:1200px;margin:auto}
 .lab{font:600 13px "IBM Plex Sans";letter-spacing:.14em;text-transform:uppercase;color:var(--cone);margin-bottom:10px}
-h2{font-size:clamp(32px,4vw,50px);font-weight:800;line-height:1;margin-bottom:36px}
-.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--conc)}
-.svc div{background:var(--light);padding:26px 22px 30px}
-.svc b{font:800 14px Sora;color:var(--cone)}
-.svc h3{font-size:21px;margin:10px 0 6px}
-.svc p{font-size:15px;color:var(--mute)}
+h2{font-size:clamp(40px,5vw,66px);font-weight:900;line-height:.92;margin-bottom:38px}
+.svc{border-top:2px solid var(--char)}
+.svc div{display:grid;grid-template-columns:90px 1fr 1fr;gap:24px;align-items:baseline;padding:26px 0;border-bottom:1px solid #d6d3cc;transition:padding .3s,background .3s}
+.svc div:hover{padding-left:14px;background:var(--conc)}
+.svc b{font:900 46px/1 "Big Shoulders Display";color:transparent;-webkit-text-stroke:1.5px var(--cone)}
+.svc h3{font-size:34px;font-weight:800;line-height:1}
+.svc p{font-size:16px;color:var(--mute)}
 .res{background:var(--conc)}
 .rg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .rg figure{background:#fff}
@@ -52,36 +57,104 @@ h2{font-size:clamp(32px,4vw,50px);font-weight:800;line-height:1;margin-bottom:36
 .rg .wide{grid-column:span 2}.rg .wide img{aspect-ratio:2/1}
 .rv{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .rv div{background:#fff;padding:30px;border-left:4px solid var(--cone)}
-.rv p{font:600 20px/1.35 Sora;margin-bottom:14px;letter-spacing:-.01em}
+.rv p{font:600 20px/1.35 "IBM Plex Sans";margin-bottom:14px;letter-spacing:-.01em}
 .rv cite{font-style:normal;color:var(--mute);font-size:14px}
 .visit{background:var(--char);color:#fff}
 .vg{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:44px}
-.hrs{font:800 44px/1 Sora;color:var(--cone)}
+.hrs{font:900 54px/1 "Big Shoulders Display";color:var(--cone);text-transform:uppercase}
 .hrs small{display:block;font:500 15px "IBM Plex Sans";color:#bfc2c5;margin-top:10px}
-.tel{font:800 34px Sora;text-decoration:none;display:block;margin-bottom:8px}
+.tel{font:900 42px "Big Shoulders Display";text-decoration:none;display:block;margin-bottom:8px}
 .visit p{color:#a9adb1;margin-bottom:12px}
 iframe{width:100%;height:100%;min-height:280px;border:0;filter:grayscale(.6)}
+.x-h,.x-wc h3,.x-card h3,.x-cc b{text-transform:uppercase;font-weight:900!important;letter-spacing:.01em}.x-h{font-size:clamp(40px,4.6vw,60px)!important;line-height:.92!important}.x-card h3{font-size:24px!important}.x-wc h3{font-size:25px!important}
 footer{background:#121314;color:#7c8085;text-align:center;font-size:13.5px;padding:24px}
 [data-r]{opacity:0;transition:opacity .35s ease,transform .4s cubic-bezier(.2,.7,.2,1)}
 [data-r=u]{transform:translateY(22px)}[data-r=l]{transform:translateX(-32px)}[data-r=r]{transform:translateX(32px)}[data-r=s]{transform:scale(.95)}
 [data-r].in{opacity:1;transform:none}
-.ba img{animation:clean 1.1s .15s cubic-bezier(.65,0,.35,1) both}
-@keyframes clean{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
-@media (prefers-reduced-motion:reduce){[data-r]{opacity:1;transform:none;transition:none}.ba img,.open i{animation:none}}
-@media (max-width:920px){.top{grid-template-columns:1fr;gap:20px}.svc{grid-template-columns:1fr 1fr}.rg{grid-template-columns:1fr 1fr}.rv,.vg{grid-template-columns:1fr;gap:30px}}
+.mq{background:var(--cone);color:var(--char);overflow:hidden;white-space:nowrap;padding:14px 0;font:900 24px/1 "Big Shoulders Display";text-transform:uppercase;letter-spacing:.02em}.mq div{display:inline-block;animation:mq 28s linear infinite}.mq span{margin:0 22px}.mq i{font-style:normal;opacity:.45}@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){[data-r]{opacity:1;transform:none;transition:none}.mq div,.open i{animation:none}}
+@media (max-width:920px){.top{grid-template-columns:1fr;gap:44px}.sl{margin-right:22px}.svc div{grid-template-columns:64px 1fr;gap:6px 18px}.svc div p{grid-column:2}.svc{grid-template-columns:1fr 1fr}.rg{grid-template-columns:1fr 1fr}.rv,.vg{grid-template-columns:1fr;gap:30px}}
 @media (max-width:760px){
 .links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--char);flex-direction:column;gap:0;padding:4px 24px 16px}.links a{padding:12px 0;border-bottom:1px solid #333}
 body.open .links{display:flex}.tog{display:block}.nav .call{display:none}
-.hero{padding:40px 20px 0}.ba{aspect-ratio:16/10;margin:0 -20px}section{padding:60px 20px}.btn.o{margin:10px 0 0}.rg .wide{grid-column:span 2}
+.hero{padding:36px 20px 64px}.svc h3{font-size:28px}.svc b{font-size:38px}section{padding:60px 20px}.btn.o{margin:10px 0 0}.rg .wide{grid-column:span 2}
 .svc{grid-template-columns:1fr}
 }
+</style>
+<style id="x-mod">:root{--xb:var(--light);--xs:#fff;--xs2:var(--conc);--xi:var(--char);--xm:var(--mute);--xa:var(--cone);--xai:#fff;--xac:#d4540b;--xd:var(--char);--xdi:#fff;--xdm:#a6abb0;--xl:#dad7d1;--xfd:"Big Shoulders Display",sans-serif;--xfb:"IBM Plex Sans",sans-serif;--xr:3px;--xin:#fff}
+html,body{overflow-x:clip}
+.x-sec{padding:92px 24px}
+.x-w{max-width:1180px;margin:auto}
+.x-eye{font:600 12.5px/1.3 var(--xfb);letter-spacing:.14em;text-transform:uppercase;color:var(--xm);margin-bottom:12px}
+.x-h{font-family:var(--xfd);font-size:clamp(30px,3.7vw,48px);line-height:1.06;margin:0 0 22px;letter-spacing:-.01em;color:inherit}
+.x-about{background:var(--xb);color:var(--xi)}
+.x-ab{display:grid;grid-template-columns:1fr 1.05fr;gap:72px;align-items:center}
+.x-ab-img{position:relative;padding-bottom:78px}
+.x-ab-img img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--xr)}
+.x-cc{position:absolute;left:32px;right:32px;bottom:0;background:var(--xs);color:var(--xi);padding:26px 28px 24px;text-align:center;box-shadow:0 22px 48px rgba(0,0,0,.18);border-radius:var(--xr);border:1px solid var(--xl)}
+.x-cc span{display:block;font:500 13px var(--xfb);letter-spacing:.1em;text-transform:uppercase;color:var(--xm)}
+.x-cc b{display:block;font:500 21px/1.25 var(--xfd);margin:6px 0 8px}
+.x-cc a{font:700 clamp(26px,2.6vw,34px)/1.1 var(--xfd);color:var(--xac);text-decoration:none;letter-spacing:-.01em}
+.x-ab-txt p{font:400 17px/1.75 var(--xfb);color:var(--xm);margin:0 0 16px}
+.x-ab-txt p.x-strong{color:var(--xi);font-weight:600}
+.x-rev{background:var(--xs2);color:var(--xi);overflow:hidden}
+.x-rv{display:grid;grid-template-columns:290px 1fr;gap:56px;align-items:center}
+.x-score{display:flex;align-items:center;gap:14px;margin:4px 0 6px}
+.x-score b{font:700 66px/1 var(--xfd)}
+.x-stars{color:#f2b01e;font-size:19px;letter-spacing:3px;line-height:1}
+.x-score small{display:block;font:500 14px var(--xfb);color:var(--xm);margin-top:6px;letter-spacing:0}
+.x-arrows{display:flex;gap:10px;margin-top:28px}
+.x-arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--xi);background:transparent;color:var(--xi);font-size:18px;cursor:pointer;transition:background .2s,color .2s}
+.x-arrows button:hover{background:var(--xi);color:var(--xs2)}
+.x-view{--n:3;overflow:hidden;padding:26px 2px 8px;margin:-26px -2px -8px}
+.x-track{display:flex;gap:20px;transition:transform .8s cubic-bezier(.65,0,.25,1)}
+.x-card{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:38px 26px 24px;position:relative;display:flex;flex-direction:column;min-height:300px}
+.x-av{position:absolute;top:-22px;left:50%;transform:translateX(-50%);width:44px;height:44px;border-radius:50%;background:var(--xa);color:var(--xai);display:grid;place-items:center;font:700 18px var(--xfb);font-style:normal;border:3px solid var(--xs2)}
+.x-card h3{font:600 20px/1.25 var(--xfd);text-align:center;margin:6px 0 8px;color:var(--xi)}
+.x-card .x-st{text-align:center;color:#f2b01e;font-size:13px;letter-spacing:2px}
+.x-card time{display:block;text-align:center;font:400 13px var(--xfb);color:var(--xm);margin:2px 0 14px}
+.x-card p{font:400 15px/1.65 var(--xfb);color:var(--xm);flex:1;margin:0}
+.x-card strong{display:block;text-align:right;margin-top:18px;font:600 15px var(--xfb);color:var(--xi)}
+.x-ph{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));margin:0;position:relative;border-radius:var(--xr);overflow:hidden;background:var(--xd);aspect-ratio:4/5}
+.x-ph img{width:100%;height:100%;object-fit:cover}
+.x-ph figcaption{position:absolute;left:12px;bottom:12px;background:var(--xd);color:var(--xdi);font:500 12.5px var(--xfb);padding:6px 10px;border-radius:calc(var(--xr)/2)}
+.x-why{background:var(--xd);color:var(--xdi)}
+.x-wy{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+.x-why .x-eye{color:var(--xdm)}
+.x-wy-txt>p{font:400 16.5px/1.75 var(--xfb);color:var(--xdm);margin:0 0 22px;max-width:520px}
+.x-list{list-style:none;margin:0;padding:0;max-width:520px}
+.x-list li{padding:12px 0 12px 30px;position:relative;border-top:1px solid rgba(255,255,255,.14);font:500 15.5px var(--xfb)}
+.x-list li:before{content:"";position:absolute;left:2px;top:17px;width:11px;height:11px;background:var(--xa);transform:rotate(45deg)}
+.x-wcs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.x-wc{background:var(--xs);color:var(--xi);padding:32px 24px 28px;text-align:center;border-radius:var(--xr);border:1px solid var(--xl)}
+.x-wc svg{width:42px;height:42px;stroke:var(--xac);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;display:block;margin:0 auto 16px}
+.x-wc h3{font:600 20px/1.2 var(--xfd);margin:0 0 8px;color:var(--xi)}
+.x-wc p{font:400 14.5px/1.55 var(--xfb);color:var(--xm);margin:0}
+.x-form{background:var(--xb);color:var(--xi)}
+.x-fm{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.x-fm-side>p{font:400 16.5px/1.75 var(--xfb);color:var(--xm);margin:0 0 26px}
+.x-big{display:inline-block;font:700 30px/1.1 var(--xfd);text-decoration:none;color:var(--xi);margin-bottom:6px}
+.x-fm-side small{display:block;font:500 14px var(--xfb);color:var(--xm)}
+.x-f{background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;box-shadow:0 20px 50px rgba(0,0,0,.06)}
+.x-f label{display:flex;flex-direction:column;gap:7px;font:600 13.5px var(--xfb);color:var(--xi)}
+.x-f .x-full{grid-column:1/-1}
+.x-f input,.x-f select,.x-f textarea{font:400 15px var(--xfb);padding:13px 14px;border:1px solid var(--xl);border-radius:calc(var(--xr)/1.5);background:var(--xin);color:var(--xi);width:100%;box-sizing:border-box}
+.x-f input:focus,.x-f select:focus,.x-f textarea:focus{outline:2px solid var(--xac);outline-offset:1px}
+.x-f textarea{min-height:112px;resize:vertical}
+.x-f button{grid-column:1/-1;justify-self:start;background:var(--xa);color:var(--xai);border:0;padding:16px 28px;font:600 15.5px var(--xfb);border-radius:var(--xr);cursor:pointer;letter-spacing:.02em}
+.x-note{grid-column:1/-1;font:400 14px/1.5 var(--xfb);background:var(--xs2);color:var(--xi);padding:12px 14px;border-left:3px solid var(--xa);margin:0}
+.x-note[hidden]{display:none}
+@media (max-width:1100px){.x-view{--n:2}}
+.x-view.n1{--n:1}.x-view.n2{--n:2}.x-view.n1 .x-card{max-width:760px}.x-view.n1 .x-card p{font-size:17px}
+@media (max-width:900px){.x-ab,.x-rv,.x-wy,.x-fm{grid-template-columns:1fr;gap:40px}.x-ab-img{max-width:620px}}
+@media (max-width:640px){.x-sec{padding:66px 20px}.x-view,.x-view.n2{--n:1}.x-f{grid-template-columns:1fr;padding:22px}.x-wcs{grid-template-columns:1fr}.x-wc{padding:24px 20px;display:grid;grid-template-columns:42px 1fr;gap:4px 16px;text-align:left;align-items:start}.x-wc svg{margin:2px 0 0;grid-row:span 2;width:36px;height:36px}.x-cc{left:14px;right:14px;padding:20px 16px}.x-ab-img{padding-bottom:84px}.x-score b{font-size:54px}}
 </style>
 </head>
 <body>
 <div class="preview">Concept preview: a free website design made for Pressure Wash Pros. Not yet the official site.</div>
 <nav><div class="nav">
-<a class="brand" href="#top">Pressure Wash <span>Pros</span></a>
-<div class="links"><a href="#services">Services</a><a href="#results">Before &amp; after</a><a href="#reviews">Reviews</a><a href="#visit">Contact</a></div>
+<a class="brand" href="#top"><b>PROS</b><small>Pressure<br>Wash</small></a>
+<div class="links"><a href="#services">Services</a><a href="#results">Before &amp; after</a><a href="#reviews">Reviews</a><a href="#visit">Contact</a><a href="#contact">Get a quote</a></div>
 <a class="call" href="tel:+19514414007">(951) 441-4007</a>
 <button class="tog" aria-label="Menu">Menu</button>
 </div></nav>
@@ -89,12 +162,13 @@ body.open .links{display:flex}.tog{display:block}.nav .call{display:none}
 <header class="hero" id="top"><div class="hero-in">
 <div class="top">
 <div><div class="open" data-r="u"><i></i>Open 7 days · 6 AM – 8 PM</div>
-<h1 data-r="u">Driveways, patios, solar panels &amp; warehouse floors.</h1></div>
+<h1 data-r="u">Driveways, patios, solar panels <em>&amp;</em> warehouse floors.</h1>
 <div data-r="u"><p>Pressure washing for homes and businesses around Riverside and Jurupa Valley. Stains, oil, grime and weeds in the cracks, gone.</p>
-<a class="btn" href="tel:+19514414007">Call for a quote</a><a class="btn o" href="#results">See results</a></div>
+<a class="btn" href="tel:+19514414007">Call for a quote</a><a class="btn o" href="#results">See results</a></div></div>
+<div class="sl" data-r="r"><div class="ba"><img src="img/ba-after.jpg" alt="Driveway after pressure washing"><div class="bf"><img src="img/ba-before.jpg" alt="Same driveway before pressure washing"></div><span class="hd"></span><span class="t l">Before</span><span class="t r">After</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after"></div></div>
 </div>
-<div class="ba"><img src="img/p1.jpg" alt="Driveway before and after pressure washing"><span class="t l">Before</span><span class="t r">After</span></div>
 </div></header>
+<div class="mq" aria-hidden="true"><div><span>Driveways</span><i>/</i><span>Patios &amp; pavers</span><i>/</i><span>Solar panels</span><i>/</i><span>Siding</span><i>/</i><span>Warehouse floors</span><i>/</i><span>Gas stations</span><i>/</i><span>Open 7 days</span><i>/</i><span>Driveways</span><i>/</i><span>Patios &amp; pavers</span><i>/</i><span>Solar panels</span><i>/</i><span>Siding</span><i>/</i><span>Warehouse floors</span><i>/</i><span>Gas stations</span><i>/</i><span>Open 7 days</span><i>/</i></div></div>
 
 <section id="services"><div class="wrap">
 <div class="lab" data-r="u">Services</div>
@@ -119,15 +193,32 @@ body.open .links{display:flex}.tog{display:block}.nav .call{display:none}
 </div>
 </div></section>
 
-<section id="reviews"><div class="wrap">
-<div class="lab" data-r="u">Reviews · 5.0 ★ on Google</div>
-<h2 data-r="u">What customers said</h2>
-<div class="rv">
-<div data-r="l"><p>“Called and got them out the next morning. Very professional, even took care of the weeds/leaves that were growing in the concrete cracks.”</p><cite>Matt T., Google review</cite></div>
-<div data-r="r"><p>“Matthew was great, he did an amazing job in cleaning the backyard concrete and the garage… very friendly and easy to work with.”</p><cite>J. K., Google review</cite></div>
-</div>
-</div></section>
 
+<!--x:start-->
+<section class="x-sec x-about" id="about"><div class="x-w x-ab">
+<div class="x-ab-img" data-r="l"><img src="img/pa.jpg" alt="Gas station concrete mid-wash with a safety cone" loading="lazy"><div class="x-cc"><span>Riverside pressure washing</span><b>Call for more information today</b><a href="tel:+19514414007">(951) 441-4007</a></div></div>
+<div class="x-ab-txt" data-r="r"><div class="x-eye">Serving Riverside and the Inland Empire</div><h2 class="x-h">Homes and businesses, seven days a week.</h2><p>Pressure Wash Pros is Matthew&#x27;s pressure washing company in Riverside. They clean driveways and concrete, patios and pavers, solar panels and siding, and commercial floors like gas stations and warehouses.</p><p>They&#x27;re open every day from 6 AM to 8 PM, weekends included.</p><p class="x-strong">Get a quote: (951) 441-4007.</p></div>
+</div></section>
+<section class="x-sec x-rev" id="reviews"><div class="x-w x-rv">
+<div data-r="l"><div class="x-eye">Reviews</div><h2 class="x-h">Reviews from Google</h2><div class="x-score"><b>5.0</b><div><div class="x-stars">★★★★★</div><small>2 Google reviews</small></div></div><div class="x-arrows"><button class="x-prev" aria-label="Previous review">&larr;</button><button class="x-next" aria-label="Next review">&rarr;</button></div></div>
+<div class="x-view n2" data-r="r"><div class="x-track"><article class="x-card"><i class="x-av">J</i><h3>“Amazing job”</h3><div class="x-st">★★★★★</div><time>3 years ago · Google</time><p>Matthew was great at cleaning all the stains in the backyard concrete and the garage. Very friendly and easy to work with.</p><strong>J K</strong></article><article class="x-card"><i class="x-av">M</i><h3>“Out the next morning”</h3><div class="x-st">★★★★★</div><time>2 years ago · Google</time><p>Awesome work, called and got them out the next morning. Very professional, even took care of the weeds and leaves growing in the concrete cracks.</p><strong>Matt T</strong></article></div></div>
+</div></section>
+<section class="x-sec x-why"><div class="x-w x-wy">
+<div class="x-wy-txt" data-r="l"><div class="x-eye">Why trust us</div><h2 class="x-h">Why hire Pressure Wash Pros</h2><p>A perfect 5.0 on Google, open every day of the week, and fast to schedule. One customer called and had them out the next morning.</p><ul class="x-list"><li>5.0 stars on Google</li><li>Open 7 days, 6 AM – 8 PM</li><li>Residential and commercial</li><li>Riverside-based</li></ul></div>
+<div class="x-wcs"><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>7 days a week</h3><p>6 AM to 8 PM, weekends included.</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg><h3>Next-morning visits</h3><p>&quot;Called and got them out the next morning.&quot;</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v5M12 16v5M3 12h5M16 12h5M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/></svg><h3>Stains come out</h3><p>Pet stains, oil and grime on concrete.</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.7 3 2.4 3.5 5.2"/></svg><h3>Easy to work with</h3><p>&quot;Very friendly and easy to work with.&quot;</p></div></div>
+</div></section>
+<section class="x-sec x-form" id="contact"><div class="x-w x-fm">
+<div class="x-fm-side" data-r="l"><div class="x-eye">Contact</div><h2 class="x-h">Connect with us today</h2><p>Tell Matthew what needs washing and roughly how big it is. You&#x27;ll get a quote back.</p><a class="x-big" href="tel:+19514414007">(951) 441-4007</a><small>Every day · 6 AM – 8 PM</small></div>
+<form class="x-f" data-r="r" novalidate>
+<label>First name<input name="first" autocomplete="given-name"></label><label>Last name<input name="last" autocomplete="family-name"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label>Email<input name="email" type="email" autocomplete="email"></label>
+<label class="x-full">Address<input name="address" autocomplete="street-address"></label><label class="x-full">What do you need?<select name="service"><option>Driveway / concrete</option><option>Patio / pavers</option><option>Solar panels</option><option>Siding</option><option>Commercial floor</option><option>Something else</option></select></label>
+<label class="x-full">How can we help?<textarea name="msg"></textarea></label>
+<button type="submit">Send message</button>
+<p class="x-note" hidden>This is a preview. On the finished site, this form sends straight to Pressure Wash Pros.</p>
+</form>
+</div></section>
+<!--x:end-->
 <section class="visit" id="visit"><div class="wrap vg">
 <div data-r="u"><div class="lab">Hours</div><div class="hrs">6 AM – 8 PM<small>Every day, Monday through Sunday</small></div></div>
 <div data-r="u"><div class="lab">Contact</div><a class="tel" href="tel:+19514414007">(951) 441-4007</a><p>4080 Pedley Rd<br>Riverside, CA 92509</p><a href="mailto:pressurewashpros22@gmail.com" style="color:#fff">pressurewashpros22@gmail.com</a></div>
@@ -138,8 +229,22 @@ body.open .links{display:flex}.tog{display:block}.nav .call{display:none}
 const R=[...document.querySelectorAll('[data-r]')];
 const chk=()=>{const h=innerHeight;R.forEach(e=>{if(e.getBoundingClientRect().top<h*.94)e.classList.add('in')})};
 addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);addEventListener('load',chk);chk();
-document.querySelector('.tog').addEventListener('click',()=>document.body.classList.toggle('open'));
+(()=>{const b=document.querySelector('.ba'),r=b.querySelector('input');const set=v=>b.style.setProperty('--p',v+'%');r.addEventListener('input',()=>set(r.value));if(!matchMedia('(prefers-reduced-motion: reduce)').matches){let t0=null;const a=t=>{t0??=t;const k=Math.min((t-t0)/1400,1),e=1-Math.pow(1-k,3),v=92-42*e;set(v);r.value=v;if(k<1)requestAnimationFrame(a)};setTimeout(()=>requestAnimationFrame(a),500)}})();document.querySelector('.tog').addEventListener('click',()=>document.body.classList.toggle('open'));
 document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('open')));
+</script>
+<script id="x-mod">
+(()=>{const v=document.querySelector('.x-view');if(!v)return;const t=v.querySelector('.x-track'),cs=[...t.children],ar=document.querySelector('.x-arrows');let i=0,tm;
+const n=()=>parseInt(getComputedStyle(v).getPropertyValue('--n'))||1;
+const go=d=>{const max=cs.length-n();if(ar)ar.style.display=max>0?'':'none';if(max<=0){i=0;t.style.transform='';return}i=(i+d+max+1)%(max+1);t.style.transform='translateX('+(-cs[i].offsetLeft)+'px)'};
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const start=()=>{clearInterval(tm);if(!rm)tm=setInterval(()=>go(1),5200)};
+document.querySelector('.x-prev')?.addEventListener('click',()=>{go(-1);start()});
+document.querySelector('.x-next')?.addEventListener('click',()=>{go(1);start()});
+v.addEventListener('mouseenter',()=>clearInterval(tm));v.addEventListener('mouseleave',start);
+let sx=0;v.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;clearInterval(tm)},{passive:true});
+v.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(dx<0?1:-1);start()});
+addEventListener('resize',()=>go(0));go(0);start()})();
+document.querySelectorAll('.x-f').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.x-note').hidden=false;f.querySelector('button').textContent='Preview only';}));
 </script>
 </body>
 </html>

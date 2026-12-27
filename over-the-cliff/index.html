@@ -5,26 +5,26 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Over the Cliff Landscape · Yucaipa</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@600;800;900&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{--soil:#3a2f25;--dg:#d9c3a0;--sand:#f3ece0;--rock:#8c8780;--paver:#a4553a;--sage:#6f7d5c;--ink:#2a231c}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:clip}
-body{font-family:Karla,system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.6;overflow-x:clip}
+body{font-family:Figtree,system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.6;overflow-x:clip}
 img{display:block;max-width:100%}a{color:inherit}
-.preview{background:var(--soil);color:#d8cbb7;font-size:12.5px;text-align:center;padding:7px 14px;border-bottom:1px solid #54463a}
-h1,h2,h3,.brand{font-family:"DM Serif Display",Georgia,serif;font-weight:400}
-nav{position:sticky;top:0;z-index:20;background:var(--soil);color:#f3ece0}
+.preview{background:var(--dg);color:#6b5a47;font-size:12.5px;text-align:center;padding:8px 14px}
+h1,h2,h3,.brand{font-family:"Schibsted Grotesk",sans-serif;font-weight:800;letter-spacing:-.035em}
+nav{position:sticky;top:0;z-index:20;background:var(--dg);color:var(--soil);transition:box-shadow .3s}nav.sc{box-shadow:0 1px 0 rgba(58,47,37,.18)}
 .nav{max-width:1200px;margin:auto;display:flex;align-items:center;gap:28px;padding:14px 24px}
-.brand{font-size:22px;text-decoration:none}
+.brand{font-size:21px;text-decoration:none;letter-spacing:-.03em;display:flex;align-items:center;gap:10px}.brand i{width:12px;height:12px;background:var(--paver);transform:rotate(45deg);display:block}
 .links{display:flex;gap:26px;margin-left:auto;font-size:15px;font-weight:500}.links a{text-decoration:none;opacity:.85}
-.call{background:var(--paver);color:#fff;text-decoration:none;padding:10px 16px;font-weight:700;font-size:14.5px;white-space:nowrap}
-.tog{display:none;margin-left:auto;background:none;border:1px solid #7b6a59;color:#fff;padding:8px 12px;font:700 13px Karla}
+.call{background:var(--soil);color:#fff;text-decoration:none;padding:10px 16px;font-weight:700;font-size:14.5px;white-space:nowrap;border-radius:2px}
+.tog{display:none;margin-left:auto;background:none;border:1.5px solid var(--soil);color:var(--soil);padding:8px 12px;font:700 13px Figtree}
 .hero{background:var(--dg)}
-.hero-top{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:end;padding:64px 24px 40px}
-h1{font-size:clamp(44px,6vw,80px);line-height:.98;color:var(--soil)}
+.hero-top{max-width:1200px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:40px 24px 80px}.hero-copy .lab{color:#6f5f4b}.facts{display:flex;gap:28px;margin-top:34px;padding-top:20px;border-top:1.5px solid rgba(58,47,37,.25);font-size:14px;color:#5c4d3d}.facts b{display:block;font:800 20px "Schibsted Grotesk";letter-spacing:-.03em;color:var(--soil)}.pics{position:relative;height:560px}.pics .m{position:absolute;inset:0 0 70px 60px;overflow:hidden;border-radius:2px}.pics .s{position:absolute;left:0;bottom:0;width:46%;height:48%;overflow:hidden;border:8px solid var(--dg);border-radius:2px}.pics img{width:100%;height:100%;object-fit:cover}.pics .m{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.pics .s{animation:rise .8s .25s cubic-bezier(.2,.7,.2,1) both}
+h1{font-size:clamp(44px,5.4vw,76px);line-height:.95;color:var(--soil);margin-bottom:24px}
 h1 em{color:var(--paver)}
-.hero-side p{font-size:18px;color:#4a3d30;margin-bottom:22px}
+.hero-copy p{font-size:18px;color:#4a3d30;margin-bottom:28px;max-width:470px}
 .btn{display:inline-block;background:var(--soil);color:#fff;text-decoration:none;padding:14px 22px;font-weight:700}
 .btn.ghost{background:none;color:var(--soil);border:1.5px solid var(--soil);margin-left:8px}
 .ribbon{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:8px;padding:0 8px 8px;height:clamp(260px,38vw,420px)}
@@ -48,7 +48,7 @@ h2{font-size:clamp(34px,4vw,52px);line-height:1.04;color:var(--soil);margin-bott
 .visit h2{color:var(--sand)}.visit .lab{color:var(--dg)}
 .vg{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:44px}
 .row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #54463a}
-.tel{font-family:"DM Serif Display";font-size:36px;text-decoration:none;display:block;margin-bottom:8px;color:var(--dg)}
+.tel{font-family:"Schibsted Grotesk";font-weight:800;letter-spacing:-.03em;font-size:34px;text-decoration:none;display:block;margin-bottom:8px;color:var(--dg)}
 .visit p{color:#cdbfa9;margin-bottom:16px}
 iframe{width:100%;height:100%;min-height:300px;border:0;filter:sepia(.25)}
 footer{background:#2a221a;color:#a8977f;text-align:center;font-size:13.5px;padding:24px}
@@ -59,34 +59,101 @@ footer{background:#2a221a;color:#a8977f;text-align:center;font-size:13.5px;paddi
 @keyframes rise{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
 h1{animation:fade .6s both}@keyframes fade{from{opacity:0;transform:translateY(14px)}}
 @media (prefers-reduced-motion:reduce){[data-r]{opacity:1;transform:none;transition:none}.ribbon div,h1{animation:none}}
-@media (max-width:900px){.hero-top{grid-template-columns:1fr;gap:20px;padding:44px 22px 30px}.svc{grid-template-columns:1fr 1fr}.mason{grid-template-columns:1fr 1fr;grid-template-rows:260px 180px 180px}.mason .big{grid-column:span 2;grid-row:auto}.vg{grid-template-columns:1fr;gap:34px}}
+@media (max-width:900px){.hero-top{grid-template-columns:1fr;gap:40px;padding:28px 22px 56px}.pics{height:420px}.svc{grid-template-columns:1fr 1fr}.mason{grid-template-columns:1fr 1fr;grid-template-rows:260px 180px 180px}.mason .big{grid-column:span 2;grid-row:auto}.vg{grid-template-columns:1fr;gap:34px}}
 @media (max-width:760px){
 .links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--soil);flex-direction:column;gap:0;padding:4px 24px 16px}.links a{padding:12px 0;border-bottom:1px solid #54463a}
-body.open .links{display:flex}.tog{display:block}.nav .call{display:none}
+body.open .links{display:flex}.tog{display:block}.nav .call{display:none}.brand{font-size:18px;white-space:nowrap;gap:8px}.brand i{width:10px;height:10px}
 .ribbon{grid-template-columns:1fr 1fr;height:auto}.ribbon div{height:200px}.ribbon div:nth-child(2){grid-column:span 2;order:-1;height:240px}
 section{padding:60px 20px}.svc{grid-template-columns:1fr}.btn.ghost{margin:10px 0 0}
 }
+</style>
+<style id="x-mod">:root{--xb:var(--sand);--xs:#fff;--xs2:#ebe1d0;--xi:var(--ink);--xm:#5c5146;--xa:var(--paver);--xai:#fff;--xac:var(--paver);--xd:var(--soil);--xdi:#f3ece0;--xdm:#c9b89c;--xl:#d8cab3;--xfd:"Schibsted Grotesk",sans-serif;--xfb:"Figtree",sans-serif;--xr:2px;--xin:#fff}
+.x-sec{padding:92px 24px}
+.x-w{max-width:1180px;margin:auto}
+.x-eye{font:600 12.5px/1.3 var(--xfb);letter-spacing:.14em;text-transform:uppercase;color:var(--xm);margin-bottom:12px}
+.x-h{font-family:var(--xfd);font-size:clamp(30px,3.7vw,48px);line-height:1.06;margin:0 0 22px;letter-spacing:-.01em;color:inherit}
+.x-about{background:var(--xb);color:var(--xi)}
+.x-ab{display:grid;grid-template-columns:1fr 1.05fr;gap:72px;align-items:center}
+.x-ab-img{position:relative;padding-bottom:78px}
+.x-ab-img img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--xr)}
+.x-cc{position:absolute;left:32px;right:32px;bottom:0;background:var(--xs);color:var(--xi);padding:26px 28px 24px;text-align:center;box-shadow:0 22px 48px rgba(0,0,0,.18);border-radius:var(--xr);border:1px solid var(--xl)}
+.x-cc span{display:block;font:500 13px var(--xfb);letter-spacing:.1em;text-transform:uppercase;color:var(--xm)}
+.x-cc b{display:block;font:500 21px/1.25 var(--xfd);margin:6px 0 8px}
+.x-cc a{font:700 clamp(26px,2.6vw,34px)/1.1 var(--xfd);color:var(--xac);text-decoration:none;letter-spacing:-.01em}
+.x-ab-txt p{font:400 17px/1.75 var(--xfb);color:var(--xm);margin:0 0 16px}
+.x-ab-txt p.x-strong{color:var(--xi);font-weight:600}
+.x-rev{background:var(--xs2);color:var(--xi);overflow:hidden}
+.x-rv{display:grid;grid-template-columns:290px 1fr;gap:56px;align-items:center}
+.x-score{display:flex;align-items:center;gap:14px;margin:4px 0 6px}
+.x-score b{font:700 66px/1 var(--xfd)}
+.x-stars{color:#f2b01e;font-size:19px;letter-spacing:3px;line-height:1}
+.x-score small{display:block;font:500 14px var(--xfb);color:var(--xm);margin-top:6px;letter-spacing:0}
+.x-arrows{display:flex;gap:10px;margin-top:28px}
+.x-arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--xi);background:transparent;color:var(--xi);font-size:18px;cursor:pointer;transition:background .2s,color .2s}
+.x-arrows button:hover{background:var(--xi);color:var(--xs2)}
+.x-view{--n:3;overflow:hidden;padding:26px 2px 8px;margin:-26px -2px -8px}
+.x-track{display:flex;gap:20px;transition:transform .8s cubic-bezier(.65,0,.25,1)}
+.x-card{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:38px 26px 24px;position:relative;display:flex;flex-direction:column;min-height:300px}
+.x-av{position:absolute;top:-22px;left:50%;transform:translateX(-50%);width:44px;height:44px;border-radius:50%;background:var(--xa);color:var(--xai);display:grid;place-items:center;font:700 18px var(--xfb);font-style:normal;border:3px solid var(--xs2)}
+.x-card h3{font:600 20px/1.25 var(--xfd);text-align:center;margin:6px 0 8px;color:var(--xi)}
+.x-card .x-st{text-align:center;color:#f2b01e;font-size:13px;letter-spacing:2px}
+.x-card time{display:block;text-align:center;font:400 13px var(--xfb);color:var(--xm);margin:2px 0 14px}
+.x-card p{font:400 15px/1.65 var(--xfb);color:var(--xm);flex:1;margin:0}
+.x-card strong{display:block;text-align:right;margin-top:18px;font:600 15px var(--xfb);color:var(--xi)}
+.x-ph{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));margin:0;position:relative;border-radius:var(--xr);overflow:hidden;background:var(--xd);aspect-ratio:4/5}
+.x-ph img{width:100%;height:100%;object-fit:cover}
+.x-ph figcaption{position:absolute;left:12px;bottom:12px;background:var(--xd);color:var(--xdi);font:500 12.5px var(--xfb);padding:6px 10px;border-radius:calc(var(--xr)/2)}
+.x-why{background:var(--xd);color:var(--xdi)}
+.x-wy{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+.x-why .x-eye{color:var(--xdm)}
+.x-wy-txt>p{font:400 16.5px/1.75 var(--xfb);color:var(--xdm);margin:0 0 22px;max-width:520px}
+.x-list{list-style:none;margin:0;padding:0;max-width:520px}
+.x-list li{padding:12px 0 12px 30px;position:relative;border-top:1px solid rgba(255,255,255,.14);font:500 15.5px var(--xfb)}
+.x-list li:before{content:"";position:absolute;left:2px;top:17px;width:11px;height:11px;background:var(--xa);transform:rotate(45deg)}
+.x-wcs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.x-wc{background:var(--xs);color:var(--xi);padding:32px 24px 28px;text-align:center;border-radius:var(--xr);border:1px solid var(--xl)}
+.x-wc svg{width:42px;height:42px;stroke:var(--xac);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;display:block;margin:0 auto 16px}
+.x-wc h3{font:600 20px/1.2 var(--xfd);margin:0 0 8px;color:var(--xi)}
+.x-wc p{font:400 14.5px/1.55 var(--xfb);color:var(--xm);margin:0}
+.x-form{background:var(--xb);color:var(--xi)}
+.x-fm{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.x-fm-side>p{font:400 16.5px/1.75 var(--xfb);color:var(--xm);margin:0 0 26px}
+.x-big{display:inline-block;font:700 30px/1.1 var(--xfd);text-decoration:none;color:var(--xi);margin-bottom:6px}
+.x-fm-side small{display:block;font:500 14px var(--xfb);color:var(--xm)}
+.x-f{background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;box-shadow:0 20px 50px rgba(0,0,0,.06)}
+.x-f label{display:flex;flex-direction:column;gap:7px;font:600 13.5px var(--xfb);color:var(--xi)}
+.x-f .x-full{grid-column:1/-1}
+.x-f input,.x-f select,.x-f textarea{font:400 15px var(--xfb);padding:13px 14px;border:1px solid var(--xl);border-radius:calc(var(--xr)/1.5);background:var(--xin);color:var(--xi);width:100%;box-sizing:border-box}
+.x-f input:focus,.x-f select:focus,.x-f textarea:focus{outline:2px solid var(--xac);outline-offset:1px}
+.x-f textarea{min-height:112px;resize:vertical}
+.x-f button{grid-column:1/-1;justify-self:start;background:var(--xa);color:var(--xai);border:0;padding:16px 28px;font:600 15.5px var(--xfb);border-radius:var(--xr);cursor:pointer;letter-spacing:.02em}
+.x-note{grid-column:1/-1;font:400 14px/1.5 var(--xfb);background:var(--xs2);color:var(--xi);padding:12px 14px;border-left:3px solid var(--xa);margin:0}
+.x-note[hidden]{display:none}
+@media (max-width:1100px){.x-view{--n:2}}
+.x-view.n1{--n:1}.x-view.n2{--n:2}
+@media (max-width:900px){.x-ab,.x-rv,.x-wy,.x-fm{grid-template-columns:1fr;gap:40px}.x-ab-img{max-width:620px}}
+@media (max-width:640px){.x-sec{padding:66px 20px}.x-view{--n:1}.x-f{grid-template-columns:1fr;padding:22px}.x-wcs{grid-template-columns:1fr}.x-wc{padding:24px 20px;display:grid;grid-template-columns:42px 1fr;gap:4px 16px;text-align:left;align-items:start}.x-wc svg{margin:2px 0 0;grid-row:span 2;width:36px;height:36px}.x-cc{left:14px;right:14px;padding:20px 16px}.x-ab-img{padding-bottom:84px}.x-score b{font-size:54px}}
 </style>
 </head>
 <body>
 <div class="preview">Concept preview: a free website design made for Over the Cliff Landscape. Not yet the official site.</div>
 <nav><div class="nav">
-<a class="brand" href="#top">Over the Cliff Landscape</a>
-<div class="links"><a href="#services">Services</a><a href="#work">Our work</a><a href="#visit">Hours &amp; contact</a></div>
+<a class="brand" href="#top"><i></i>Over the Cliff Landscape</a>
+<div class="links"><a href="#services">Services</a><a href="#work">Our work</a><a href="#visit">Hours &amp; contact</a><a href="#contact">Get a quote</a></div>
 <a class="call" href="tel:+19098214764">(909) 821-4764</a>
 <button class="tog" aria-label="Menu">Menu</button>
 </div></nav>
 
 <header class="hero" id="top">
 <div class="hero-top">
+<div class="hero-copy">
+<div class="lab">Landscape &amp; hardscape · Yucaipa</div>
 <h1>River rock, pavers <em>&amp;</em> stone. Built in Yucaipa.</h1>
-<div class="hero-side" data-r="u"><p>Dry creek beds, paver walkways, flagstone and drought-tolerant yards across Yucaipa and the Inland Empire.</p>
-<a class="btn" href="tel:+19098214764">Call for an estimate</a><a class="btn ghost" href="#work">See the work</a></div>
+<p>Dry creek beds, paver walkways, flagstone and drought-tolerant yards across Yucaipa and the Inland Empire.</p>
+<a class="btn" href="tel:+19098214764">Call for an estimate</a><a class="btn ghost" href="#work">See the work</a>
+<div class="facts"><span><b>Mon–Sat</b>9 AM – 5 PM</span><span><b>9+ years</b>on Google</span><span><b>Yucaipa</b>&amp; the IE</span></div>
 </div>
-<div class="ribbon">
-<div><img src="img/p2.jpg" alt="River rock border with flowering shrubs"></div>
-<div><img src="img/p1.jpg" alt="Paver walkway with circular inlay"></div>
-<div><img src="img/p6.jpg" alt="Paver path through decomposed granite"></div>
+<div class="pics"><div class="m"><img src="img/p1.jpg" alt="Paver walkway with circular inlay"></div><div class="s"><img src="img/p2.jpg" alt="River rock border with flowering shrubs"></div></div>
 </div>
 </header>
 
@@ -103,18 +170,32 @@ section{padding:60px 20px}.svc{grid-template-columns:1fr}.btn.ghost{margin:10px 
 </div>
 </div></section>
 
-<section class="work" id="work"><div class="wrap">
-<div class="lab" data-r="u">Our work</div>
-<h2 data-r="u">Recent yards</h2>
-<div class="mason">
-<figure class="big" data-r="l"><img src="img/p3.jpg" alt="Front yard rockscape"><figcaption>Front yard rockscape</figcaption></figure>
-<figure data-r="u"><img src="img/p4.jpg" alt="Dry creek bed in progress"><figcaption>Dry creek bed</figcaption></figure>
-<figure data-r="r"><img src="img/p5.jpg" alt="Backyard with boulders and DG"><figcaption>Backyard, boulders + DG</figcaption></figure>
-<figure data-r="u"><img src="img/p7.jpg" alt="Side yard paver path between rock borders"><figcaption>Side yard path</figcaption></figure>
-<figure data-r="r"><img src="img/p8.jpg" alt="Flagstone being set"><figcaption>Flagstone in progress</figcaption></figure>
-</div>
-</div></section>
 
+<!--x:start-->
+<section class="x-sec x-about" id="about"><div class="x-w x-ab">
+<div class="x-ab-img" data-r="l"><img src="img/p5.jpg" alt="Finished rock and paver yard" loading="lazy"><div class="x-cc"><span>Yucaipa landscaping</span><b>Call for more information today</b><a href="tel:+19098214764">(909) 821-4764</a></div></div>
+<div class="x-ab-txt" data-r="r"><div class="x-eye">Serving Yucaipa and the Inland Empire</div><h2 class="x-h">Yards built to last in the Inland Empire heat.</h2><p>Over the Cliff Landscape builds the parts of a yard that hold up: dry creek beds, river rock, paver walkways, flagstone, decomposed granite and drought-tolerant planting. They also deliver rock and gravel.</p><p>Every photo on this page is their own work, from yards around Yucaipa.</p><p class="x-strong">Planning a yard? Call (909) 821-4764 for an estimate.</p></div>
+</div></section>
+<section class="x-sec x-rev" id="work"><div class="x-w x-rv">
+<div data-r="l"><div class="x-eye">Recent work</div><h2 class="x-h">Yards they've built</h2><p style="font:400 16px/1.7 var(--xfb);color:var(--xm);margin:0">Real projects, from creek beds to paver paths.</p><div class="x-arrows"><button class="x-prev" aria-label="Previous">&larr;</button><button class="x-next" aria-label="Next">&rarr;</button></div></div>
+<div class="x-view" data-r="r"><div class="x-track"><figure class="x-ph"><img src="img/p6.jpg" alt="Paver path through decomposed granite" loading="lazy"><figcaption>Paver path through DG</figcaption></figure><figure class="x-ph"><img src="img/p3.jpg" alt="Front yard rockscape" loading="lazy"><figcaption>Front yard rockscape</figcaption></figure><figure class="x-ph"><img src="img/p4.jpg" alt="Dry creek bed in progress" loading="lazy"><figcaption>Dry creek bed in progress</figcaption></figure><figure class="x-ph"><img src="img/p7.jpg" alt="Side yard paver path between rock borders" loading="lazy"><figcaption>Side yard paver path between rock borders</figcaption></figure><figure class="x-ph"><img src="img/p8.jpg" alt="Flagstone being set" loading="lazy"><figcaption>Flagstone being set</figcaption></figure></div></div>
+</div></section>
+<section class="x-sec x-why"><div class="x-w x-wy">
+<div class="x-wy-txt" data-r="l"><div class="x-eye">Why trust us</div><h2 class="x-h">Why hire Over the Cliff</h2><p>Over the Cliff has been on Google for nine years, working out of Yucaipa. The work shows it: clean paver lines, natural rock placement and yards that don&#x27;t need much water.</p><ul class="x-list"><li>Based in Yucaipa</li><li>On Google for 9+ years</li><li>Hardscape and drought-tolerant design</li><li>Open Mon–Sat, 9–5</li></ul></div>
+<div class="x-wcs"><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><h3>Local to Yucaipa</h3><p>Based in Yucaipa, working across the Inland Empire.</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="1.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><h3>9+ years</h3><p>Their Google listing goes back nine years.</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15"/><path d="M5 19l7-7"/></svg><h3>Water-wise yards</h3><p>Rock, gravel and drought-tolerant plants that hold up in the heat.</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg><h3>Patios to creek beds</h3><p>Pavers, flagstone, DG, river rock and dry creek beds.</p></div></div>
+</div></section>
+<section class="x-sec x-form" id="contact"><div class="x-w x-fm">
+<div class="x-fm-side" data-r="l"><div class="x-eye">Contact</div><h2 class="x-h">Connect with us today</h2><p>Tell them about the yard and what you have in mind. Photos help, so mention if you can text some.</p><a class="x-big" href="tel:+19098214764">(909) 821-4764</a><small>Mon–Sat 9–5</small></div>
+<form class="x-f" data-r="r" novalidate>
+<label>First name<input name="first" autocomplete="given-name"></label><label>Last name<input name="last" autocomplete="family-name"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label>Email<input name="email" type="email" autocomplete="email"></label>
+<label class="x-full">Address<input name="address" autocomplete="street-address"></label><label class="x-full">What do you need?<select name="service"><option>Dry creek bed</option><option>Pavers / walkway</option><option>Flagstone</option><option>Decomposed granite</option><option>Drought-tolerant planting</option><option>Rock &amp; gravel delivery</option><option>Something else</option></select></label>
+<label class="x-full">How can we help?<textarea name="msg"></textarea></label>
+<button type="submit">Send message</button>
+<p class="x-note" hidden>This is a preview. On the finished site, this form sends straight to Over the Cliff Landscape.</p>
+</form>
+</div></section>
+<!--x:end-->
 <section class="visit" id="visit"><div class="wrap">
 <div class="lab" data-r="u">Hours &amp; contact</div>
 <h2 data-r="u">Let's look at your yard</h2>
@@ -129,8 +210,22 @@ section{padding:60px 20px}.svc{grid-template-columns:1fr}.btn.ghost{margin:10px 
 const R=[...document.querySelectorAll('[data-r]')];
 const chk=()=>{const h=innerHeight;R.forEach(e=>{if(e.getBoundingClientRect().top<h*.94)e.classList.add('in')})};
 addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);addEventListener('load',chk);chk();
-document.querySelector('.tog').addEventListener('click',()=>document.body.classList.toggle('open'));
+addEventListener('scroll',()=>document.querySelector('nav').classList.toggle('sc',scrollY>10),{passive:true});document.querySelector('.tog').addEventListener('click',()=>document.body.classList.toggle('open'));
 document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('open')));
+</script>
+<script id="x-mod">
+(()=>{const v=document.querySelector('.x-view');if(!v)return;const t=v.querySelector('.x-track'),cs=[...t.children],ar=document.querySelector('.x-arrows');let i=0,tm;
+const n=()=>parseInt(getComputedStyle(v).getPropertyValue('--n'))||1;
+const go=d=>{const max=cs.length-n();if(ar)ar.style.display=max>0?'':'none';if(max<=0){i=0;t.style.transform='';return}i=(i+d+max+1)%(max+1);t.style.transform='translateX('+(-cs[i].offsetLeft)+'px)'};
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const start=()=>{clearInterval(tm);if(!rm)tm=setInterval(()=>go(1),5200)};
+document.querySelector('.x-prev')?.addEventListener('click',()=>{go(-1);start()});
+document.querySelector('.x-next')?.addEventListener('click',()=>{go(1);start()});
+v.addEventListener('mouseenter',()=>clearInterval(tm));v.addEventListener('mouseleave',start);
+let sx=0;v.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;clearInterval(tm)},{passive:true});
+v.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(dx<0?1:-1);start()});
+addEventListener('resize',()=>go(0));go(0);start()})();
+document.querySelectorAll('.x-f').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.x-note').hidden=false;f.querySelector('button').textContent='Preview only';}));
 </script>
 </body>
 </html>
