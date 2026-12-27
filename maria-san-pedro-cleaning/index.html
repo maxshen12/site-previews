@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maria San Pedro Cleaning Services · Moreno Valley</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fbfaf7;--speck:#ebe8e2;--char:#232427;--clay:#cf6a34;--mute:#6d6a65}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--char);background:var(--paper);line-height:1.6;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}
+.preview{background:var(--char);color:#c9c6c0;font-size:12.5px;text-align:center;padding:7px 14px}
+h1,h2,h3,.brand{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+nav{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid #e2ded7}
+.nav{max-width:1160px;margin:auto;display:flex;align-items:center;gap:28px;padding:14px 24px}
+.brand{font-size:24px;text-decoration:none;line-height:1}
+.links{display:flex;gap:26px;margin-left:auto;font-size:15px;font-weight:500}.links a{text-decoration:none;color:#45433f}
+.call{background:var(--char);color:#fff;text-decoration:none;padding:10px 16px;border-radius:2px;font-weight:700;font-size:14.5px;white-space:nowrap}
+.tog{display:none;margin-left:auto;background:none;border:1px solid #cfcac1;padding:8px 12px;font:700 13px Manrope}
+.hero{background:var(--speck);text-align:center;padding:72px 24px 0;overflow:hidden}
+.badges{display:flex;justify-content:center;gap:10px;margin-bottom:22px;flex-wrap:wrap}
+.badges span{font-size:13px;font-weight:700;border:1px solid #bdb7ac;border-radius:30px;padding:5px 12px;background:var(--paper)}
+h1{font-size:clamp(46px,7vw,92px);line-height:.95;max-width:900px;margin:0 auto 20px}
+h1 em{color:var(--clay)}
+.hero p{font-size:18px;color:#4f4c47;max-width:540px;margin:0 auto 28px}
+.btn{display:inline-block;background:var(--clay);color:#fff;text-decoration:none;padding:14px 24px;font-weight:700;border-radius:2px}
+.btn.line{background:none;color:var(--char);border:1.5px solid var(--char);margin-left:8px}
+.strip{display:grid;grid-template-columns:1fr 1.3fr 1fr 1.3fr;gap:10px;max-width:1240px;margin:54px auto 0;height:clamp(220px,28vw,340px)}
+.strip div{overflow:hidden;border-radius:2px 2px 0 0}
+.strip img{width:100%;height:100%;object-fit:cover}
+section{padding:88px 24px}
+.wrap{max-width:1160px;margin:auto}
+.two{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+.lab{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--clay);margin-bottom:12px}
+h2{font-size:clamp(36px,4.4vw,56px);line-height:1;margin-bottom:22px}
+.two p.lead{color:#56534e;font-size:17px;max-width:400px}
+ol{list-style:none;counter-reset:n}
+ol li{counter-increment:n;display:grid;grid-template-columns:56px 1fr;padding:20px 0;border-top:1px solid #dfdbd3}
+ol li:last-child{border-bottom:1px solid #dfdbd3}
+ol li::before{content:"0" counter(n);font-family:"Instrument Serif";font-size:28px;color:var(--clay);line-height:1}
+ol h3{font-size:26px;line-height:1.1;margin-bottom:4px}
+ol p{color:#5d5a55;font-size:15.5px}
+.photo{position:relative}
+.photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.photo span{position:absolute;right:-12px;bottom:28px;background:var(--char);color:#fff;font-size:13px;font-weight:700;padding:8px 12px}
+.quote{background:var(--char);color:var(--paper);text-align:center}
+.quote blockquote{font-family:"Instrument Serif";font-size:clamp(30px,4vw,50px);line-height:1.12;max-width:880px;margin:0 auto 18px}
+.quote cite{font-style:normal;color:#a9a59e;font-size:14.5px}
+.visit .g{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:44px}
+.row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #e2ded7;font-size:15px}
+.tel{font-family:"Instrument Serif";font-size:40px;text-decoration:none;display:block;line-height:1;margin-bottom:10px}
+.visit p{color:var(--mute);margin-bottom:12px}
+iframe{width:100%;height:100%;min-height:280px;border:0}
+footer{border-top:1px solid #e2ded7;text-align:center;font-size:13.5px;color:var(--mute);padding:26px 20px}
+[data-r]{opacity:0;transition:opacity .4s ease,transform .45s cubic-bezier(.2,.7,.2,1)}
+[data-r=u]{transform:translateY(20px)}[data-r=l]{transform:translateX(-28px)}[data-r=r]{transform:translateX(28px)}[data-r=s]{transform:scale(.97)}
+[data-r].in{opacity:1;transform:none}
+.strip div{animation:up .75s cubic-bezier(.2,.7,.2,1) both}.strip div:nth-child(2){animation-delay:.08s}.strip div:nth-child(3){animation-delay:.16s}.strip div:nth-child(4){animation-delay:.24s}
+@keyframes up{from{transform:translateY(60px);opacity:0}}
+@media (prefers-reduced-motion:reduce){[data-r]{opacity:1;transform:none;transition:none}.strip div{animation:none}}
+@media (max-width:900px){.two,.visit .g{grid-template-columns:1fr;gap:36px}.photo span{right:10px}}
+@media (max-width:760px){
+.links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);flex-direction:column;gap:0;padding:4px 24px 16px;border-bottom:1px solid #e2ded7}.links a{padding:12px 0;border-bottom:1px solid #ece8e1}
+body.open .links{display:flex}.tog{display:block}.nav .call{display:none}
+.hero{padding:48px 20px 0}.strip{grid-template-columns:1fr 1fr;height:auto}.strip div{height:170px}.strip div:nth-child(n+3){display:none}
+section{padding:60px 20px}.btn.line{margin:10px 0 0}
+}
+</style>
+</head>
+<body>
+<div class="preview">Concept preview: a free website design made for Maria San Pedro Cleaning Services. Not yet the official site.</div>
+<nav><div class="nav">
+<a class="brand" href="#top">Maria San Pedro<br><span style="font-size:15px;color:#6d6a65">Cleaning Services</span></a>
+<div class="links"><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#visit">Hours &amp; contact</a></div>
+<a class="call" href="tel:+19512106533">(951) 210-6533</a>
+<button class="tog" aria-label="Menu">Menu</button>
+</div></nav>
+
+<header class="hero" id="top">
+<div class="badges" data-r="u"><span>Women-owned</span><span>Latino-owned</span><span>Moreno Valley</span></div>
+<h1 data-r="u">Clean floors, clean sinks, <em>clean everything.</em></h1>
+<p data-r="u">Detailed cleaning for restrooms, lounges, break rooms and laundry areas in Moreno Valley and nearby.</p>
+<div data-r="u"><a class="btn" href="tel:+19512106533">Call for a quote</a><a class="btn line" href="#services">Services</a></div>
+<div class="strip">
+<div><img src="img/p4.jpg" alt="Clean accessible shower"></div>
+<div><img src="img/p1.jpg" alt="Lounge with polished speckled floor"></div>
+<div><img src="img/p3.jpg" alt="Clean restroom sinks"></div>
+<div><img src="img/p2.jpg" alt="Laundry room with stacked washers"></div>
+</div>
+</header>
+
+<section id="services"><div class="wrap two">
+<div>
+<div class="lab" data-r="u">Services</div>
+<h2 data-r="u">What we clean</h2>
+<p class="lead" data-r="u">The photos on this page are from real jobs: shower rooms, lounges, break rooms and laundry areas, cleaned top to bottom.</p>
+<div class="photo" data-r="l" style="margin-top:34px"><img src="img/p5.jpg" alt="Break room counter and sink"><span>Break room</span></div>
+</div>
+<ol>
+<li data-r="r"><div><h3>Restrooms &amp; showers</h3><p>Sinks, counters, fixtures, stalls and shower floors.</p></div></li>
+<li data-r="r"><div><h3>Floors</h3><p>Sweeping and mopping, with floors left with a shine.</p></div></li>
+<li data-r="r"><div><h3>Break rooms &amp; kitchens</h3><p>Counters, sinks, appliances and trash.</p></div></li>
+<li data-r="r"><div><h3>Lounges &amp; common areas</h3><p>Furniture, surfaces and high-traffic spaces.</p></div></li>
+<li data-r="r"><div><h3>Laundry rooms</h3><p>Machines wiped down and the room left tidy.</p></div></li>
+</ol>
+</div></section>
+
+<section class="quote" id="reviews"><div class="wrap">
+<div class="lab" style="color:#e39a6e" data-r="u">5.0 ★ on Google</div>
+<blockquote data-r="u">“Excellent work done!!! It is very nice to have such people that take pride in what they do.”</blockquote>
+<cite data-r="u">G. Velas, Google review</cite>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+<div class="lab" data-r="u">Hours &amp; contact</div>
+<h2 data-r="u">Get a quote</h2>
+<div class="g">
+<div data-r="u"><div class="row"><span>Monday – Friday</span><span>8 AM – 6 PM</span></div><div class="row"><span>Saturday</span><span>8 AM – 2 PM</span></div><div class="row"><span>Sunday</span><span>Closed</span></div></div>
+<div data-r="u"><a class="tel" href="tel:+19512106533">(951) 210-6533</a><p>12545 Broadleaf Ln<br>Moreno Valley, CA 92553</p><a href="mailto:mariasanpedrocleaningservices@gmail.com" style="font-size:14.5px;word-break:break-all">mariasanpedrocleaningservices@gmail.com</a></div>
+<div data-r="s"><iframe loading="lazy" src="https://www.google.com/maps?q=12545+Broadleaf+Ln,+Moreno+Valley,+CA+92553&output=embed" title="Map"></iframe></div>
+</div>
+</div></section>
+<footer>Maria San Pedro Cleaning Services · Moreno Valley, CA</footer>
+<script>
+const R=[...document.querySelectorAll('[data-r]')];
+const chk=()=>{const h=innerHeight;R.forEach(e=>{if(e.getBoundingClientRect().top<h*.94)e.classList.add('in')})};
+addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);addEventListener('load',chk);chk();
+document.querySelector('.tog').addEventListener('click',()=>document.body.classList.toggle('open'));
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('open')));
+</script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Faisal Heating and Air Conditioning · Moreno Valley</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--slate:#1d2329;--steel:#8f99a3;--fog:#e9ebec;--stucco:#efe6d8;--sign:#f2c230;--ink:#14181c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--stucco);line-height:1.55;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.preview{background:#000;color:#cfd3d6;font-size:12.5px;text-align:center;padding:7px 14px}
+h1,h2,h3,.brand{font-family:"Space Grotesk",sans-serif;letter-spacing:-.02em}
+nav{position:sticky;top:0;z-index:20;background:var(--slate);color:#fff}
+.nav{max-width:1180px;margin:auto;display:flex;align-items:center;gap:28px;padding:14px 24px}
+.brand{font-weight:700;font-size:19px;text-decoration:none;line-height:1.05}
+.brand small{display:block;font:500 11px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--steel)}
+.links{display:flex;gap:24px;margin-left:auto;font-size:14.5px}
+.links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1}
+.call{background:var(--sign);color:var(--ink);font-weight:600;text-decoration:none;padding:10px 16px;border-radius:4px;white-space:nowrap;font-size:14.5px}
+.tog{display:none;margin-left:auto;background:none;border:1px solid #4a535c;color:#fff;border-radius:4px;padding:8px 11px;font:600 13px Inter}
+.hero{background:var(--fog)}
+.hero-in{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.05fr 1fr;min-height:clamp(520px,calc(100vh - 150px),660px)}
+.hero-txt{padding:64px 48px 56px 24px;display:flex;flex-direction:column;justify-content:center}
+.tag{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#59626b;margin-bottom:22px}
+.tag i{width:28px;height:3px;background:var(--sign);display:block}
+h1{font-size:clamp(40px,5.4vw,66px);line-height:1;margin-bottom:22px}
+.hero p{font-size:18px;color:#3b434b;max-width:460px;margin-bottom:30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 22px;border-radius:4px;font-weight:600;text-decoration:none;font-size:15.5px}
+.btn.dark{background:var(--slate);color:#fff}.btn.line{border:1.5px solid var(--slate)}
+.rating{margin-top:30px;font-size:14px;color:#4b545c}.rating b{color:var(--ink)}
+.hero-img{position:relative;overflow:hidden;background:var(--slate)}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.label{position:absolute;left:20px;bottom:20px;background:var(--sign);font:600 12px Inter;letter-spacing:.08em;text-transform:uppercase;padding:7px 10px}
+section{padding:84px 24px}
+.wrap{max-width:1180px;margin:auto}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#6c757d;margin-bottom:10px}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.05;margin-bottom:34px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--ink)}
+.svc div{padding:24px 22px 26px 0;border-bottom:1px solid #cbbfa9}
+.svc div:nth-child(3n+2),.svc div:nth-child(3n){padding-left:22px;border-left:1px solid #cbbfa9}
+.svc h3{font-size:20px;margin-bottom:6px}
+.svc p{font-size:15px;color:#4d5359}
+.work{background:var(--slate);color:#fff}
+.work .eyebrow{color:var(--steel)}
+.grid{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:260px 260px;gap:10px}
+.grid figure{position:relative;overflow:hidden;background:#2a3138}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.grid figure:hover img{transform:scale(1.03)}
+.grid .big{grid-row:span 2}
+.grid figcaption{position:absolute;left:0;bottom:0;background:rgba(20,24,28,.86);font-size:12.5px;padding:6px 10px}
+.quotes{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{border:1px solid #b9ad97;padding:7px 12px;border-radius:30px;font-size:14px}
+.chips b{font-weight:600;margin-left:4px;color:#8a6d14}
+blockquote{font-family:"Space Grotesk";font-size:24px;line-height:1.25;padding:22px 0;border-bottom:1px solid #cbbfa9}
+blockquote:first-child{border-top:2px solid var(--ink)}
+blockquote cite{display:block;font:500 13px Inter;color:#6c757d;margin-top:8px;font-style:normal}
+.visit{background:var(--fog)}
+.vgrid{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:40px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td{padding:9px 0;border-bottom:1px solid #d3d6d8}td:last-child{text-align:right;font-weight:500}
+.contact a{display:block;font-family:"Space Grotesk";font-size:28px;font-weight:700;text-decoration:none;margin-bottom:6px}
+.contact p{color:#4b545c;margin-bottom:18px}
+iframe{width:100%;height:100%;min-height:300px;border:0;filter:grayscale(.35)}
+footer{background:var(--ink);color:#8f99a3;font-size:13.5px;padding:26px 24px;text-align:center}
+[data-r]{opacity:0;transition:opacity .4s ease,transform .45s cubic-bezier(.2,.7,.2,1)}
+[data-r=u]{transform:translateY(22px)}[data-r=l]{transform:translateX(-30px)}[data-r=r]{transform:translateX(30px)}[data-r=s]{transform:scale(.96)}
+[data-r].in{opacity:1;transform:none}
+.hero-img img{animation:pan 1.1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes pan{from{transform:scale(1.08);opacity:0}to{transform:none;opacity:1}}
+.tag i{animation:bar .7s .2s both}@keyframes bar{from{width:0}}
+@media (prefers-reduced-motion:reduce){[data-r]{opacity:1;transform:none;transition:none}.hero-img img,.tag i{animation:none}}
+@media (max-width:900px){
+.hero-in{grid-template-columns:1fr;min-height:0}.hero-img{height:340px;order:-1}.hero-txt{padding:40px 22px 46px}
+.svc{grid-template-columns:1fr 1fr}.svc div{padding-left:0!important;border-left:0!important;padding-right:16px}
+.grid{grid-template-columns:1fr 1fr;grid-template-rows:240px 170px 170px}.grid .big{grid-column:span 2;grid-row:auto}
+.quotes,.vgrid{grid-template-columns:1fr;gap:34px}
+}
+@media (max-width:760px){
+.links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--slate);flex-direction:column;gap:0;padding:6px 24px 16px}
+.links a{padding:12px 0;border-bottom:1px solid #333b43}
+body.open .links{display:flex}.tog{display:block}.nav .call{display:none}
+section{padding:60px 20px}.svc{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="preview">Concept preview: a free website design made for Faisal Heating and Air Conditioning. Not yet the official site.</div>
+<nav><div class="nav">
+<a class="brand" href="#top">Faisal<small>Heating &amp; Air</small></a>
+<div class="links"><a href="#services">Services</a><a href="#work">Recent work</a><a href="#reviews">Reviews</a><a href="#visit">Hours</a></div>
+<a class="call" href="tel:+19517774071">(951) 777-4071</a>
+<button class="tog" aria-label="Menu">Menu</button>
+</div></nav>
+
+<header class="hero" id="top"><div class="hero-in">
+<div class="hero-txt">
+<span class="tag"><i></i>Moreno Valley HVAC</span>
+<h1>Heating and air for Moreno Valley.</h1>
+<p>Repairs, new systems, mini-splits and rooftop units for homes and rentals across Moreno Valley.</p>
+<div class="btns"><a class="btn dark" href="tel:+19517774071">Call for service</a><a class="btn line" href="#work">See recent installs</a></div>
+<div class="rating"><b>5.0 ★</b> from 66 Google reviews</div>
+</div>
+<div class="hero-img"><img src="img/p1.jpg" alt="Two new AC condensers installed side by side"><span class="label">Recent install</span></div>
+</div></header>
+
+<section id="services"><div class="wrap">
+<div class="eyebrow" data-r="u">Services</div>
+<h2 data-r="u">What Faisal works on</h2>
+<div class="svc">
+<div data-r="u"><h3>AC repair</h3><p>Diagnosis and repair on central air, including emergency calls.</p></div>
+<div data-r="u"><h3>Heat repair</h3><p>Furnace and heating repair before the cold nights set in.</p></div>
+<div data-r="u"><h3>New systems</h3><p>Condensers, furnaces and air handlers, swapped and set level on new pads.</p></div>
+<div data-r="u"><h3>Ductless mini-splits</h3><p>Wall-mounted units for rooms the central system doesn't reach.</p></div>
+<div data-r="u"><h3>Rooftop package units</h3><p>Roof-mounted systems for homes and small buildings.</p></div>
+<div data-r="u"><h3>Thermostats</h3><p>Thermostat installs and swaps.</p></div>
+</div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+<div class="eyebrow" data-r="u">Recent work</div>
+<h2 data-r="u">From the job site</h2>
+<div class="grid">
+<figure class="big" data-r="l"><img src="img/p2.jpg" alt="Furnace, air handler and condenser"><figcaption>Furnace + air handler + condenser</figcaption></figure>
+<figure data-r="s"><img src="img/p3.jpg" alt="New condenser on a pad"><figcaption>Condenser swap</figcaption></figure>
+<figure data-r="r"><img src="img/p4.jpg" alt="Rooftop package unit"><figcaption>Rooftop unit</figcaption></figure>
+<figure data-r="s"><img src="img/p5.jpg" alt="Wall-mounted mini-split"><figcaption>Mini-split</figcaption></figure>
+<figure data-r="r"><img src="img/p7.jpg" alt="New condenser on stamped concrete"><figcaption>New condenser</figcaption></figure>
+</div>
+</div></section>
+
+<section id="reviews"><div class="wrap quotes">
+<div data-r="l">
+<div class="eyebrow">Reviews</div>
+<h2>5.0 stars across 66 Google reviews</h2>
+<p style="color:#4d5359;max-width:440px">What customers bring up most in their reviews:</p>
+<div class="chips"><span>Fair pricing<b>14</b></span><span>Knowledgeable staff<b>14</b></span><span>Heat repair<b>5</b></span><span>Thermostat installs<b>2</b></span></div>
+</div>
+<div data-r="r">
+<blockquote>“Gave us several affordable options and got the work done quickly.”<cite>Google review</cite></blockquote>
+<blockquote>“Very responsive and fast service, professional service at a fair price!”<cite>Google review</cite></blockquote>
+<blockquote>“Had a great experience with Faisal on my rental properties downstairs AC unit.”<cite>Google review</cite></blockquote>
+</div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap vgrid">
+<div data-r="u"><div class="eyebrow">Hours</div>
+<table><tr><td>Monday</td><td>8 AM – 7 PM</td></tr><tr><td>Tuesday</td><td>8 AM – 7 PM</td></tr><tr><td>Wednesday</td><td>8 AM – 7 PM</td></tr><tr><td>Thursday</td><td>8 AM – 7 PM</td></tr><tr><td>Friday</td><td>8 AM – 7 PM</td></tr><tr><td>Saturday</td><td>9 AM – 7 PM</td></tr><tr><td>Sunday</td><td>9 AM – 2 PM</td></tr></table></div>
+<div class="contact" data-r="u"><div class="eyebrow">Contact</div>
+<a href="tel:+19517774071">(951) 777-4071</a><p>Call to set up a visit.</p>
+<a href="mailto:h.v.a.c.faisal@gmail.com" style="font-size:17px">h.v.a.c.faisal@gmail.com</a><p>21729 Golden Oaks Dr<br>Moreno Valley, CA 92557</p>
+<a class="btn dark" style="font-size:15px;display:inline-block;color:#fff" href="tel:+19517774071">Call now</a></div>
+<div data-r="s"><iframe loading="lazy" src="https://www.google.com/maps?q=21729+Golden+Oaks+Dr,+Moreno+Valley,+CA+92557&output=embed" title="Map"></iframe></div>
+</div></section>
+<footer>Faisal Heating and Air Conditioning · Moreno Valley, CA · (951) 777-4071</footer>
+<script>
+const R=[...document.querySelectorAll('[data-r]')];
+const chk=()=>{const h=innerHeight;R.forEach(e=>{if(e.getBoundingClientRect().top<h*.94)e.classList.add('in')})};
+addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);addEventListener('load',chk);chk();
+document.querySelector('.tog').addEventListener('click',()=>document.body.classList.toggle('open'));
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('open')));
+</script>
+</body>
+</html>

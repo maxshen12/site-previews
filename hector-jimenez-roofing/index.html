@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hector Jimenez Roofing · Riverside, CA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--tile:#b0522b;--clay:#d98b5f;--felt:#1f1d1b;--plaster:#f3ece1;--sky:#dbe3e8;--mute:#6e6760}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:"Public Sans",system-ui,sans-serif;color:var(--felt);background:var(--plaster);line-height:1.6;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}
+.preview{background:var(--felt);color:#cfc6bb;font-size:12.5px;text-align:center;padding:7px 14px}
+h1,h2,h3,.brand{font-family:"Zilla Slab",Georgia,serif;font-weight:700}
+nav{position:sticky;top:0;z-index:20;background:var(--tile);color:#fff}
+.nav{max-width:1180px;margin:auto;display:flex;align-items:center;gap:26px;padding:13px 24px}
+.brand{font-size:22px;text-decoration:none;line-height:1.05}
+.brand small{display:block;font:600 11px "Public Sans";letter-spacing:.18em;text-transform:uppercase;opacity:.85}
+.links{display:flex;gap:24px;margin-left:auto;font-size:15px;font-weight:500}.links a{text-decoration:none}
+.call{background:var(--felt);color:#fff;text-decoration:none;padding:10px 16px;font-weight:600;font-size:15px;white-space:nowrap}
+.tog{display:none;margin-left:auto;background:var(--felt);border:0;color:#fff;padding:9px 13px;font:600 13px "Public Sans"}
+.hero{background:var(--sky);position:relative}
+.hero-in{max-width:1180px;margin:auto;display:grid;grid-template-columns:1fr 1.05fr;gap:52px;align-items:center;padding:60px 24px 80px;min-height:clamp(520px,calc(100vh - 150px),660px)}
+.kick{font-weight:600;font-size:14px;color:var(--tile);margin-bottom:16px;letter-spacing:.04em}
+h1{font-size:clamp(42px,5.4vw,70px);line-height:1;margin-bottom:20px}
+.hero p{font-size:18px;color:#454a4f;max-width:450px;margin-bottom:28px}
+.btn{display:inline-block;background:var(--tile);color:#fff;text-decoration:none;padding:14px 22px;font-weight:600}
+.btn.o{background:none;color:var(--felt);border:1.5px solid var(--felt);margin-left:8px}
+.card{background:#fff;padding:12px 12px 16px;box-shadow:0 20px 44px rgba(31,29,27,.16);transform:rotate(1.2deg)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card p{font:500 14px "Public Sans";color:var(--mute);margin:10px 4px 0}
+.pitch{position:absolute;left:0;right:0;bottom:-1px;height:46px;background:var(--plaster);clip-path:polygon(0 100%,50% 0,100% 100%)}
+section{padding:84px 24px}
+.wrap{max-width:1180px;margin:auto}
+.lab{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--tile);margin-bottom:10px}
+h2{font-size:clamp(32px,4vw,50px);line-height:1.02;margin-bottom:36px}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.svc figure{background:#fff}
+.svc img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.svc figcaption{padding:16px 18px 20px}
+.svc h3{font-size:22px;margin-bottom:4px}
+.svc p{font-size:14.5px;color:var(--mute)}
+.proc{background:var(--felt);color:var(--plaster)}
+.proc h2{color:#fff}.proc .lab{color:var(--clay)}
+.pg{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:12px}
+.pg figure{position:relative;overflow:hidden;background:#2b2826}
+.pg img{width:100%;height:100%;object-fit:cover;min-height:240px}
+.pg figcaption{position:absolute;left:0;bottom:0;background:var(--tile);color:#fff;font-size:13px;font-weight:600;padding:5px 10px}
+.quote{text-align:center}
+.quote blockquote{font-family:"Zilla Slab";font-weight:500;font-size:clamp(26px,3.4vw,42px);line-height:1.2;max-width:900px;margin:0 auto 16px}
+.quote cite{font-style:normal;color:var(--mute);font-size:15px}
+.stars{color:var(--tile);font-size:20px;letter-spacing:4px;margin-bottom:18px}
+.visit{background:#fff;border-top:1px solid #e6ddd0}
+.vg{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:44px}
+.row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #e6ddd0}
+.tel{font-family:"Zilla Slab";font-weight:700;font-size:36px;text-decoration:none;color:var(--tile);display:block;margin-bottom:8px}
+.visit p{color:var(--mute);margin-bottom:12px}
+iframe{width:100%;height:100%;min-height:290px;border:0}
+footer{background:var(--felt);color:#9c9389;text-align:center;font-size:13.5px;padding:24px}
+[data-r]{opacity:0;transition:opacity .4s ease,transform .45s cubic-bezier(.2,.7,.2,1)}
+[data-r=u]{transform:translateY(22px)}[data-r=l]{transform:translateX(-30px)}[data-r=r]{transform:translateX(30px)}[data-r=d]{transform:translateY(-22px)}
+[data-r].in{opacity:1;transform:none}
+.card{animation:set .8s .1s cubic-bezier(.2,.7,.2,1) both}@keyframes set{from{opacity:0;transform:rotate(6deg) translateY(30px)}}
+@media (prefers-reduced-motion:reduce){[data-r]{opacity:1;transform:none;transition:none}.card{animation:none}}
+@media (max-width:920px){.hero-in{grid-template-columns:1fr;min-height:0;padding-bottom:70px}.svc{grid-template-columns:1fr 1fr}.pg{grid-template-columns:1fr 1fr}.pg figure:first-child{grid-column:span 2}.vg{grid-template-columns:1fr;gap:30px}}
+@media (max-width:760px){
+.links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--tile);flex-direction:column;gap:0;padding:4px 24px 16px}.links a{padding:12px 0;border-bottom:1px solid #c46c47}
+body.open .links{display:flex}.tog{display:block}.nav .call{display:none}
+.hero-in{padding:40px 20px 64px}section{padding:60px 20px}.btn.o{margin:10px 0 0}.pg img{min-height:170px}
+}
+</style>
+</head>
+<body>
+<div class="preview">Concept preview: a free website design made for Hector Jimenez Roofing. Not yet the official site.</div>
+<nav><div class="nav">
+<a class="brand" href="#top">Hector Jimenez<small>Roofing</small></a>
+<div class="links"><a href="#services">Services</a><a href="#work">Work</a><a href="#reviews">Reviews</a><a href="#visit">Contact</a></div>
+<a class="call" href="tel:+19514989423">(951) 498-9423</a>
+<button class="tog" aria-label="Menu">Menu</button>
+</div></nav>
+
+<header class="hero" id="top"><div class="hero-in">
+<div>
+<div class="kick" data-r="d">Riverside roofing contractor</div>
+<h1 data-r="u">Tile, shingle and flat roofs, done by Hector and his crew.</h1>
+<p data-r="u">New roofs and roof repairs for homes across Riverside and the Inland Empire.</p>
+<div data-r="u"><a class="btn" href="tel:+19514989423">Call for an estimate</a><a class="btn o" href="#work">See the work</a></div>
+</div>
+<div class="card"><img src="img/p1.jpg" alt="Finished Spanish tile roof on a stucco home"><p>New tile roof, Inland Empire</p></div>
+</div><div class="pitch"></div></header>
+
+<section id="services"><div class="wrap">
+<div class="lab" data-r="u">Services</div>
+<h2 data-r="u">Roofs we install and repair</h2>
+<div class="svc">
+<figure data-r="u"><img src="img/p6.jpg" alt="Tile roof on a ranch home"><figcaption><h3>Tile roofs</h3><p>Spanish and clay-style tile, laid over new underlayment.</p></figcaption></figure>
+<figure data-r="u"><img src="img/p4.jpg" alt="Asphalt shingle roof"><figcaption><h3>Shingle roofs</h3><p>Asphalt shingle installs and replacement.</p></figcaption></figure>
+<figure data-r="u"><img src="img/p8.jpg" alt="Flat roof coating"><figcaption><h3>Flat roofs</h3><p>Flat and low-slope roofs sealed and rolled.</p></figcaption></figure>
+<figure data-r="u"><img src="img/p3.jpg" alt="Crew member cleaning a roof deck"><figcaption><h3>Repairs</h3><p>Roof and trim damage repaired.</p></figcaption></figure>
+</div>
+</div></section>
+
+<section class="proc" id="work"><div class="wrap">
+<div class="lab" data-r="u">Work</div>
+<h2 data-r="u">From tear-off to tile</h2>
+<div class="pg">
+<figure data-r="l"><img src="img/p2.jpg" alt="Tiles staged on new felt"><figcaption>Tiles staged</figcaption></figure>
+<figure data-r="u"><img src="img/p7.jpg" alt="Underlayment and metal flashing"><figcaption>Underlayment + flashing</figcaption></figure>
+<figure data-r="r"><img src="img/p5.jpg" alt="Roofing materials on the deck"><figcaption>Materials on site</figcaption></figure>
+</div>
+</div></section>
+
+<section class="quote" id="reviews"><div class="wrap">
+<div class="stars" data-r="u">★★★★★</div>
+<blockquote data-r="u">“Absolute excellence in quality, cost, timeliness, and professionalism. Hector and his crew repaired our roof and trim damage.”</blockquote>
+<cite data-r="u">Rick H., Google review</cite>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap vg">
+<div data-r="u"><div class="lab">Hours</div><div class="row"><span>Monday – Saturday</span><span>7 AM – 7 PM</span></div><div class="row"><span>Sunday</span><span>Closed</span></div></div>
+<div data-r="u"><div class="lab">Contact</div><a class="tel" href="tel:+19514989423">(951) 498-9423</a><p>4360 Tenth St<br>Riverside, CA 92501</p><a href="mailto:kajoma2019@gmail.com">kajoma2019@gmail.com</a></div>
+<div data-r="r"><iframe loading="lazy" src="https://www.google.com/maps?q=4360+Tenth+St,+Riverside,+CA+92501&output=embed" title="Map"></iframe></div>
+</div></section>
+<footer>Hector Jimenez Roofing · Riverside, CA</footer>
+<script>
+const R=[...document.querySelectorAll('[data-r]')];
+const chk=()=>{const h=innerHeight;R.forEach(e=>{if(e.getBoundingClientRect().top<h*.94)e.classList.add('in')})};
+addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);addEventListener('load',chk);chk();
+document.querySelector('.tog').addEventListener('click',()=>document.body.classList.toggle('open'));
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('open')));
+</script>
+</body>
+</html>

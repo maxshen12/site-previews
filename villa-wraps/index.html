@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Villa Detailing &amp; Wraps · Moreno Valley</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--black:#0b0b0c;--coal:#151517;--line:#2a2a2e;--white:#f4f3f0;--mute:#9a9893;--violet:#8a4dff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:Outfit,system-ui,sans-serif;color:var(--white);background:var(--black);line-height:1.6;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}
+.preview{background:var(--white);color:#333;font-size:12.5px;text-align:center;padding:7px 14px}
+.serif,h1,h2,.brand{font-family:Cinzel,Georgia,serif;font-weight:700;letter-spacing:.04em}
+nav{position:sticky;top:0;z-index:20;background:rgba(11,11,12,.94);border-bottom:1px solid var(--line)}
+.nav{max-width:1200px;margin:auto;display:flex;align-items:center;gap:28px;padding:15px 24px}
+.brand{font-size:24px;text-decoration:none;letter-spacing:.12em}
+.brand small{font:300 12px Outfit;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-left:8px}
+.links{display:flex;gap:28px;margin-left:auto;font-size:14px;letter-spacing:.08em;text-transform:uppercase}.links a{text-decoration:none;color:#cfcdc8}
+.call{border:1px solid var(--white);text-decoration:none;padding:9px 16px;font-size:14px;font-weight:500;white-space:nowrap}
+.tog{display:none;margin-left:auto;background:none;border:1px solid var(--white);color:#fff;padding:8px 12px;font:500 13px Outfit}
+.hero{display:grid;grid-template-columns:.9fr 1.1fr;min-height:clamp(520px,calc(100vh - 150px),680px);border-bottom:1px solid var(--line)}
+.hero-txt{padding:60px 48px 60px max(24px,calc((100vw - 1200px)/2 + 24px));display:flex;flex-direction:column;justify-content:center;background:var(--coal)}
+.mark{font-size:clamp(64px,9vw,120px);line-height:.9;letter-spacing:.14em}
+.script{font-family:Cinzel;font-weight:500;font-size:clamp(17px,1.8vw,22px);letter-spacing:.22em;color:var(--mute);margin:12px 0 30px;text-transform:uppercase}
+.hero p{font-size:17.5px;font-weight:300;color:#d4d2cd;max-width:420px;margin-bottom:30px}
+.btn{display:inline-block;background:var(--white);color:var(--black);text-decoration:none;padding:14px 24px;font-weight:600;letter-spacing:.04em}
+.btn.o{background:none;color:var(--white);border:1px solid #555;margin-left:8px}
+.hero-img{overflow:hidden;position:relative}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 70%}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:34px}
+.chips span{font-size:13px;border:1px solid var(--line);padding:6px 12px;color:#bdbab4}
+section{padding:90px 24px}
+.wrap{max-width:1200px;margin:auto}
+.lab{font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);margin-bottom:12px}
+h2{font-size:clamp(30px,3.6vw,46px);line-height:1.08;margin-bottom:40px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.svc div{padding:30px 24px 34px;border-bottom:1px solid var(--line)}.svc div:first-child{padding-left:0}.svc div:last-child{padding-right:0}
+.svc div+div{padding-left:28px;border-left:1px solid var(--line)}
+.svc h3{font:500 22px Outfit;margin-bottom:8px}
+.svc p{color:var(--mute);font-weight:300}
+.svc img{width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:20px}
+.gal{background:var(--coal)}
+.track{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.track figure{overflow:hidden;position:relative}
+.track img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .6s}
+.track figure:hover img{transform:scale(1.04)}
+.track figure.w{grid-column:span 2}
+.track figure.w img{aspect-ratio:2/1}
+.rv{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+blockquote{font-family:Cinzel;font-weight:500;font-size:clamp(21px,2.2vw,27px);line-height:1.35;padding-top:24px;border-top:1px solid var(--line)}
+blockquote cite{display:block;font:300 14px Outfit;color:var(--mute);margin-top:14px;font-style:normal;letter-spacing:.04em}
+.visit{border-top:1px solid var(--line)}
+.vg{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-weight:300}
+.tel{font-family:Cinzel;font-size:clamp(34px,4vw,48px);text-decoration:none;display:block;line-height:1.1;margin-bottom:10px}
+.visit p{color:var(--mute);font-weight:300;margin-bottom:24px}
+footer{text-align:center;font-size:13px;color:#77756f;padding:28px 20px;border-top:1px solid var(--line);letter-spacing:.06em}
+[data-r]{opacity:0;transition:opacity .45s ease,transform .45s cubic-bezier(.2,.7,.2,1)}
+[data-r=u]{transform:translateY(20px)}[data-r=l]{transform:translateX(-30px)}[data-r=r]{transform:translateX(30px)}[data-r=s]{transform:scale(.96)}
+[data-r].in{opacity:1;transform:none}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.22) 48%,transparent 62%);transform:translateX(-100%);animation:shine 1.2s .35s ease-out both}
+@keyframes shine{to{transform:translateX(100%)}}
+.mark{animation:in .7s both}@keyframes in{from{letter-spacing:.4em;opacity:0}}
+@media (prefers-reduced-motion:reduce){[data-r]{opacity:1;transform:none;transition:none}.hero-img::after,.mark{animation:none}.hero-img::after{display:none}}
+@media (max-width:920px){.hero{grid-template-columns:1fr;min-height:0}.hero-img{height:360px;order:-1}.hero-txt{padding:44px 22px}.svc{grid-template-columns:1fr}.svc div+div{padding-left:0;border-left:0}.track{grid-template-columns:1fr 1fr}.rv,.vg{grid-template-columns:1fr;gap:36px}}
+@media (max-width:760px){
+.links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--black);flex-direction:column;gap:0;padding:4px 24px 16px;border-bottom:1px solid var(--line)}.links a{padding:12px 0;border-bottom:1px solid var(--line)}
+body.open .links{display:flex}.tog{display:block}.nav .call{display:none}.brand small{display:none}
+section{padding:62px 20px}.btn.o{margin:10px 0 0}
+}
+</style>
+</head>
+<body>
+<div class="preview">Concept preview: a free website design made for Villa Wraps (Villa Detailing &amp; Wraps). Not yet the official site.</div>
+<nav><div class="nav">
+<a class="brand" href="#top">VILLA<small>Detailing &amp; Wraps</small></a>
+<div class="links"><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#visit">Book</a></div>
+<a class="call" href="tel:+19514788029">(951) 478-8029</a>
+<button class="tog" aria-label="Menu">Menu</button>
+</div></nav>
+
+<header class="hero" id="top">
+<div class="hero-txt">
+<div class="mark serif">VILLA</div>
+<div class="script">Detailing &amp; Wraps</div>
+<p data-r="u">Detailing inside and out, paint brought back to a mirror shine, and full color-change wraps. Moreno Valley.</p>
+<div data-r="u"><a class="btn" href="tel:+19514788029">Call to book</a><a class="btn o" href="#gallery">See the cars</a></div>
+<div class="chips" data-r="u"><span>4.4 ★ Google</span><span>Car shining</span><span>Detailing</span><span>Professional</span></div>
+</div>
+<div class="hero-img"><img src="img/p1.jpg" alt="Gray Mercedes sedan after detailing"></div>
+</header>
+
+<section id="services"><div class="wrap">
+<div class="lab" data-r="u">Services</div>
+<h2 data-r="u">Shine, protect, transform</h2>
+<div class="svc">
+<div data-r="u"><img src="img/p5.jpg" alt="Dodge Charger hood with deep gloss"><h3>Detailing</h3><p>Full interior and exterior details, done by hand.</p></div>
+<div data-r="u"><img src="img/p8.jpg" alt="Mirror-like reflection in black paint"><h3>Paint shine</h3><p>Paint brought back to a deep, mirror-like gloss.</p></div>
+<div data-r="u"><img src="img/p2.jpg" alt="Honda Civic in a purple wrap"><h3>Vinyl wraps</h3><p>Full color-change wraps and accents.</p></div>
+</div>
+</div></section>
+
+<section class="gal" id="gallery"><div class="wrap">
+<div class="lab" data-r="u">Gallery</div>
+<h2 data-r="u">Out of the shop</h2>
+<div class="track">
+<figure data-r="l"><img src="img/p7.jpg" alt="Green Mitsubishi pickup after detail"></figure>
+<figure data-r="s"><img src="img/p3.jpg" alt="White Lexus IS"></figure>
+<figure data-r="s"><img src="img/p4.jpg" alt="Black Honda Civic"></figure>
+<figure data-r="s"><img src="img/p6.jpg" alt="Silver Corolla under the Villa banner"></figure>
+</div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+<div class="lab" data-r="u">Reviews</div>
+<div class="rv">
+<blockquote data-r="l">“I definitely recommend Villa detailing and wrap. Francisco does an amazing job. He takes care of my car inside and out.”<cite>Elaina G., Google review</cite></blockquote>
+<blockquote data-r="r">“Definitely an honest businessman, he likes to give you his all in his detailing work. 10/10 will come back again.”<cite>Jeremiah S., Google review</cite></blockquote>
+</div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap vg">
+<div data-r="l"><div class="lab">Book</div><h2>By appointment</h2><a class="tel" href="tel:+19514788029">(951) 478-8029</a><p>Moreno Valley, CA. Call to set a time and get a quote for your car.</p><a class="btn" href="tel:+19514788029">Call now</a></div>
+<div data-r="r"><div class="lab">Hours</div>
+<div class="row"><span>Tuesday – Saturday</span><span>8:30 AM – 5 PM</span></div>
+<div class="row"><span>Sunday &amp; Monday</span><span>Closed</span></div></div>
+</div></section>
+<footer>VILLA DETAILING &amp; WRAPS · MORENO VALLEY, CA</footer>
+<script>
+const R=[...document.querySelectorAll('[data-r]')];
+const chk=()=>{const h=innerHeight;R.forEach(e=>{if(e.getBoundingClientRect().top<h*.94)e.classList.add('in')})};
+addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);addEventListener('load',chk);chk();
+document.querySelector('.tog').addEventListener('click',()=>document.body.classList.toggle('open'));
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('open')));
+</script>
+</body>
+</html>

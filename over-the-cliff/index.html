@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Over the Cliff Landscape · Yucaipa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--soil:#3a2f25;--dg:#d9c3a0;--sand:#f3ece0;--rock:#8c8780;--paver:#a4553a;--sage:#6f7d5c;--ink:#2a231c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:Karla,system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.6;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}
+.preview{background:var(--soil);color:#d8cbb7;font-size:12.5px;text-align:center;padding:7px 14px;border-bottom:1px solid #54463a}
+h1,h2,h3,.brand{font-family:"DM Serif Display",Georgia,serif;font-weight:400}
+nav{position:sticky;top:0;z-index:20;background:var(--soil);color:#f3ece0}
+.nav{max-width:1200px;margin:auto;display:flex;align-items:center;gap:28px;padding:14px 24px}
+.brand{font-size:22px;text-decoration:none}
+.links{display:flex;gap:26px;margin-left:auto;font-size:15px;font-weight:500}.links a{text-decoration:none;opacity:.85}
+.call{background:var(--paver);color:#fff;text-decoration:none;padding:10px 16px;font-weight:700;font-size:14.5px;white-space:nowrap}
+.tog{display:none;margin-left:auto;background:none;border:1px solid #7b6a59;color:#fff;padding:8px 12px;font:700 13px Karla}
+.hero{background:var(--dg)}
+.hero-top{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:end;padding:64px 24px 40px}
+h1{font-size:clamp(44px,6vw,80px);line-height:.98;color:var(--soil)}
+h1 em{color:var(--paver)}
+.hero-side p{font-size:18px;color:#4a3d30;margin-bottom:22px}
+.btn{display:inline-block;background:var(--soil);color:#fff;text-decoration:none;padding:14px 22px;font-weight:700}
+.btn.ghost{background:none;color:var(--soil);border:1.5px solid var(--soil);margin-left:8px}
+.ribbon{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:8px;padding:0 8px 8px;height:clamp(260px,38vw,420px)}
+.ribbon div{overflow:hidden}
+.ribbon img{width:100%;height:100%;object-fit:cover}
+section{padding:86px 24px}
+.wrap{max-width:1200px;margin:auto}
+.lab{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);margin-bottom:10px}
+h2{font-size:clamp(34px,4vw,52px);line-height:1.04;color:var(--soil);margin-bottom:36px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+.svc div{border-top:1.5px solid var(--soil);padding:20px 0 30px}
+.svc h3{font-size:25px;margin-bottom:6px}
+.svc p{color:#5a4c3e;font-size:15.5px}
+.work{background:#fff}
+.mason{display:grid;grid-template-columns:1.6fr 1fr 1fr;grid-template-rows:280px 280px;gap:12px}.mason .big{grid-row:span 2}
+.mason figure{position:relative;overflow:hidden}
+.mason img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.mason figure:hover img{transform:scale(1.03)}
+.mason figcaption{position:absolute;left:10px;bottom:10px;background:var(--sand);font-size:13px;font-weight:700;padding:5px 9px}
+.visit{background:var(--soil);color:var(--sand)}
+.visit h2{color:var(--sand)}.visit .lab{color:var(--dg)}
+.vg{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:44px}
+.row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #54463a}
+.tel{font-family:"DM Serif Display";font-size:36px;text-decoration:none;display:block;margin-bottom:8px;color:var(--dg)}
+.visit p{color:#cdbfa9;margin-bottom:16px}
+iframe{width:100%;height:100%;min-height:300px;border:0;filter:sepia(.25)}
+footer{background:#2a221a;color:#a8977f;text-align:center;font-size:13.5px;padding:24px}
+[data-r]{opacity:0;transition:opacity .42s ease,transform .45s cubic-bezier(.2,.7,.2,1)}
+[data-r=u]{transform:translateY(22px)}[data-r=l]{transform:translateX(-30px)}[data-r=r]{transform:translateX(30px)}
+[data-r].in{opacity:1;transform:none}
+.ribbon div{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}.ribbon div:nth-child(2){animation-delay:.1s}.ribbon div:nth-child(3){animation-delay:.2s}
+@keyframes rise{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
+h1{animation:fade .6s both}@keyframes fade{from{opacity:0;transform:translateY(14px)}}
+@media (prefers-reduced-motion:reduce){[data-r]{opacity:1;transform:none;transition:none}.ribbon div,h1{animation:none}}
+@media (max-width:900px){.hero-top{grid-template-columns:1fr;gap:20px;padding:44px 22px 30px}.svc{grid-template-columns:1fr 1fr}.mason{grid-template-columns:1fr 1fr;grid-template-rows:260px 180px 180px}.mason .big{grid-column:span 2;grid-row:auto}.vg{grid-template-columns:1fr;gap:34px}}
+@media (max-width:760px){
+.links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--soil);flex-direction:column;gap:0;padding:4px 24px 16px}.links a{padding:12px 0;border-bottom:1px solid #54463a}
+body.open .links{display:flex}.tog{display:block}.nav .call{display:none}
+.ribbon{grid-template-columns:1fr 1fr;height:auto}.ribbon div{height:200px}.ribbon div:nth-child(2){grid-column:span 2;order:-1;height:240px}
+section{padding:60px 20px}.svc{grid-template-columns:1fr}.btn.ghost{margin:10px 0 0}
+}
+</style>
+</head>
+<body>
+<div class="preview">Concept preview: a free website design made for Over the Cliff Landscape. Not yet the official site.</div>
+<nav><div class="nav">
+<a class="brand" href="#top">Over the Cliff Landscape</a>
+<div class="links"><a href="#services">Services</a><a href="#work">Our work</a><a href="#visit">Hours &amp; contact</a></div>
+<a class="call" href="tel:+19098214764">(909) 821-4764</a>
+<button class="tog" aria-label="Menu">Menu</button>
+</div></nav>
+
+<header class="hero" id="top">
+<div class="hero-top">
+<h1>River rock, pavers <em>&amp;</em> stone. Built in Yucaipa.</h1>
+<div class="hero-side" data-r="u"><p>Dry creek beds, paver walkways, flagstone and drought-tolerant yards across Yucaipa and the Inland Empire.</p>
+<a class="btn" href="tel:+19098214764">Call for an estimate</a><a class="btn ghost" href="#work">See the work</a></div>
+</div>
+<div class="ribbon">
+<div><img src="img/p2.jpg" alt="River rock border with flowering shrubs"></div>
+<div><img src="img/p1.jpg" alt="Paver walkway with circular inlay"></div>
+<div><img src="img/p6.jpg" alt="Paver path through decomposed granite"></div>
+</div>
+</header>
+
+<section id="services"><div class="wrap">
+<div class="lab" data-r="u">Services</div>
+<h2 data-r="u">Hardscape and drought-smart yards</h2>
+<div class="svc">
+<div data-r="u"><h3>Dry creek beds</h3><p>River rock channels that handle runoff and look natural in the yard.</p></div>
+<div data-r="u"><h3>Paver walkways</h3><p>Paver paths and patios, including circle inlays and borders.</p></div>
+<div data-r="u"><h3>Flagstone</h3><p>Flagstone patios and steps set by hand.</p></div>
+<div data-r="u"><h3>Decomposed granite</h3><p>DG paths and ground cover framed with brick and rock.</p></div>
+<div data-r="u"><h3>Drought-tolerant planting</h3><p>Low-water shrubs and plants worked into the rockscape.</p></div>
+<div data-r="u"><h3>Rock &amp; gravel delivery</h3><p>Material hauled in by trailer for the job.</p></div>
+</div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+<div class="lab" data-r="u">Our work</div>
+<h2 data-r="u">Recent yards</h2>
+<div class="mason">
+<figure class="big" data-r="l"><img src="img/p3.jpg" alt="Front yard rockscape"><figcaption>Front yard rockscape</figcaption></figure>
+<figure data-r="u"><img src="img/p4.jpg" alt="Dry creek bed in progress"><figcaption>Dry creek bed</figcaption></figure>
+<figure data-r="r"><img src="img/p5.jpg" alt="Backyard with boulders and DG"><figcaption>Backyard, boulders + DG</figcaption></figure>
+<figure data-r="u"><img src="img/p7.jpg" alt="Side yard paver path between rock borders"><figcaption>Side yard path</figcaption></figure>
+<figure data-r="r"><img src="img/p8.jpg" alt="Flagstone being set"><figcaption>Flagstone in progress</figcaption></figure>
+</div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+<div class="lab" data-r="u">Hours &amp; contact</div>
+<h2 data-r="u">Let's look at your yard</h2>
+<div class="vg">
+<div data-r="u"><div class="row"><span>Monday – Saturday</span><span>9 AM – 5 PM</span></div><div class="row"><span>Sunday</span><span>Closed</span></div></div>
+<div data-r="u"><a class="tel" href="tel:+19098214764">(909) 821-4764</a><p>12225 Custer St<br>Yucaipa, CA 92399</p><a href="mailto:aasongwriter@hotmail.com" style="color:#d9c3a0">aasongwriter@hotmail.com</a></div>
+<div data-r="r"><iframe loading="lazy" src="https://www.google.com/maps?q=12225+Custer+St,+Yucaipa,+CA+92399&output=embed" title="Map"></iframe></div>
+</div>
+</div></section>
+<footer>Over the Cliff Landscape · Yucaipa, CA</footer>
+<script>
+const R=[...document.querySelectorAll('[data-r]')];
+const chk=()=>{const h=innerHeight;R.forEach(e=>{if(e.getBoundingClientRect().top<h*.94)e.classList.add('in')})};
+addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);addEventListener('load',chk);chk();
+document.querySelector('.tog').addEventListener('click',()=>document.body.classList.toggle('open'));
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('open')));
+</script>
+</body>
+</html>

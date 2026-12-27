@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4JE Plumbing · Fontana, CA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#1544a0;--deep:#0c2a66;--red:#d3252d;--yellow:#ffd21f;--paper:#f5f6f8;--ink:#101828}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}
+.preview{background:#000;color:#cbd2de;font-size:12.5px;text-align:center;padding:7px 14px}
+h1,h2,h3,.brand{font-family:"Bricolage Grotesque",sans-serif;letter-spacing:-.02em}
+nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:3px solid var(--red)}
+.nav{max-width:1180px;margin:auto;display:flex;align-items:center;gap:26px;padding:12px 24px}
+.brand{font-weight:800;font-size:24px;text-decoration:none;color:var(--blue);display:flex;align-items:center;gap:10px}
+.brand b{background:var(--red);color:#fff;font-size:15px;padding:4px 8px;border-radius:3px}
+.links{display:flex;gap:24px;margin-left:auto;font-size:15px;font-weight:500}.links a{text-decoration:none}
+.call{background:var(--red);color:#fff;text-decoration:none;padding:10px 16px;border-radius:4px;font-weight:700;font-size:15px;white-space:nowrap}
+.tog{display:none;margin-left:auto;background:var(--blue);border:0;color:#fff;border-radius:4px;padding:9px 13px;font:600 13px Inter}
+.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.hero-in{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding:56px 24px;min-height:clamp(520px,calc(100vh - 150px),660px)}
+.pre{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;margin-bottom:22px}
+h1{font-size:clamp(42px,5.6vw,72px);font-weight:800;line-height:.98;margin-bottom:20px}
+.hero p{font-size:18px;color:#d5def0;max-width:470px;margin-bottom:28px}
+.btn{display:inline-block;padding:15px 24px;border-radius:4px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.r{background:var(--red);color:#fff}.btn.w{background:#fff;color:var(--blue);margin-left:8px}
+.lic{margin-top:26px;font-size:14px;color:#b9c7e4}.lic b{color:#fff}
+.frame{position:relative}
+.frame img{width:100%;height:clamp(360px,42vw,520px);object-fit:cover;border:8px solid #fff}
+.stamp{position:absolute;left:-26px;top:26px;width:118px;height:118px;border-radius:50%;background:var(--yellow);color:var(--red);display:grid;place-items:center;text-align:center;font:800 19px/1 "Bricolage Grotesque";transform:rotate(-12deg);box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.area{background:var(--deep);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font:600 15px "Bricolage Grotesque";letter-spacing:.04em}
+.area div{display:inline-block;animation:mq 26s linear infinite}
+.area span{margin:0 22px}.area i{color:var(--yellow);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:84px 24px}
+.wrap{max-width:1180px;margin:auto}
+.lab{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+h2{font-size:clamp(32px,4vw,50px);font-weight:800;line-height:1;margin-bottom:34px;color:var(--deep)}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.svc div{background:#fff;border-top:4px solid var(--blue);padding:22px 20px 24px}
+.svc div:nth-child(even){border-color:var(--red)}
+.svc h3{font-size:20px;line-height:1.15;margin-bottom:6px;color:var(--deep)}
+.svc p{font-size:14.5px;color:#4a5568}
+.work{background:#fff}
+.wg{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:10px}
+.wg figure{overflow:hidden;position:relative;background:#dde3ec}
+.wg img{width:100%;height:100%;object-fit:cover}
+.wg .t{grid-row:span 2}
+.wg figcaption{position:absolute;left:0;bottom:0;background:var(--blue);color:#fff;font-size:12.5px;font-weight:600;padding:5px 9px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.flyer img{width:100%;border:1px solid #dfe3ea;box-shadow:0 14px 34px rgba(16,24,40,.12);transform:rotate(-1.5deg)}
+.q{border-left:4px solid var(--yellow);padding:6px 0 6px 20px;margin-bottom:24px}
+.q p{font:600 22px/1.3 "Bricolage Grotesque";color:var(--deep)}
+.q cite{font-style:normal;font-size:14px;color:#667085}
+.visit{background:var(--deep);color:#fff}
+.visit h2{color:#fff}.visit .lab{color:var(--yellow)}
+.vg{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:44px}
+.row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #26437f}
+.tel{font:800 36px "Bricolage Grotesque";text-decoration:none;display:block;color:var(--yellow);margin-bottom:8px}
+.visit p{color:#b9c7e4;margin-bottom:14px}
+iframe{width:100%;height:100%;min-height:300px;border:0}
+footer{background:#081d47;color:#8ea3cc;text-align:center;font-size:13.5px;padding:24px}
+[data-r]{opacity:0;transition:opacity .35s ease,transform .4s cubic-bezier(.2,.7,.2,1)}
+[data-r=u]{transform:translateY(22px)}[data-r=l]{transform:translateX(-34px)}[data-r=r]{transform:translateX(34px)}[data-r=s]{transform:scale(.94)}
+[data-r].in{opacity:1;transform:none}
+.stamp{animation:pop .5s .5s cubic-bezier(.3,1.6,.5,1) both}@keyframes pop{from{transform:rotate(-12deg) scale(0)}}
+.frame img{animation:wipe .7s .1s cubic-bezier(.7,0,.3,1) both}@keyframes wipe{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+@media (prefers-reduced-motion:reduce){[data-r]{opacity:1;transform:none;transition:none}.stamp,.frame img,.area div{animation:none}}
+@media (max-width:920px){.hero-in{grid-template-columns:1fr;min-height:0}.stamp{left:auto;right:-6px;top:-20px;width:100px;height:100px;font-size:16px}.svc{grid-template-columns:1fr 1fr}.wg{grid-template-columns:1fr 1fr}.split,.vg{grid-template-columns:1fr;gap:36px}}
+@media (max-width:760px){
+.links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:4px 24px 16px;border-bottom:3px solid var(--red)}.links a{padding:12px 0;border-bottom:1px solid #eef0f4}
+body.open .links{display:flex}.tog{display:block}.nav .call{display:none}
+.hero-in{padding:40px 20px 44px}section{padding:60px 20px}.btn.w{margin:10px 0 0}.wg{grid-auto-rows:180px}
+}
+</style>
+</head>
+<body>
+<div class="preview">Concept preview: a free website design made for 4JE Plumbing. Not yet the official site.</div>
+<nav><div class="nav">
+<a class="brand" href="#top"><b>4JE</b>Plumbing</a>
+<div class="links"><a href="#services">Services</a><a href="#work">Work</a><a href="#reviews">Reviews</a><a href="#visit">Hours</a></div>
+<a class="call" href="tel:+19096389446">(909) 638-9446</a>
+<button class="tog" aria-label="Menu">Menu</button>
+</div></nav>
+
+<header class="hero" id="top"><div class="hero-in">
+<div>
+<span class="pre" data-r="u">Fontana, CA · Residential &amp; commercial</span>
+<h1 data-r="u">Reliable. Professional. Affordable.</h1>
+<p data-r="u">Drains, leaks, water heaters, pipes and sewer lines, for homes and businesses across the Inland Empire.</p>
+<div data-r="u"><a class="btn r" href="tel:+19096389446">Call (909) 638-9446</a><a class="btn w" href="#services">Services</a></div>
+<div class="lic" data-r="u">California State License <b>#1025084</b> · C-36 Plumbing</div>
+</div>
+<div class="frame"><img src="img/p1.jpg" alt="4JE plumber working on copper water lines"><div class="stamp">FREE<br>ESTIMATES</div></div>
+</div></header>
+<div class="area" aria-label="Service area"><div>
+<span>Fontana</span><i>●</i><span>Riverside</span><i>●</i><span>Corona</span><i>●</i><span>Redlands</span><i>●</i><span>San Bernardino</span><i>●</i><span>Rancho Cucamonga</span><i>●</i><span>Ontario</span><i>●</i>
+<span>Fontana</span><i>●</i><span>Riverside</span><i>●</i><span>Corona</span><i>●</i><span>Redlands</span><i>●</i><span>San Bernardino</span><i>●</i><span>Rancho Cucamonga</span><i>●</i><span>Ontario</span><i>●</i>
+</div></div>
+
+<section id="services"><div class="wrap">
+<div class="lab" data-r="u">Services</div>
+<h2 data-r="u">What 4JE handles</h2>
+<div class="svc">
+<div data-r="u"><h3>Drain cleaning</h3><p>Clogged sinks, tubs and main lines cleared.</p></div>
+<div data-r="u"><h3>Leak detection &amp; repair</h3><p>Finding the leak and fixing it.</p></div>
+<div data-r="u"><h3>Water heaters</h3><p>Installation and repair.</p></div>
+<div data-r="u"><h3>Pipe repair &amp; replacement</h3><p>Copper and PVC, above and below ground.</p></div>
+<div data-r="u"><h3>Faucets &amp; fixtures</h3><p>Installs and swaps, including drinking fountains.</p></div>
+<div data-r="u"><h3>Toilets</h3><p>Repair and replacement.</p></div>
+<div data-r="u"><h3>Sewer lines</h3><p>Sewer line service and repair.</p></div>
+<div data-r="u"><h3>Commercial work</h3><p>Plumbing for businesses as well as homes.</p></div>
+</div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+<div class="lab" data-r="u">Work</div>
+<h2 data-r="u">On the job</h2>
+<div class="wg">
+<figure class="t" data-r="l"><img src="img/p2.jpg" alt="New Rheem water heater"><figcaption>Water heater install</figcaption></figure>
+<figure data-r="s"><img src="img/p4.jpg" alt="Underground PVC drain lines"><figcaption>Underground drain lines</figcaption></figure>
+<figure data-r="s"><img src="img/p5.jpg" alt="Trench for new line"><figcaption>Trenching for a new line</figcaption></figure>
+<figure class="t" data-r="r"><img src="img/p3.jpg" alt="Plumber working in a utility room"><figcaption>Utility room work</figcaption></figure>
+<figure data-r="s"><img src="img/p6.jpg" alt="Drinking fountain install"><figcaption>Fountain install</figcaption></figure>
+<figure data-r="s"><img src="img/p7.jpg" alt="Pre-built drain fitting assembly"><figcaption>Drain assembly</figcaption></figure>
+</div>
+</div></section>
+
+<section id="reviews"><div class="wrap split">
+<div class="flyer" data-r="l"><img src="img/p8.jpg" alt="4JE Plumbing flyer"></div>
+<div data-r="r">
+<div class="lab">Reviews</div>
+<h2>4.7 ★ on Google</h2>
+<div class="q"><p>“Excellent work, knows the issues, and did it on time.”</p><cite>Deebar Y., Google review</cite></div>
+<div class="q"><p>“Great. Excellent service on the field. Very professional.”</p><cite>Maria E., Google review</cite></div>
+</div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+<div class="lab" data-r="u">Hours &amp; contact</div>
+<h2 data-r="u">Call for a free estimate</h2>
+<div class="vg">
+<div data-r="u"><div class="row"><span>Monday – Friday</span><span>7 AM – 4 PM</span></div><div class="row"><span>Saturday</span><span>8 AM – 2 PM</span></div><div class="row"><span>Sunday</span><span>Closed</span></div></div>
+<div data-r="u"><a class="tel" href="tel:+19096389446">(909) 638-9446</a><p>9044 Pepper Ave<br>Fontana, CA 92335</p><a href="mailto:4jeplumbing@gmail.com" style="color:#fff">4jeplumbing@gmail.com</a></div>
+<div data-r="s"><iframe loading="lazy" src="https://www.google.com/maps?q=9044+Pepper+Ave,+Fontana,+CA+92335&output=embed" title="Map"></iframe></div>
+</div>
+</div></section>
+<footer>4JE Plumbing · Fontana, CA · CA License #1025084</footer>
+<script>
+const R=[...document.querySelectorAll('[data-r]')];
+const chk=()=>{const h=innerHeight;R.forEach(e=>{if(e.getBoundingClientRect().top<h*.94)e.classList.add('in')})};
+addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);addEventListener('load',chk);chk();
+document.querySelector('.tog').addEventListener('click',()=>document.body.classList.toggle('open'));
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('open')));
+</script>
+</body>
+</html>
