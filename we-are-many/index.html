@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>We Are Many Tattoo · Moreno Valley</title>
+<meta name="description" content="We Are Many Tattoo on Day St, Moreno Valley. Tattoos, lettering and piercing. Walk-ins welcome, open 7 days.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--ink:#f1efea;--mut:#9b978f;--acc:#d01f2f;--acc-ink:#fff;--line:#262626;--fd:"Instrument Serif",serif;--fb:"Inter Tight",sans-serif;--nav-bg:rgba(10,10,10,.94);--nav-ink:#f1efea;--nav-line:#262626;--pv-bg:#f1efea;--pv-ink:#111;--map-f:grayscale(1) invert(.92) contrast(.9)}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip;-webkit-text-size-adjust:100%}
+body{font-family:var(--fb);color:var(--ink);background:var(--bg);line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+::selection{background:var(--acc);color:var(--acc-ink)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+a{text-underline-offset:.18em}
+.preview{background:var(--pv-bg,#f3f1ec);color:var(--pv-ink,#3a3a3a);font:500 12.5px/1.4 var(--fb);text-align:center;padding:7px 14px}
+nav{position:sticky;top:0;z-index:30;background:var(--nav-bg);color:var(--nav-ink);border-bottom:1px solid var(--nav-line,transparent)}
+.nav{max-width:1200px;margin:auto;display:flex;align-items:center;gap:26px;padding:14px 24px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;line-height:1}
+.links{display:flex;gap:26px;margin-left:auto;font-size:14.5px;font-weight:500}
+.links a{text-decoration:none;opacity:.86;transition:opacity .2s ease}
+.call{text-decoration:none;white-space:nowrap;font-weight:600;font-size:14.5px;padding:10px 16px;border-radius:var(--btn-r,0);background:var(--acc);color:var(--acc-ink);transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.call:active,.btn:active{transform:scale(.97)}
+.tog{display:none;margin-left:auto;background:none;border:1px solid currentColor;color:inherit;padding:8px 13px;font:600 13px var(--fb);border-radius:var(--btn-r,0)}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:var(--btn-r,0);background:var(--acc);color:var(--acc-ink);transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+@media (hover:hover) and (pointer:fine){.links a:hover{opacity:1}.btn:hover,.call:hover{filter:brightness(1.06)}}
+.wrap{max-width:1200px;margin:auto}
+section{padding:96px 24px}
+h1,h2,h3{text-wrap:balance}
+h2{font-family:var(--fd);font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.02em;margin-bottom:34px}
+.visit{background:var(--v-bg,var(--bg));color:var(--v-ink,var(--ink))}
+.vg{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
+.hrs{margin:6px 0 28px;max-width:440px}
+.hrs div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.hrs div.today{font-weight:700}
+.tel{font-family:var(--fd);font-size:clamp(32px,3.6vw,46px);line-height:1.1;text-decoration:none;display:block;margin:4px 0 8px;letter-spacing:-.01em}
+.addr{color:var(--mut);margin-bottom:26px;max-width:42ch}
+.map{width:100%;aspect-ratio:4/3;border:0;border-radius:var(--img-r,0);filter:var(--map-f,none)}
+footer{padding:30px 24px;text-align:center;font-size:13px;color:var(--mut);border-top:1px solid var(--line);background:var(--f-bg,var(--bg))}
+[data-r]{opacity:0;transition:opacity .42s cubic-bezier(.23,1,.32,1),transform .45s cubic-bezier(.23,1,.32,1);transition-delay:var(--d,0ms)}
+[data-r=u]{transform:translateY(18px)}[data-r=l]{transform:translateX(-26px)}[data-r=r]{transform:translateX(26px)}[data-r=s]{transform:scale(.96)}
+[data-r].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){[data-r]{transform:none!important;transition:opacity .3s ease}*{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+@media (max-width:860px){
+ .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--nav-bg);padding:6px 24px 16px;border-bottom:1px solid var(--line)}
+ .links a{padding:12px 0;border-bottom:1px solid var(--line)}
+ nav.open .links{display:flex}
+ .tog{display:block}.call{padding:9px 12px;font-size:13.5px}
+ .nav{gap:12px;position:relative}
+ section{padding:72px 20px}
+ .vg{grid-template-columns:1fr;gap:36px}
+}
+@media (max-width:860px){.call{margin-left:auto}.tog{margin-left:0}}
+@media (max-width:520px){.call .cn{display:none}.call,.tog{flex-shrink:0;white-space:nowrap}}
+
+
+.wm-mark{font:400 26px/1 "Instrument Serif";letter-spacing:-.01em}.wm-mark i{color:var(--acc)}
+h2{font-weight:400;font-size:clamp(40px,5vw,68px);letter-spacing:-.025em}
+h2 i{color:var(--acc)}
+.hero{position:relative;min-height:clamp(540px,calc(100vh - 140px),720px);display:grid;grid-template-columns:1fr 1fr}
+.hero .t{padding:60px 48px 60px max(24px,calc((100vw - 1200px)/2 + 24px));display:flex;flex-direction:column;justify-content:center;background:#0a0a0a;position:relative;z-index:2}
+.hero h1{font:400 clamp(64px,8.6vw,132px)/.86 "Instrument Serif";letter-spacing:-.035em}
+.hero h1 i{display:block;color:var(--acc);padding-left:.5em}
+.hero p{color:#c9c5bd;font-size:18px;max-width:38ch;margin:28px 0 32px}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap}
+.hero .wall{position:relative;overflow:hidden}
+.hero .wall img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1);transform:scale(1.08);animation:drift 1.2s cubic-bezier(.23,1,.32,1) forwards}
+@keyframes drift{to{transform:none}}
+.hero .wall figcaption{position:absolute;right:16px;bottom:14px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#ddd;background:rgba(0,0,0,.6);padding:6px 10px}
+.facts{display:flex;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts div{flex:1 1 220px;padding:20px 24px;font-size:15px;color:#c9c5bd}.facts div+div{border-left:1px solid var(--line)}
+.facts b{color:var(--ink);display:block;font-size:16px}
+.work .g{columns:3 280px;column-gap:14px}
+.work figure{break-inside:avoid;margin-bottom:14px;overflow:hidden;position:relative}
+.work img{width:100%;transition:transform .5s cubic-bezier(.23,1,.32,1)}
+.work figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.75));font-size:13px;letter-spacing:.06em;opacity:0;transition:opacity .25s ease}
+@media (hover:hover) and (pointer:fine){.work figure:hover img{transform:scale(1.03)}.work figure:hover figcaption{opacity:1}}
+@media (hover:none){.work figcaption{opacity:1}}
+.artists{background:#f1efea;color:#111}
+.artists h2{color:#111}
+.artists .g{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #111}
+.artists .a{padding:26px 26px 30px 0;border-bottom:1px solid #cfcbc2}
+.artists .a:nth-child(3n+2),.artists .a:nth-child(3n){padding-left:26px;border-left:1px solid #cfcbc2}
+.artists h3{font:400 34px/1 "Instrument Serif";margin-bottom:8px}
+.artists p{color:#55524c;font-size:15.5px}
+.artists .note{margin-top:24px;color:#55524c}
+@media (max-width:860px){.hero{grid-template-columns:1fr}.hero .t{padding:44px 20px 48px}.hero .wall{height:280px;order:-1}.facts div+div{border-left:0;border-top:1px solid var(--line)}.artists .g{grid-template-columns:1fr}.artists .a,.artists .a:nth-child(3n+2),.artists .a:nth-child(3n){padding:22px 0;border-left:0}}
+
+</style>
+<style id="x-mod">:root{--xb:#0a0a0a;--xs:#141414;--xs2:#141414;--xi:#f1efea;--xm:#9b978f;--xa:#d01f2f;--xai:#fff;--xac:#d01f2f;--xd:#f1efea;--xdi:#111;--xdm:#55524c;--xl:#262626;--xfd:"Instrument Serif",serif;--xfb:"Inter Tight",sans-serif;--xr:0px;--xin:#111}
+html,body{overflow-x:clip}
+.x-sec{padding:92px 24px}
+.x-w{max-width:1180px;margin:auto}
+.x-eye{font:600 12.5px/1.3 var(--xfb);letter-spacing:.14em;text-transform:uppercase;color:var(--xm);margin-bottom:12px}
+.x-h{font-family:var(--xfd);font-size:clamp(30px,3.7vw,48px);line-height:1.06;margin:0 0 22px;letter-spacing:-.01em;color:inherit}
+.x-about{background:var(--xb);color:var(--xi)}
+.x-ab{display:grid;grid-template-columns:1fr 1.05fr;gap:72px;align-items:center}
+.x-ab-img{position:relative;padding-bottom:78px}
+.x-ab-img img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--xr)}
+.x-cc{position:absolute;left:32px;right:32px;bottom:0;background:var(--xs);color:var(--xi);padding:26px 28px 24px;text-align:center;box-shadow:0 22px 48px rgba(0,0,0,.18);border-radius:var(--xr);border:1px solid var(--xl)}
+.x-cc span{display:block;font:500 13px var(--xfb);letter-spacing:.1em;text-transform:uppercase;color:var(--xm)}
+.x-cc b{display:block;font:500 21px/1.25 var(--xfd);margin:6px 0 8px}
+.x-cc a{font:700 clamp(26px,2.6vw,34px)/1.1 var(--xfd);color:var(--xac);text-decoration:none;letter-spacing:-.01em}
+.x-ab-txt p{font:400 17px/1.75 var(--xfb);color:var(--xm);margin:0 0 16px}
+.x-ab-txt p.x-strong{color:var(--xi);font-weight:600}
+.x-rev{background:var(--xs2);color:var(--xi);overflow:hidden}
+.x-rv{display:grid;grid-template-columns:290px 1fr;gap:56px;align-items:center}
+.x-score{display:flex;align-items:center;gap:14px;margin:4px 0 6px}
+.x-score b{font:700 66px/1 var(--xfd)}
+.x-stars{color:#f2b01e;font-size:19px;letter-spacing:3px;line-height:1}
+.x-score small{display:block;font:500 14px var(--xfb);color:var(--xm);margin-top:6px;letter-spacing:0}
+.x-arrows{display:flex;gap:10px;margin-top:28px}
+.x-arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--xi);background:transparent;color:var(--xi);font-size:18px;cursor:pointer;transition:background .2s,color .2s}
+.x-arrows button:hover{background:var(--xi);color:var(--xs2)}
+.x-view{--n:3;overflow:hidden;padding:26px 2px 8px;margin:-26px -2px -8px}
+.x-track{display:flex;gap:20px;transition:transform .8s cubic-bezier(.65,0,.25,1)}
+.x-card{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:38px 26px 24px;position:relative;display:flex;flex-direction:column;min-height:300px}
+.x-av{position:absolute;top:-22px;left:50%;transform:translateX(-50%);width:44px;height:44px;border-radius:50%;background:var(--xa);color:var(--xai);display:grid;place-items:center;font:700 18px var(--xfb);font-style:normal;border:3px solid var(--xs2)}
+.x-card h3{font:600 20px/1.25 var(--xfd);text-align:center;margin:6px 0 8px;color:var(--xi)}
+.x-card .x-st{text-align:center;color:#f2b01e;font-size:13px;letter-spacing:2px}
+.x-card time{display:block;text-align:center;font:400 13px var(--xfb);color:var(--xm);margin:2px 0 14px}
+.x-card p{font:400 15px/1.65 var(--xfb);color:var(--xm);flex:1;margin:0}
+.x-card strong{display:block;text-align:right;margin-top:18px;font:600 15px var(--xfb);color:var(--xi)}
+.x-ph{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));margin:0;position:relative;border-radius:var(--xr);overflow:hidden;background:var(--xd);aspect-ratio:4/5}
+.x-ph img{width:100%;height:100%;object-fit:cover}
+.x-ph figcaption{position:absolute;left:12px;bottom:12px;background:var(--xd);color:var(--xdi);font:500 12.5px var(--xfb);padding:6px 10px;border-radius:calc(var(--xr)/2)}
+.x-why{background:var(--xd);color:var(--xdi)}
+.x-wy{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+.x-why .x-eye{color:var(--xdm)}
+.x-wy-txt>p{font:400 16.5px/1.75 var(--xfb);color:var(--xdm);margin:0 0 22px;max-width:520px}
+.x-list{list-style:none;margin:0;padding:0;max-width:520px}
+.x-list li{padding:12px 0 12px 30px;position:relative;border-top:1px solid rgba(255,255,255,.14);font:500 15.5px var(--xfb)}
+.x-list li:before{content:"";position:absolute;left:2px;top:17px;width:11px;height:11px;background:var(--xa);transform:rotate(45deg)}
+.x-wcs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.x-wc{background:var(--xs);color:var(--xi);padding:32px 24px 28px;text-align:center;border-radius:var(--xr);border:1px solid var(--xl)}
+.x-wc svg{width:42px;height:42px;stroke:var(--xac);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;display:block;margin:0 auto 16px}
+.x-wc h3{font:600 20px/1.2 var(--xfd);margin:0 0 8px;color:var(--xi)}
+.x-wc p{font:400 14.5px/1.55 var(--xfb);color:var(--xm);margin:0}
+.x-form{background:var(--xb);color:var(--xi)}
+.x-fm{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.x-fm-side>p{font:400 16.5px/1.75 var(--xfb);color:var(--xm);margin:0 0 26px}
+.x-big{display:inline-block;font:700 30px/1.1 var(--xfd);text-decoration:none;color:var(--xi);margin-bottom:6px}
+.x-fm-side small{display:block;font:500 14px var(--xfb);color:var(--xm)}
+.x-f{background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;box-shadow:0 20px 50px rgba(0,0,0,.06)}
+.x-f label{display:flex;flex-direction:column;gap:7px;font:600 13.5px var(--xfb);color:var(--xi)}
+.x-f .x-full{grid-column:1/-1}
+.x-f input,.x-f select,.x-f textarea{font:400 15px var(--xfb);padding:13px 14px;border:1px solid var(--xl);border-radius:calc(var(--xr)/1.5);background:var(--xin);color:var(--xi);width:100%;box-sizing:border-box}
+.x-f input:focus,.x-f select:focus,.x-f textarea:focus{outline:2px solid var(--xac);outline-offset:1px}
+.x-f textarea{min-height:112px;resize:vertical}
+.x-f button{grid-column:1/-1;justify-self:start;background:var(--xa);color:var(--xai);border:0;padding:16px 28px;font:600 15.5px var(--xfb);border-radius:var(--xr);cursor:pointer;letter-spacing:.02em}
+.x-note{grid-column:1/-1;font:400 14px/1.5 var(--xfb);background:var(--xs2);color:var(--xi);padding:12px 14px;border-left:3px solid var(--xa);margin:0}
+.x-note[hidden]{display:none}
+@media (max-width:1100px){.x-view{--n:2}}
+.x-view.n1{--n:1}.x-view.n2{--n:2}.x-view.n1 .x-card{max-width:760px}.x-view.n1 .x-card p{font-size:17px}
+@media (max-width:900px){.x-ab,.x-rv,.x-wy,.x-fm{grid-template-columns:1fr;gap:40px}.x-ab-img{max-width:620px}}
+@media (max-width:640px){.x-sec{padding:66px 20px}.x-view,.x-view.n2{--n:1}.x-f{grid-template-columns:1fr;padding:22px}.x-wcs{grid-template-columns:1fr}.x-wc{padding:24px 20px;display:grid;grid-template-columns:42px 1fr;gap:4px 16px;text-align:left;align-items:start}.x-wc svg{margin:2px 0 0;grid-row:span 2;width:36px;height:36px}.x-cc{left:14px;right:14px;padding:20px 16px}.x-ab-img{padding-bottom:84px}.x-score b{font-size:54px}}
+.x-h{font-weight:400;letter-spacing:-.02em}.x-wy-txt .x-h{color:#111}.x-wc h3{color:#f1efea}</style>
+</head>
+<body id="top">
+<div class="preview">Concept preview: a free website design made for We Are Many Tattoo. Not yet the official site.</div>
+<nav><div class="nav"><a class="brand" href="#top" aria-label="We Are Many Tattoo home"><span class="wm-mark">We Are <i>Many</i></span></a>
+<div class="links"><a href="#work">Work</a><a href="#artists">Artists</a><a href="#reviews">Reviews</a><a href="#visit">Hours</a><a href="#contact">Book</a></div><a class="call" href="tel:+19513768274">Call<span class="cn"> (951) 376-8274</span></a><button class="tog" aria-expanded="false" aria-label="Open menu">Menu</button></div></nav>
+<header class="hero">
+ <div class="t"><h1 data-r="u">We Are <i>Many</i></h1>
+  <p data-r="u" style="--d:100ms">Tattoos, lettering and piercing on Day St. Walk in or bring your idea, and work it out with the artist before the first line.</p>
+  <div class="cta" data-r="u" style="--d:160ms"><a class="btn" href="#contact">Book a consult</a><a class="btn o" href="tel:+19513768274">(951) 376-8274</a></div></div>
+ <figure class="wall"><img src="img/p1.jpg" alt="Black and white calligraphy mural inside the shop"><figcaption>The shop wall</figcaption></figure>
+</header>
+<div class="facts"><div data-r="u"><b>Walk-ins welcome</b>Greeted at the door, no appointment needed.</div><div data-r="u" style="--d:60ms"><b>Open 7 days</b>11 AM to 9 PM, Sundays to 7.</div><div data-r="u" style="--d:120ms"><b>4.5 on Google</b>From 150 reviews.</div></div>
+<section class="work" id="work"><div class="wrap"><h2 data-r="u">The <i>work</i></h2>
+ <div class="g">
+  <figure data-r="u"><img src="img/p5.jpg" alt="Black and grey Jesus portrait sleeve" loading="lazy"><figcaption>Black &amp; grey portrait</figcaption></figure>
+  <figure data-r="u"><img src="img/p2.jpg" alt="Color rose tattoo with a name banner" loading="lazy"><figcaption>Roses &amp; lettering</figcaption></figure>
+  <figure data-r="u"><img src="img/p3.jpg" alt="Black and grey Virgin Mary forearm piece" loading="lazy"><figcaption>Fine black &amp; grey</figcaption></figure>
+  <figure data-r="u"><img src="img/p6.jpg" alt="Lion forearm tattoo" loading="lazy"><figcaption>Realism</figcaption></figure>
+  <figure data-r="u"><img src="img/p4.jpg" alt="Friday the 13th flash sheet" loading="lazy"><figcaption>Friday the 13th flash</figcaption></figure>
+  <figure data-r="u"><img src="img/p7.jpg" alt="Leg sleeve in progress in front of the mural" loading="lazy"><figcaption>Sleeves</figcaption></figure>
+ </div></div></section>
+<section class="artists" id="artists"><div class="wrap"><h2 data-r="u">Artists</h2>
+ <div class="g">
+  <div class="a" data-r="u"><h3>Cesar</h3><p>"Great at what he does. I'll go back again and again."</p></div>
+  <div class="a" data-r="u" style="--d:60ms"><h3>Paola</h3><p>Flower sleeves and clean, detailed additions.</p></div>
+  <div class="a" data-r="u" style="--d:120ms"><h3>Shane</h3><p>Light-handed, creative, takes pride in the work.</p></div>
+  <div class="a" data-r="u"><h3>@death.letras</h3><p>Lettering, and fixing up older pieces.</p></div>
+  <div class="a" data-r="u" style="--d:60ms"><h3>@_piercinks</h3><p>Piercing, conch included.</p></div>
+  <div class="a" data-r="u" style="--d:120ms"><h3>First tattoo?</h3><p>They walk you through it and check in as they go.</p></div>
+ </div></div></section>
+
+<!--x:start-->
+<section class="x-sec x-about" id="about"><div class="x-w x-ab">
+<div class="x-ab-img" data-r="l"><img src="img/p7.jpg" alt="Leg sleeve in progress in front of the calligraphy mural" loading="lazy"><div class="x-cc"><span>Moreno Valley tattoo shop</span><b>Call for more information today</b><a href="tel:+19513768274">(951) 376-8274</a></div></div>
+<div class="x-ab-txt" data-r="r"><div class="x-eye">Serving Moreno Valley and nearby</div><h2 class="x-h">Cool, calm and collected.</h2><p>We Are Many is a tattoo and piercing shop on Day St in Moreno Valley, with a hand-lettered calligraphy mural covering the walls.</p><p>Walk-ins are greeted at the door. First-timers say the artists ask for their input before starting and check in all the way through.</p><p class="x-strong">Book a consult: (951) 376-8274.</p></div>
+</div></section>
+<section class="x-sec x-rev" id="reviews"><div class="x-w x-rv">
+<div data-r="l"><div class="x-eye">Reviews</div><h2 class="x-h">Reviews from Google</h2><div class="x-score"><b>4.5</b><div><div class="x-stars">★★★★★</div><small>150 Google reviews</small></div></div><div class="x-arrows"><button class="x-prev" aria-label="Previous review">&larr;</button><button class="x-next" aria-label="Next review">&rarr;</button></div></div>
+<div class="x-view" data-r="r"><div class="x-track"><article class="x-card"><i class="x-av">E</i><h3>“Beyond amazing”</h3><div class="x-st">★★★★★</div><time>a year ago · Google</time><p>I was a walk in and my family and I were immediately greeted and welcomed by the staff members. Shane was very kind, attentive, creative, respectful. The ambience of the shop is cool, calm, and collected. Shane was very neat, very light handed.</p><strong>Erin Moore</strong></article><article class="x-card"><i class="x-av">L</i><h3>“Super clean work”</h3><div class="x-st">★★★★★</div><time>a year ago · Google</time><p>Huge shoutout to Paola!! Just got more work done by her, this time honoring my family with a beautiful addition to my flower sleeve. Super clean work, and she really took the time to understand what I wanted.</p><strong>Linett Espinoza</strong></article><article class="x-card"><i class="x-av">T</i><h3>“100/10 experience”</h3><div class="x-st">★★★★★</div><time>a year ago · Google</time><p>I loved my experience with my first tattoo. The tattoo artist made it an easy process as she kept on asking my input before even starting the process and made sure to ask as she tattooed me.</p><strong>Tiffany Herrera</strong></article><article class="x-card"><i class="x-av">K</i><h3>“They both did amazing”</h3><div class="x-st">★★★★★</div><time>a year ago · Google</time><p>Everyone was so friendly and helpful. My husband got his tattoo fixed up by @death.letras and I got my conch pierced by @_piercinks and they both did amazing!</p><strong>Karmen Lopez</strong></article><article class="x-card"><i class="x-av">M</i><h3>“I&#x27;ll go back again and again”</h3><div class="x-st">★★★★★</div><time>a week ago · Google</time><p>Cesar is great at what he does. I&#x27;ll go back again and again. He did an AMAZING job.</p><strong>Mommy Baby</strong></article></div></div>
+</div></section>
+<section class="x-sec x-why"><div class="x-w x-wy">
+<div class="x-wy-txt" data-r="l"><div class="x-eye">Why trust us</div><h2 class="x-h">Why Moreno Valley gets tattooed here</h2><p>150 Google reviews average 4.5 stars. People mention clean work, artists who listen, and a shop that welcomes walk-ins.</p><ul class="x-list"><li>4.5 stars from 150 Google reviews</li><li>Walk-ins welcome</li><li>Tattoos, lettering, fix-ups and piercing</li><li>Open 7 days, 11 AM to 9 PM</li></ul></div>
+<div class="x-wcs"><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg><h3>Your input first</h3><p>&quot;Kept on asking my input before even starting.&quot;</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v5M12 16v5M3 12h5M16 12h5M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/></svg><h3>Clean work</h3><p>&quot;Super clean work.&quot;</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Walk-ins</h3><p>&quot;I was a walk in… immediately greeted.&quot;</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-4.9-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.1 12 20 12 20z"/></svg><h3>First tattoos</h3><p>&quot;Made it an easy process.&quot;</p></div></div>
+</div></section>
+<section class="x-sec x-form" id="contact"><div class="x-w x-fm">
+<div class="x-fm-side" data-r="l"><div class="x-eye">Contact</div><h2 class="x-h">Connect with us today</h2><p>Describe the idea, the placement and the size. The shop will get back to you to set up a time.</p><a class="x-big" href="tel:+19513768274">(951) 376-8274</a><small>Mon–Sat 11–9 · Sun 11–7</small></div>
+<form class="x-f" data-r="r" novalidate>
+<label>First name<input name="first" autocomplete="given-name"></label><label>Last name<input name="last" autocomplete="family-name"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label>Email<input name="email" type="email" autocomplete="email"></label>
+<label class="x-full">What do you need?<select name="service"><option>New tattoo</option><option>Add to a sleeve</option><option>Fix-up / rework</option><option>Lettering</option><option>Piercing</option><option>Something else</option></select></label>
+<label class="x-full">How can we help?<textarea name="msg"></textarea></label>
+<button type="submit">Send message</button>
+<p class="x-note" hidden>This is a preview. On the finished site, this form sends straight to We Are Many Tattoo.</p>
+</form>
+</div></section>
+<!--x:end-->
+<section class="visit" id="visit"><div class="wrap vg">
+ <div data-r="u"><h2>Visit</h2><div class="hrs"><div data-day="1"><span>Monday</span><span>11 AM – 9 PM</span></div><div data-day="2"><span>Tuesday</span><span>11 AM – 9 PM</span></div><div data-day="3"><span>Wednesday</span><span>11 AM – 9 PM</span></div><div data-day="4"><span>Thursday</span><span>11 AM – 9 PM</span></div><div data-day="5"><span>Friday</span><span>11 AM – 9 PM</span></div><div data-day="6"><span>Saturday</span><span>11 AM – 9 PM</span></div><div data-day="0"><span>Sunday</span><span>11 AM – 7 PM</span></div></div>
+  <a class="tel" href="tel:+19513768274">(951) 376-8274</a><p class="addr">12125 Day St, K405, Moreno Valley, CA 92557</p>
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=We%20Are%20Many%20Tattoo%2C%2012125%20Day%20St%2C%20Moreno%20Valley%2C%20CA%2092557" target="_blank" rel="noopener">Get directions</a></div>
+ <iframe class="map" data-r="s" loading="lazy" title="Map to We Are Many Tattoo" src="https://maps.google.com/maps?q=We%20Are%20Many%20Tattoo%2C%2012125%20Day%20St%2C%20Moreno%20Valley%2C%20CA%2092557&z=15&output=embed"></iframe>
+</div></section>
+<footer>We Are Many Tattoo · 12125 Day St, K405, Moreno Valley, CA 92557 · <a href="tel:+19513768274">(951) 376-8274</a></footer>
+<script>
+(()=>{const n=document.querySelector('nav'),t=document.querySelector('.tog');if(t){t.addEventListener('click',()=>{const o=n.classList.toggle('open');t.setAttribute('aria-expanded',o)});n.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');t.setAttribute('aria-expanded',false)}))}
+const d=new Date().getDay();document.querySelectorAll('.hrs [data-day="'+d+'"]').forEach(e=>e.classList.add('today'));
+const R=[...document.querySelectorAll('[data-r]')];const c=()=>{const h=innerHeight;R.forEach(e=>{if(e.getBoundingClientRect().top<h*.94)e.classList.add('in')})};addEventListener('scroll',c,{passive:true});addEventListener('resize',c);addEventListener('load',c);c();setTimeout(()=>R.forEach(e=>e.classList.add('in')),4000)})();
+</script>
+<script id="x-mod">
+(()=>{const v=document.querySelector('.x-view');if(!v)return;const t=v.querySelector('.x-track'),cs=[...t.children],ar=document.querySelector('.x-arrows');let i=0,tm;
+const n=()=>parseInt(getComputedStyle(v).getPropertyValue('--n'))||1;
+const go=d=>{const max=cs.length-n();if(ar)ar.style.display=max>0?'':'none';if(max<=0){i=0;t.style.transform='';return}i=(i+d+max+1)%(max+1);t.style.transform='translateX('+(-cs[i].offsetLeft)+'px)'};
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const start=()=>{clearInterval(tm);if(!rm)tm=setInterval(()=>go(1),5200)};
+document.querySelector('.x-prev')?.addEventListener('click',()=>{go(-1);start()});
+document.querySelector('.x-next')?.addEventListener('click',()=>{go(1);start()});
+v.addEventListener('mouseenter',()=>clearInterval(tm));v.addEventListener('mouseleave',start);
+let sx=0;v.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;clearInterval(tm)},{passive:true});
+v.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(dx<0?1:-1);start()});
+addEventListener('resize',()=>go(0));go(0);start()})();
+document.querySelectorAll('.x-f').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.x-note').hidden=false;f.querySelector('button').textContent='Preview only';}));
+</script>
+</body>
+</html>

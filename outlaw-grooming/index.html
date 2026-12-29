@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Outlaw Mobile Grooming · Hemet</title>
+<meta name="description" content="Outlaw Mobile Grooming: Dawn brings the grooming van to your door in Hemet. Baths, deshedding, nails and cat lion cuts.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5eee2;--ink:#2b1d12;--mut:#7b6a58;--acc:#7c4a23;--acc-ink:#fff6ea;--line:#e2d4bf;--fd:"Zilla Slab",serif;--fb:"Work Sans",sans-serif;--nav-bg:#2b1d12;--nav-ink:#f5eee2;--nav-line:#3d2b1d;--pv-bg:#d9a441;--pv-ink:#2b1d12;--btn-r:6px;--img-r:10px}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip;-webkit-text-size-adjust:100%}
+body{font-family:var(--fb);color:var(--ink);background:var(--bg);line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+::selection{background:var(--acc);color:var(--acc-ink)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+a{text-underline-offset:.18em}
+.preview{background:var(--pv-bg,#f3f1ec);color:var(--pv-ink,#3a3a3a);font:500 12.5px/1.4 var(--fb);text-align:center;padding:7px 14px}
+nav{position:sticky;top:0;z-index:30;background:var(--nav-bg);color:var(--nav-ink);border-bottom:1px solid var(--nav-line,transparent)}
+.nav{max-width:1200px;margin:auto;display:flex;align-items:center;gap:26px;padding:14px 24px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;line-height:1}
+.links{display:flex;gap:26px;margin-left:auto;font-size:14.5px;font-weight:500}
+.links a{text-decoration:none;opacity:.86;transition:opacity .2s ease}
+.call{text-decoration:none;white-space:nowrap;font-weight:600;font-size:14.5px;padding:10px 16px;border-radius:var(--btn-r,0);background:var(--acc);color:var(--acc-ink);transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.call:active,.btn:active{transform:scale(.97)}
+.tog{display:none;margin-left:auto;background:none;border:1px solid currentColor;color:inherit;padding:8px 13px;font:600 13px var(--fb);border-radius:var(--btn-r,0)}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:var(--btn-r,0);background:var(--acc);color:var(--acc-ink);transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+@media (hover:hover) and (pointer:fine){.links a:hover{opacity:1}.btn:hover,.call:hover{filter:brightness(1.06)}}
+.wrap{max-width:1200px;margin:auto}
+section{padding:96px 24px}
+h1,h2,h3{text-wrap:balance}
+h2{font-family:var(--fd);font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.02em;margin-bottom:34px}
+.visit{background:var(--v-bg,var(--bg));color:var(--v-ink,var(--ink))}
+.vg{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
+.hrs{margin:6px 0 28px;max-width:440px}
+.hrs div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.hrs div.today{font-weight:700}
+.tel{font-family:var(--fd);font-size:clamp(32px,3.6vw,46px);line-height:1.1;text-decoration:none;display:block;margin:4px 0 8px;letter-spacing:-.01em}
+.addr{color:var(--mut);margin-bottom:26px;max-width:42ch}
+.map{width:100%;aspect-ratio:4/3;border:0;border-radius:var(--img-r,0);filter:var(--map-f,none)}
+footer{padding:30px 24px;text-align:center;font-size:13px;color:var(--mut);border-top:1px solid var(--line);background:var(--f-bg,var(--bg))}
+[data-r]{opacity:0;transition:opacity .42s cubic-bezier(.23,1,.32,1),transform .45s cubic-bezier(.23,1,.32,1);transition-delay:var(--d,0ms)}
+[data-r=u]{transform:translateY(18px)}[data-r=l]{transform:translateX(-26px)}[data-r=r]{transform:translateX(26px)}[data-r=s]{transform:scale(.96)}
+[data-r].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){[data-r]{transform:none!important;transition:opacity .3s ease}*{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+@media (max-width:860px){
+ .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--nav-bg);padding:6px 24px 16px;border-bottom:1px solid var(--line)}
+ .links a{padding:12px 0;border-bottom:1px solid var(--line)}
+ nav.open .links{display:flex}
+ .tog{display:block}.call{padding:9px 12px;font-size:13.5px}
+ .nav{gap:12px;position:relative}
+ section{padding:72px 20px}
+ .vg{grid-template-columns:1fr;gap:36px}
+}
+@media (max-width:860px){.call{margin-left:auto}.tog{margin-left:0}}
+@media (max-width:520px){.call .cn{display:none}.call,.tog{flex-shrink:0;white-space:nowrap}}
+
+
+.ol-mark{font:700 25px/1 "Zilla Slab";letter-spacing:.06em;color:#d9a441}
+.ol-sub{font:600 10px/1.15 "Work Sans";letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+h2{font-weight:700;letter-spacing:-.015em}
+.hero{background:#2b1d12;color:#f5eee2;overflow:hidden}
+.hero .hin{max-width:1200px;margin:auto;padding:64px 24px 0;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:end}
+.hero .k{display:inline-block;font:600 13px "Work Sans";letter-spacing:.16em;text-transform:uppercase;color:#d9a441;margin-bottom:18px}
+.hero h1{font:700 clamp(50px,6.4vw,92px)/.95 "Zilla Slab";letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:#d9a441}
+.hero p{color:#e4d6c2;font-size:18px;max-width:40ch;margin:24px 0 30px}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:64px}
+.hero .btn{background:#d9a441;color:#2b1d12}
+.pups{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-self:end}
+.pups figure{border-radius:10px 10px 0 0;overflow:hidden}
+.pups img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.pups figure:last-child{margin-bottom:-1px;transform:translateY(36px)}
+.road{height:10px;background:repeating-linear-gradient(90deg,#d9a441 0 38px,transparent 38px 70px) 0 50%/70px 3px no-repeat,#2b1d12;background-repeat:repeat-x}
+.services .g{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:2px solid var(--ink)}
+.services .it{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:28px 0;border-bottom:1px solid var(--line)}
+.services .it:nth-child(odd){padding-right:32px;border-right:1px solid var(--line)}.services .it:nth-child(even){padding-left:32px}
+.services svg{width:40px;height:40px;stroke:var(--acc);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.services h3{font:700 24px/1.15 "Zilla Slab";margin-bottom:6px}
+.services p{color:var(--mut)}
+.how{background:#ecdfca}
+.how .g{display:grid;grid-template-columns:1fr 1fr 1fr;gap:26px;counter-reset:s}
+.how .st{background:#f9f3e9;border-radius:10px;padding:26px 24px}
+.how .st b{display:block;font:700 20px "Zilla Slab";margin-bottom:6px}
+.how .st p{color:var(--mut)}
+.how .ph{margin-top:28px;display:grid;grid-template-columns:1.4fr 1fr;gap:24px;align-items:center}
+.how .ph img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+.how .ph q{font:600 clamp(22px,2.4vw,30px)/1.3 "Zilla Slab"}
+.how .ph cite{display:block;font:500 14px "Work Sans";color:var(--mut);margin-top:12px;font-style:normal}
+@media (max-width:860px){.hero .hin{grid-template-columns:1fr;padding:44px 20px 0;gap:10px}.hero .cta{margin-bottom:34px}.services .g{grid-template-columns:1fr}.services .it:nth-child(odd),.services .it:nth-child(even){padding:24px 0;border-right:0}.how .g,.how .ph{grid-template-columns:1fr}}
+
+</style>
+<style id="x-mod">:root{--xb:#f5eee2;--xs:#fbf6ee;--xs2:#fbf6ee;--xi:#2b1d12;--xm:#7b6a58;--xa:#7c4a23;--xai:#fff6ea;--xac:#d9a441;--xd:#2b1d12;--xdi:#f5eee2;--xdm:#cdb99c;--xl:#e2d4bf;--xfd:"Zilla Slab",serif;--xfb:"Work Sans",sans-serif;--xr:8px;--xin:#fffdf8}
+html,body{overflow-x:clip}
+.x-sec{padding:92px 24px}
+.x-w{max-width:1180px;margin:auto}
+.x-eye{font:600 12.5px/1.3 var(--xfb);letter-spacing:.14em;text-transform:uppercase;color:var(--xm);margin-bottom:12px}
+.x-h{font-family:var(--xfd);font-size:clamp(30px,3.7vw,48px);line-height:1.06;margin:0 0 22px;letter-spacing:-.01em;color:inherit}
+.x-about{background:var(--xb);color:var(--xi)}
+.x-ab{display:grid;grid-template-columns:1fr 1.05fr;gap:72px;align-items:center}
+.x-ab-img{position:relative;padding-bottom:78px}
+.x-ab-img img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--xr)}
+.x-cc{position:absolute;left:32px;right:32px;bottom:0;background:var(--xs);color:var(--xi);padding:26px 28px 24px;text-align:center;box-shadow:0 22px 48px rgba(0,0,0,.18);border-radius:var(--xr);border:1px solid var(--xl)}
+.x-cc span{display:block;font:500 13px var(--xfb);letter-spacing:.1em;text-transform:uppercase;color:var(--xm)}
+.x-cc b{display:block;font:500 21px/1.25 var(--xfd);margin:6px 0 8px}
+.x-cc a{font:700 clamp(26px,2.6vw,34px)/1.1 var(--xfd);color:var(--xac);text-decoration:none;letter-spacing:-.01em}
+.x-ab-txt p{font:400 17px/1.75 var(--xfb);color:var(--xm);margin:0 0 16px}
+.x-ab-txt p.x-strong{color:var(--xi);font-weight:600}
+.x-rev{background:var(--xs2);color:var(--xi);overflow:hidden}
+.x-rv{display:grid;grid-template-columns:290px 1fr;gap:56px;align-items:center}
+.x-score{display:flex;align-items:center;gap:14px;margin:4px 0 6px}
+.x-score b{font:700 66px/1 var(--xfd)}
+.x-stars{color:#f2b01e;font-size:19px;letter-spacing:3px;line-height:1}
+.x-score small{display:block;font:500 14px var(--xfb);color:var(--xm);margin-top:6px;letter-spacing:0}
+.x-arrows{display:flex;gap:10px;margin-top:28px}
+.x-arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--xi);background:transparent;color:var(--xi);font-size:18px;cursor:pointer;transition:background .2s,color .2s}
+.x-arrows button:hover{background:var(--xi);color:var(--xs2)}
+.x-view{--n:3;overflow:hidden;padding:26px 2px 8px;margin:-26px -2px -8px}
+.x-track{display:flex;gap:20px;transition:transform .8s cubic-bezier(.65,0,.25,1)}
+.x-card{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:38px 26px 24px;position:relative;display:flex;flex-direction:column;min-height:300px}
+.x-av{position:absolute;top:-22px;left:50%;transform:translateX(-50%);width:44px;height:44px;border-radius:50%;background:var(--xa);color:var(--xai);display:grid;place-items:center;font:700 18px var(--xfb);font-style:normal;border:3px solid var(--xs2)}
+.x-card h3{font:600 20px/1.25 var(--xfd);text-align:center;margin:6px 0 8px;color:var(--xi)}
+.x-card .x-st{text-align:center;color:#f2b01e;font-size:13px;letter-spacing:2px}
+.x-card time{display:block;text-align:center;font:400 13px var(--xfb);color:var(--xm);margin:2px 0 14px}
+.x-card p{font:400 15px/1.65 var(--xfb);color:var(--xm);flex:1;margin:0}
+.x-card strong{display:block;text-align:right;margin-top:18px;font:600 15px var(--xfb);color:var(--xi)}
+.x-ph{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));margin:0;position:relative;border-radius:var(--xr);overflow:hidden;background:var(--xd);aspect-ratio:4/5}
+.x-ph img{width:100%;height:100%;object-fit:cover}
+.x-ph figcaption{position:absolute;left:12px;bottom:12px;background:var(--xd);color:var(--xdi);font:500 12.5px var(--xfb);padding:6px 10px;border-radius:calc(var(--xr)/2)}
+.x-why{background:var(--xd);color:var(--xdi)}
+.x-wy{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+.x-why .x-eye{color:var(--xdm)}
+.x-wy-txt>p{font:400 16.5px/1.75 var(--xfb);color:var(--xdm);margin:0 0 22px;max-width:520px}
+.x-list{list-style:none;margin:0;padding:0;max-width:520px}
+.x-list li{padding:12px 0 12px 30px;position:relative;border-top:1px solid rgba(255,255,255,.14);font:500 15.5px var(--xfb)}
+.x-list li:before{content:"";position:absolute;left:2px;top:17px;width:11px;height:11px;background:var(--xa);transform:rotate(45deg)}
+.x-wcs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.x-wc{background:var(--xs);color:var(--xi);padding:32px 24px 28px;text-align:center;border-radius:var(--xr);border:1px solid var(--xl)}
+.x-wc svg{width:42px;height:42px;stroke:var(--xac);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;display:block;margin:0 auto 16px}
+.x-wc h3{font:600 20px/1.2 var(--xfd);margin:0 0 8px;color:var(--xi)}
+.x-wc p{font:400 14.5px/1.55 var(--xfb);color:var(--xm);margin:0}
+.x-form{background:var(--xb);color:var(--xi)}
+.x-fm{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.x-fm-side>p{font:400 16.5px/1.75 var(--xfb);color:var(--xm);margin:0 0 26px}
+.x-big{display:inline-block;font:700 30px/1.1 var(--xfd);text-decoration:none;color:var(--xi);margin-bottom:6px}
+.x-fm-side small{display:block;font:500 14px var(--xfb);color:var(--xm)}
+.x-f{background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;box-shadow:0 20px 50px rgba(0,0,0,.06)}
+.x-f label{display:flex;flex-direction:column;gap:7px;font:600 13.5px var(--xfb);color:var(--xi)}
+.x-f .x-full{grid-column:1/-1}
+.x-f input,.x-f select,.x-f textarea{font:400 15px var(--xfb);padding:13px 14px;border:1px solid var(--xl);border-radius:calc(var(--xr)/1.5);background:var(--xin);color:var(--xi);width:100%;box-sizing:border-box}
+.x-f input:focus,.x-f select:focus,.x-f textarea:focus{outline:2px solid var(--xac);outline-offset:1px}
+.x-f textarea{min-height:112px;resize:vertical}
+.x-f button{grid-column:1/-1;justify-self:start;background:var(--xa);color:var(--xai);border:0;padding:16px 28px;font:600 15.5px var(--xfb);border-radius:var(--xr);cursor:pointer;letter-spacing:.02em}
+.x-note{grid-column:1/-1;font:400 14px/1.5 var(--xfb);background:var(--xs2);color:var(--xi);padding:12px 14px;border-left:3px solid var(--xa);margin:0}
+.x-note[hidden]{display:none}
+@media (max-width:1100px){.x-view{--n:2}}
+.x-view.n1{--n:1}.x-view.n2{--n:2}.x-view.n1 .x-card{max-width:760px}.x-view.n1 .x-card p{font-size:17px}
+@media (max-width:900px){.x-ab,.x-rv,.x-wy,.x-fm{grid-template-columns:1fr;gap:40px}.x-ab-img{max-width:620px}}
+@media (max-width:640px){.x-sec{padding:66px 20px}.x-view,.x-view.n2{--n:1}.x-f{grid-template-columns:1fr;padding:22px}.x-wcs{grid-template-columns:1fr}.x-wc{padding:24px 20px;display:grid;grid-template-columns:42px 1fr;gap:4px 16px;text-align:left;align-items:start}.x-wc svg{margin:2px 0 0;grid-row:span 2;width:36px;height:36px}.x-cc{left:14px;right:14px;padding:20px 16px}.x-ab-img{padding-bottom:84px}.x-score b{font-size:54px}}
+</style>
+</head>
+<body id="top">
+<div class="preview">Concept preview: a free website design made for Outlaw Mobile Grooming. Not yet the official site.</div>
+<nav><div class="nav"><a class="brand" href="#top" aria-label="Outlaw Mobile Grooming home"><span class="ol-mark">OUTLAW</span><span class="ol-sub">Mobile<br>Grooming</span></a>
+<div class="links"><a href="#services">Services</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#contact">Book</a></div><a class="call" href="tel:+19513579173">Call<span class="cn"> (951) 357-9173</span></a><button class="tog" aria-expanded="false" aria-label="Open menu">Menu</button></div></nav>
+<header class="hero"><div class="hin">
+ <div><span class="k" data-r="u">Hemet · mobile grooming van</span><h1 data-r="u" style="--d:60ms">The groomer <em>comes to you.</em></h1>
+  <p data-r="u" style="--d:120ms">Dawn pulls the grooming van up to your house, so your dog skips the car ride, the kennel and the salon noise.</p>
+  <div class="cta" data-r="u" style="--d:180ms"><a class="btn" href="tel:+19513579173">Call (951) 357-9173</a><a class="btn o" href="#contact">Request a groom</a></div></div>
+ <div class="pups"><figure data-r="u"><img src="img/p1.jpg" alt="Freshly groomed Cavalier King Charles spaniel in a blue bow tie"></figure><figure data-r="u" style="--d:100ms"><img src="img/p3.jpg" alt="Cavalier spaniel in a green bow tie"></figure></div>
+</div></header>
+<div class="road" aria-hidden="true"></div>
+<section class="services" id="services"><div class="wrap"><h2 data-r="u">Services</h2>
+ <div class="g">
+  <div class="it" data-r="u"><svg viewBox="0 0 48 48"><path d="M8 26h32v6a8 8 0 0 1-8 8H16a8 8 0 0 1-8-8z"/><path d="M12 26V12a4 4 0 0 1 8 0"/><path d="M28 18v.01M33 14v.01M33 21v.01"/></svg><div><h3>Bath &amp; full groom</h3><p>Bath, dry, brush and trim in the van. Pups come back "looking (and smelling!) amazing."</p></div></div>
+  <div class="it" data-r="u" style="--d:60ms"><svg viewBox="0 0 48 48"><path d="M10 34c6-2 8-10 14-10s8 8 14 10"/><path d="M14 22l-3-6M24 18v-7M34 22l3-6"/></svg><div><h3>Deshedding</h3><p>Big double coats too. One owner was skeptical a van could deshed a 75 lb Husky. It could.</p></div></div>
+  <div class="it" data-r="u"><svg viewBox="0 0 48 48"><path d="M12 30c0-8 5-14 12-14s12 6 12 14-5 10-12 10-12-2-12-10z"/><path d="M14 18l-2-8 7 4M34 18l2-8-7 4"/><path d="M20 30h.01M28 30h.01M22 35h4"/></svg><div><h3>Cats, too</h3><p>Baths and lion cuts for long-haired cats who can't keep up with their coat.</p></div></div>
+  <div class="it" data-r="u" style="--d:60ms"><svg viewBox="0 0 48 48"><path d="M24 40c-6 0-10-3-10-8 0-4 4-7 10-7s10 3 10 7c0 5-4 8-10 8z"/><circle cx="14" cy="17" r="3.5"/><circle cx="21" cy="11" r="3.5"/><circle cx="29" cy="11" r="3.5"/><circle cx="36" cy="17" r="3.5"/></svg><div><h3>Nervous &amp; difficult dogs</h3><p>Dawn takes the dogs other groomers turn away, gently and without the stress of a salon.</p></div></div>
+ </div></div></section>
+<section class="how" id="how"><div class="wrap"><h2 data-r="u">How it works</h2>
+ <div class="g">
+  <div class="st" data-r="u"><b>1. Call or request</b><p>Tell Dawn about your pet and the day that works.</p></div>
+  <div class="st" data-r="u" style="--d:60ms"><b>2. The van pulls up</b><p>She grooms right outside your door.</p></div>
+  <div class="st" data-r="u" style="--d:120ms"><b>3. Fresh pet, no car ride</b><p>Your pet goes straight back inside, clean.</p></div>
+ </div>
+ <div class="ph"><img data-r="l" src="img/p2.jpg" alt="Two freshly groomed spaniels on a couch" loading="lazy"><div data-r="r"><q>Top-notch grooming without the hassle of a salon visit.</q><cite>Debbie, Google review</cite></div></div>
+</div></section>
+
+<!--x:start-->
+<section class="x-sec x-about" id="about"><div class="x-w x-ab">
+<div class="x-ab-img" data-r="l"><img src="img/p2.jpg" alt="Two freshly groomed spaniels on a couch" loading="lazy"><div class="x-cc"><span>Hemet mobile grooming</span><b>Call for more information today</b><a href="tel:+19513579173">(951) 357-9173</a></div></div>
+<div class="x-ab-txt" data-r="r"><div class="x-eye">Serving Hemet and nearby</div><h2 class="x-h">Dawn does the driving.</h2><p>Outlaw Mobile Grooming is Dawn&#x27;s grooming van. She comes to your house in Hemet and nearby, grooms your pet in the van, and hands them back clean.</p><p>Customers say she&#x27;s punctual, gentle with anxious dogs, and willing to take on the pets other groomers turn down, cats included.</p><p class="x-strong">Get on Dawn&#x27;s schedule: (951) 357-9173.</p></div>
+</div></section>
+<section class="x-sec x-rev" id="reviews"><div class="x-w x-rv">
+<div data-r="l"><div class="x-eye">Reviews</div><h2 class="x-h">Reviews from Google</h2><div class="x-score"><b>4.4</b><div><div class="x-stars">★★★★★</div><small>19 Google reviews</small></div></div><div class="x-arrows"><button class="x-prev" aria-label="Previous review">&larr;</button><button class="x-next" aria-label="Next review">&rarr;</button></div></div>
+<div class="x-view" data-r="r"><div class="x-track"><article class="x-card"><i class="x-av">D</i><h3>“Stress-free and enjoyable”</h3><div class="x-st">★★★★★</div><time>9 months ago · Google</time><p>She was professional, punctual, and so gentle with my pet. My dogs usually get anxious during grooming, but she made the whole experience stress-free. The mobile setup is super convenient, and my pups came back looking (and smelling!) amazing.</p><strong>Debbie Sanford</strong></article><article class="x-card"><i class="x-av">J</i><h3>“She is AMAZING”</h3><div class="x-st">★★★★★</div><time>a year ago · Google</time><p>Dawn does an amazing job with my difficult dog. She always exceeds my expectations. There are no other groomers that would deal with him, but Dawn has never turned us down.</p><strong>Jilliann Valencia</strong></article><article class="x-card"><i class="x-av">R</i><h3>“Devoted for life”</h3><div class="x-st">★★★★★</div><time>2 years ago · Google</time><p>Our senior cat needed a lion cut, and it was reaching emergency levels. Dawn was able to come to our house and help him feel so much better with a bath and shave. He was zooming around last night after his groom.</p><strong>Rachel Fitzgerald</strong></article><article class="x-card"><i class="x-av">J</i><h3>“Looks and feels great”</h3><div class="x-st">★★★★★</div><time>2 years ago · Google</time><p>Dawn came and groomed my 75 lb Husky. She was really good with him and he looks amazing. I was skeptical about the deshed she could do in the mobile grooming van, but he looks and feels great!</p><strong>Jason Kirby</strong></article></div></div>
+</div></section>
+<section class="x-sec x-why"><div class="x-w x-wy">
+<div class="x-wy-txt" data-r="l"><div class="x-eye">Why trust us</div><h2 class="x-h">Why Hemet pet owners call Dawn</h2><p>No car ride, no kennel, no strangers. One groomer who knows your pet and comes to you.</p><ul class="x-list"><li>Mobile van comes to your home</li><li>Dogs and cats</li><li>Anxious and difficult pets welcome</li><li>Hemet and nearby</li></ul></div>
+<div class="x-wcs"><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg><h3>At your door</h3><p>Grooming happens in the van outside your house.</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-4.9-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.1 12 20 12 20z"/></svg><h3>Gentle</h3><p>&quot;So gentle with my pet.&quot;</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Punctual</h3><p>&quot;Professional, punctual.&quot;</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.7 3 2.4 3.5 5.2"/></svg><h3>One groomer</h3><p>Dawn grooms every pet herself.</p></div></div>
+</div></section>
+<section class="x-sec x-form" id="contact"><div class="x-w x-fm">
+<div class="x-fm-side" data-r="l"><div class="x-eye">Contact</div><h2 class="x-h">Connect with us today</h2><p>Tell Dawn about your pet, your neighborhood and a day that works. She&#x27;ll call to set it up.</p><a class="x-big" href="tel:+19513579173">(951) 357-9173</a><small>Mobile, by appointment</small></div>
+<form class="x-f" data-r="r" novalidate>
+<label>First name<input name="first" autocomplete="given-name"></label><label>Last name<input name="last" autocomplete="family-name"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label>Email<input name="email" type="email" autocomplete="email"></label>
+<label class="x-full">Address<input name="address" autocomplete="street-address"></label><label class="x-full">Dog's name &amp; breed<input name="dog"></label><label class="x-full">What do you need?<select name="service"><option>Bath &amp; full groom</option><option>Deshedding</option><option>Nail trim</option><option>Cat bath / lion cut</option><option>Something else</option></select></label>
+<label class="x-full">How can we help?<textarea name="msg"></textarea></label>
+<button type="submit">Send message</button>
+<p class="x-note" hidden>This is a preview. On the finished site, this form sends straight to Outlaw Mobile Grooming.</p>
+</form>
+</div></section>
+<!--x:end-->
+<section class="visit" id="visit"><div class="wrap vg">
+ <div data-r="u"><h2>Where Dawn grooms</h2><p class="addr">Mobile, by appointment. Call to get on the schedule.</p>
+  <a class="tel" href="tel:+19513579173">(951) 357-9173</a><p class="addr">Mobile grooming in Hemet and nearby</p>
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Hemet%2C%20CA" target="_blank" rel="noopener">Get directions</a></div>
+ <iframe class="map" data-r="s" loading="lazy" title="Map to Outlaw Mobile Grooming" src="https://maps.google.com/maps?q=Hemet%2C%20CA&z=15&output=embed"></iframe>
+</div></section>
+<footer>Outlaw Mobile Grooming · Mobile grooming in Hemet and nearby · <a href="tel:+19513579173">(951) 357-9173</a></footer>
+<script>
+(()=>{const n=document.querySelector('nav'),t=document.querySelector('.tog');if(t){t.addEventListener('click',()=>{const o=n.classList.toggle('open');t.setAttribute('aria-expanded',o)});n.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');t.setAttribute('aria-expanded',false)}))}
+const d=new Date().getDay();document.querySelectorAll('.hrs [data-day="'+d+'"]').forEach(e=>e.classList.add('today'));
+const R=[...document.querySelectorAll('[data-r]')];const c=()=>{const h=innerHeight;R.forEach(e=>{if(e.getBoundingClientRect().top<h*.94)e.classList.add('in')})};addEventListener('scroll',c,{passive:true});addEventListener('resize',c);addEventListener('load',c);c();setTimeout(()=>R.forEach(e=>e.classList.add('in')),4000)})();
+</script>
+<script id="x-mod">
+(()=>{const v=document.querySelector('.x-view');if(!v)return;const t=v.querySelector('.x-track'),cs=[...t.children],ar=document.querySelector('.x-arrows');let i=0,tm;
+const n=()=>parseInt(getComputedStyle(v).getPropertyValue('--n'))||1;
+const go=d=>{const max=cs.length-n();if(ar)ar.style.display=max>0?'':'none';if(max<=0){i=0;t.style.transform='';return}i=(i+d+max+1)%(max+1);t.style.transform='translateX('+(-cs[i].offsetLeft)+'px)'};
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const start=()=>{clearInterval(tm);if(!rm)tm=setInterval(()=>go(1),5200)};
+document.querySelector('.x-prev')?.addEventListener('click',()=>{go(-1);start()});
+document.querySelector('.x-next')?.addEventListener('click',()=>{go(1);start()});
+v.addEventListener('mouseenter',()=>clearInterval(tm));v.addEventListener('mouseleave',start);
+let sx=0;v.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;clearInterval(tm)},{passive:true});
+v.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(dx<0?1:-1);start()});
+addEventListener('resize',()=>go(0));go(0);start()})();
+document.querySelectorAll('.x-f').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.x-note').hidden=false;f.querySelector('button').textContent='Preview only';}));
+</script>
+</body>
+</html>

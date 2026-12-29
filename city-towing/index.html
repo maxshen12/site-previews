@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>City Towing · San Bernardino</title>
+<meta name="description" content="City Towing: 24-hour towing and roadside help in San Bernardino. Call (909) 381-4418.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111214;--ink:#f3f1ea;--mut:#a5a49d;--acc:#f6c20a;--acc-ink:#111214;--line:#2a2b2e;--fd:Archivo,sans-serif;--fb:Archivo,sans-serif;--nav-bg:#111214;--nav-ink:#f3f1ea;--nav-line:#2a2b2e;--pv-bg:#f6c20a;--pv-ink:#111214;--btn-r:2px;--img-r:2px;--map-f:grayscale(.3) contrast(1.05)}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip;-webkit-text-size-adjust:100%}
+body{font-family:var(--fb);color:var(--ink);background:var(--bg);line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+::selection{background:var(--acc);color:var(--acc-ink)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+a{text-underline-offset:.18em}
+.preview{background:var(--pv-bg,#f3f1ec);color:var(--pv-ink,#3a3a3a);font:500 12.5px/1.4 var(--fb);text-align:center;padding:7px 14px}
+nav{position:sticky;top:0;z-index:30;background:var(--nav-bg);color:var(--nav-ink);border-bottom:1px solid var(--nav-line,transparent)}
+.nav{max-width:1200px;margin:auto;display:flex;align-items:center;gap:26px;padding:14px 24px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;line-height:1}
+.links{display:flex;gap:26px;margin-left:auto;font-size:14.5px;font-weight:500}
+.links a{text-decoration:none;opacity:.86;transition:opacity .2s ease}
+.call{text-decoration:none;white-space:nowrap;font-weight:600;font-size:14.5px;padding:10px 16px;border-radius:var(--btn-r,0);background:var(--acc);color:var(--acc-ink);transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.call:active,.btn:active{transform:scale(.97)}
+.tog{display:none;margin-left:auto;background:none;border:1px solid currentColor;color:inherit;padding:8px 13px;font:600 13px var(--fb);border-radius:var(--btn-r,0)}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:var(--btn-r,0);background:var(--acc);color:var(--acc-ink);transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+@media (hover:hover) and (pointer:fine){.links a:hover{opacity:1}.btn:hover,.call:hover{filter:brightness(1.06)}}
+.wrap{max-width:1200px;margin:auto}
+section{padding:96px 24px}
+h1,h2,h3{text-wrap:balance}
+h2{font-family:var(--fd);font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.02em;margin-bottom:34px}
+.visit{background:var(--v-bg,var(--bg));color:var(--v-ink,var(--ink))}
+.vg{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
+.hrs{margin:6px 0 28px;max-width:440px}
+.hrs div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.hrs div.today{font-weight:700}
+.tel{font-family:var(--fd);font-size:clamp(32px,3.6vw,46px);line-height:1.1;text-decoration:none;display:block;margin:4px 0 8px;letter-spacing:-.01em}
+.addr{color:var(--mut);margin-bottom:26px;max-width:42ch}
+.map{width:100%;aspect-ratio:4/3;border:0;border-radius:var(--img-r,0);filter:var(--map-f,none)}
+footer{padding:30px 24px;text-align:center;font-size:13px;color:var(--mut);border-top:1px solid var(--line);background:var(--f-bg,var(--bg))}
+[data-r]{opacity:0;transition:opacity .42s cubic-bezier(.23,1,.32,1),transform .45s cubic-bezier(.23,1,.32,1);transition-delay:var(--d,0ms)}
+[data-r=u]{transform:translateY(18px)}[data-r=l]{transform:translateX(-26px)}[data-r=r]{transform:translateX(26px)}[data-r=s]{transform:scale(.96)}
+[data-r].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){[data-r]{transform:none!important;transition:opacity .3s ease}*{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+@media (max-width:860px){
+ .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--nav-bg);padding:6px 24px 16px;border-bottom:1px solid var(--line)}
+ .links a{padding:12px 0;border-bottom:1px solid var(--line)}
+ nav.open .links{display:flex}
+ .tog{display:block}.call{padding:9px 12px;font-size:13.5px}
+ .nav{gap:12px;position:relative}
+ section{padding:72px 20px}
+ .vg{grid-template-columns:1fr;gap:36px}
+}
+@media (max-width:860px){.call{margin-left:auto}.tog{margin-left:0}}
+@media (max-width:520px){.call .cn{display:none}.call,.tog{flex-shrink:0;white-space:nowrap}}
+
+
+.ct-mark{font:900 21px/1 Archivo;font-stretch:125%;letter-spacing:-.01em;display:flex;flex-direction:column}
+.ct-mark b{font-weight:500;font-size:11px;letter-spacing:.42em;color:var(--acc);margin-top:4px}
+h2{font-stretch:118%;font-weight:850;text-transform:uppercase;letter-spacing:-.01em}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;min-height:clamp(540px,calc(100vh - 140px),700px)}
+.h-txt{padding:64px 48px 64px max(24px,calc((100vw - 1200px)/2 + 24px));display:flex;flex-direction:column;justify-content:center}
+.live{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:14px;margin-bottom:26px;color:var(--mut)}
+.live i{width:9px;height:9px;border-radius:50%;background:#3ddc6b;box-shadow:0 0 0 0 rgba(61,220,107,.6);animation:pulse 2.2s cubic-bezier(.23,1,.32,1) infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(61,220,107,0)}100%{box-shadow:0 0 0 0 rgba(61,220,107,0)}}
+.hero h1{font:900 clamp(56px,7.4vw,108px)/.88 Archivo;font-stretch:125%;text-transform:uppercase;letter-spacing:-.02em}
+.hero h1 span{display:block;color:var(--acc)}
+.hero p{font-size:19px;color:#d6d4cc;max-width:30ch;margin:26px 0 32px}
+.bigcall{display:flex;flex-direction:column;align-items:flex-start;gap:4px;background:var(--acc);color:#111;text-decoration:none;padding:18px 26px 16px;border-radius:2px;width:max-content;max-width:100%;transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.bigcall small{font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.bigcall strong{font:900 clamp(30px,3.4vw,42px)/1 Archivo;font-stretch:112%;letter-spacing:-.01em}
+.bigcall:active{transform:scale(.97)}
+.h-img{position:relative;overflow:hidden}
+.h-img img{width:100%;height:100%;object-fit:cover;object-position:40% 60%;clip-path:inset(0 0 0 100%);animation:wipe .9s cubic-bezier(.77,0,.175,1) .15s forwards}
+@keyframes wipe{to{clip-path:inset(0 0 0 0)}}
+.haz{height:14px;background:repeating-linear-gradient(-45deg,var(--acc) 0 18px,#111214 18px 36px);background-size:51px 14px;animation:haz 14s linear infinite}
+@keyframes haz{to{background-position:510px 0}}
+.mq{background:var(--acc);color:#111;overflow:hidden;white-space:nowrap;font:800 15px Archivo;font-stretch:115%;text-transform:uppercase;letter-spacing:.02em;padding:13px 0}
+.mq div{display:inline-flex;gap:38px;animation:mq 32s linear infinite;padding-left:38px}
+.mq span::after{content:"";display:inline-block;width:8px;height:8px;background:#111;margin-left:38px;transform:rotate(45deg) translateY(-2px)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.svc .row{display:grid;grid-template-columns:120px 1fr 1.1fr;gap:40px;align-items:center;padding:34px 0;border-top:1px solid var(--line)}
+.svc .row:last-child{border-bottom:1px solid var(--line)}
+.svc .k{font:900 15px Archivo;font-stretch:120%;color:var(--acc);letter-spacing:.06em;text-transform:uppercase}
+.svc h3{font:850 clamp(26px,2.8vw,36px)/1.05 Archivo;font-stretch:115%;text-transform:uppercase;margin-bottom:10px}
+.svc p{color:var(--mut);max-width:46ch}
+.svc img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:2px}
+.fleet{background:#0b0c0d}
+.strip{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:260px;gap:10px}
+.strip figure{overflow:hidden;border-radius:2px}.strip figure.t{grid-row:span 2}
+.strip img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.23,1,.32,1)}
+@media (hover:hover) and (pointer:fine){.strip figure:hover img{transform:scale(1.03)}}
+@media (max-width:860px){.hero{grid-template-columns:1fr}.h-txt{padding:48px 20px}.h-img{height:300px;order:-1}.svc .row{grid-template-columns:1fr;gap:14px}.strip{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.strip figure.t{grid-column:span 2;grid-row:span 1}}
+
+</style>
+<style id="x-mod">:root{--xb:#111214;--xs:#1a1b1e;--xs2:#1a1b1e;--xi:#f3f1ea;--xm:#a5a49d;--xa:#f6c20a;--xai:#111214;--xac:#f6c20a;--xd:#0b0c0d;--xdi:#f3f1ea;--xdm:#a5a49d;--xl:#2a2b2e;--xfd:Archivo,sans-serif;--xfb:Archivo,sans-serif;--xr:2px;--xin:#151619}
+html,body{overflow-x:clip}
+.x-sec{padding:92px 24px}
+.x-w{max-width:1180px;margin:auto}
+.x-eye{font:600 12.5px/1.3 var(--xfb);letter-spacing:.14em;text-transform:uppercase;color:var(--xm);margin-bottom:12px}
+.x-h{font-family:var(--xfd);font-size:clamp(30px,3.7vw,48px);line-height:1.06;margin:0 0 22px;letter-spacing:-.01em;color:inherit}
+.x-about{background:var(--xb);color:var(--xi)}
+.x-ab{display:grid;grid-template-columns:1fr 1.05fr;gap:72px;align-items:center}
+.x-ab-img{position:relative;padding-bottom:78px}
+.x-ab-img img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--xr)}
+.x-cc{position:absolute;left:32px;right:32px;bottom:0;background:var(--xs);color:var(--xi);padding:26px 28px 24px;text-align:center;box-shadow:0 22px 48px rgba(0,0,0,.18);border-radius:var(--xr);border:1px solid var(--xl)}
+.x-cc span{display:block;font:500 13px var(--xfb);letter-spacing:.1em;text-transform:uppercase;color:var(--xm)}
+.x-cc b{display:block;font:500 21px/1.25 var(--xfd);margin:6px 0 8px}
+.x-cc a{font:700 clamp(26px,2.6vw,34px)/1.1 var(--xfd);color:var(--xac);text-decoration:none;letter-spacing:-.01em}
+.x-ab-txt p{font:400 17px/1.75 var(--xfb);color:var(--xm);margin:0 0 16px}
+.x-ab-txt p.x-strong{color:var(--xi);font-weight:600}
+.x-rev{background:var(--xs2);color:var(--xi);overflow:hidden}
+.x-rv{display:grid;grid-template-columns:290px 1fr;gap:56px;align-items:center}
+.x-score{display:flex;align-items:center;gap:14px;margin:4px 0 6px}
+.x-score b{font:700 66px/1 var(--xfd)}
+.x-stars{color:#f2b01e;font-size:19px;letter-spacing:3px;line-height:1}
+.x-score small{display:block;font:500 14px var(--xfb);color:var(--xm);margin-top:6px;letter-spacing:0}
+.x-arrows{display:flex;gap:10px;margin-top:28px}
+.x-arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--xi);background:transparent;color:var(--xi);font-size:18px;cursor:pointer;transition:background .2s,color .2s}
+.x-arrows button:hover{background:var(--xi);color:var(--xs2)}
+.x-view{--n:3;overflow:hidden;padding:26px 2px 8px;margin:-26px -2px -8px}
+.x-track{display:flex;gap:20px;transition:transform .8s cubic-bezier(.65,0,.25,1)}
+.x-card{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:38px 26px 24px;position:relative;display:flex;flex-direction:column;min-height:300px}
+.x-av{position:absolute;top:-22px;left:50%;transform:translateX(-50%);width:44px;height:44px;border-radius:50%;background:var(--xa);color:var(--xai);display:grid;place-items:center;font:700 18px var(--xfb);font-style:normal;border:3px solid var(--xs2)}
+.x-card h3{font:600 20px/1.25 var(--xfd);text-align:center;margin:6px 0 8px;color:var(--xi)}
+.x-card .x-st{text-align:center;color:#f2b01e;font-size:13px;letter-spacing:2px}
+.x-card time{display:block;text-align:center;font:400 13px var(--xfb);color:var(--xm);margin:2px 0 14px}
+.x-card p{font:400 15px/1.65 var(--xfb);color:var(--xm);flex:1;margin:0}
+.x-card strong{display:block;text-align:right;margin-top:18px;font:600 15px var(--xfb);color:var(--xi)}
+.x-ph{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));margin:0;position:relative;border-radius:var(--xr);overflow:hidden;background:var(--xd);aspect-ratio:4/5}
+.x-ph img{width:100%;height:100%;object-fit:cover}
+.x-ph figcaption{position:absolute;left:12px;bottom:12px;background:var(--xd);color:var(--xdi);font:500 12.5px var(--xfb);padding:6px 10px;border-radius:calc(var(--xr)/2)}
+.x-why{background:var(--xd);color:var(--xdi)}
+.x-wy{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+.x-why .x-eye{color:var(--xdm)}
+.x-wy-txt>p{font:400 16.5px/1.75 var(--xfb);color:var(--xdm);margin:0 0 22px;max-width:520px}
+.x-list{list-style:none;margin:0;padding:0;max-width:520px}
+.x-list li{padding:12px 0 12px 30px;position:relative;border-top:1px solid rgba(255,255,255,.14);font:500 15.5px var(--xfb)}
+.x-list li:before{content:"";position:absolute;left:2px;top:17px;width:11px;height:11px;background:var(--xa);transform:rotate(45deg)}
+.x-wcs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.x-wc{background:var(--xs);color:var(--xi);padding:32px 24px 28px;text-align:center;border-radius:var(--xr);border:1px solid var(--xl)}
+.x-wc svg{width:42px;height:42px;stroke:var(--xac);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;display:block;margin:0 auto 16px}
+.x-wc h3{font:600 20px/1.2 var(--xfd);margin:0 0 8px;color:var(--xi)}
+.x-wc p{font:400 14.5px/1.55 var(--xfb);color:var(--xm);margin:0}
+.x-form{background:var(--xb);color:var(--xi)}
+.x-fm{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.x-fm-side>p{font:400 16.5px/1.75 var(--xfb);color:var(--xm);margin:0 0 26px}
+.x-big{display:inline-block;font:700 30px/1.1 var(--xfd);text-decoration:none;color:var(--xi);margin-bottom:6px}
+.x-fm-side small{display:block;font:500 14px var(--xfb);color:var(--xm)}
+.x-f{background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;box-shadow:0 20px 50px rgba(0,0,0,.06)}
+.x-f label{display:flex;flex-direction:column;gap:7px;font:600 13.5px var(--xfb);color:var(--xi)}
+.x-f .x-full{grid-column:1/-1}
+.x-f input,.x-f select,.x-f textarea{font:400 15px var(--xfb);padding:13px 14px;border:1px solid var(--xl);border-radius:calc(var(--xr)/1.5);background:var(--xin);color:var(--xi);width:100%;box-sizing:border-box}
+.x-f input:focus,.x-f select:focus,.x-f textarea:focus{outline:2px solid var(--xac);outline-offset:1px}
+.x-f textarea{min-height:112px;resize:vertical}
+.x-f button{grid-column:1/-1;justify-self:start;background:var(--xa);color:var(--xai);border:0;padding:16px 28px;font:600 15.5px var(--xfb);border-radius:var(--xr);cursor:pointer;letter-spacing:.02em}
+.x-note{grid-column:1/-1;font:400 14px/1.5 var(--xfb);background:var(--xs2);color:var(--xi);padding:12px 14px;border-left:3px solid var(--xa);margin:0}
+.x-note[hidden]{display:none}
+@media (max-width:1100px){.x-view{--n:2}}
+.x-view.n1{--n:1}.x-view.n2{--n:2}.x-view.n1 .x-card{max-width:760px}.x-view.n1 .x-card p{font-size:17px}
+@media (max-width:900px){.x-ab,.x-rv,.x-wy,.x-fm{grid-template-columns:1fr;gap:40px}.x-ab-img{max-width:620px}}
+@media (max-width:640px){.x-sec{padding:66px 20px}.x-view,.x-view.n2{--n:1}.x-f{grid-template-columns:1fr;padding:22px}.x-wcs{grid-template-columns:1fr}.x-wc{padding:24px 20px;display:grid;grid-template-columns:42px 1fr;gap:4px 16px;text-align:left;align-items:start}.x-wc svg{margin:2px 0 0;grid-row:span 2;width:36px;height:36px}.x-cc{left:14px;right:14px;padding:20px 16px}.x-ab-img{padding-bottom:84px}.x-score b{font-size:54px}}
+.x-h{font-stretch:118%;text-transform:uppercase;font-weight:850}</style>
+</head>
+<body id="top">
+<div class="preview">Concept preview: a free website design made for City Towing. Not yet the official site.</div>
+<nav><div class="nav"><a class="brand" href="#top" aria-label="City Towing home"><span class="ct-mark">CITY<b>TOWING</b></span></a>
+<div class="links"><a href="#services">Services</a><a href="#fleet">Trucks</a><a href="#reviews">Reviews</a><a href="#visit">Location</a><a href="#contact">Get help</a></div><a class="call" href="tel:+19093814418">Call<span class="cn"> (909) 381-4418</span></a><button class="tog" aria-expanded="false" aria-label="Open menu">Menu</button></div></nav>
+<header class="hero">
+ <div class="h-txt"><div class="live" data-r="u"><i></i>Open 24 hours, 7 days a week</div>
+  <h1 data-r="u" style="--d:60ms">City <span>Towing</span></h1>
+  <p data-r="u" style="--d:120ms">Towing and roadside help in San Bernardino, day or night.</p>
+  <a class="bigcall" data-r="u" style="--d:180ms" href="tel:+19093814418"><small>Dispatch, any hour</small><strong>(909) 381-4418</strong></a></div>
+ <div class="h-img"><img src="img/p2.jpg" alt="City Towing flatbed hauling a Cybertruck"></div>
+</header>
+<div class="haz" aria-hidden="true"></div>
+<div class="mq" aria-hidden="true"><div><span>Open 24 hours</span><span>Flatbed towing</span><span>Jump starts</span><span>San Bernardino</span><span>530 W 10th St</span><span>(909) 381-4418</span><span>Open 24 hours</span><span>Flatbed towing</span><span>Jump starts</span><span>San Bernardino</span><span>530 W 10th St</span><span>(909) 381-4418</span></div></div>
+<section class="svc" id="services"><div class="wrap">
+ <h2 data-r="u">Services</h2>
+ <div class="row" data-r="u"><div class="k">24/7</div><div><h3>Towing</h3><p>Broken down, stuck in a parking garage or done driving for the night. Call and a truck is dispatched, any hour.</p></div><img src="img/p1.jpg" alt="White City Towing truck with the phone number on the door" loading="lazy"></div>
+ <div class="row" data-r="u"><div class="k">Flatbed</div><div><h3>Flatbed transport</h3><p>Low cars, classics and EVs ride on the bed, not on their wheels. The trucks have hauled everything from a Supra to a 1930s coupe.</p></div><img src="img/p4.jpg" alt="White Supra loaded onto a flatbed inside a garage" loading="lazy"></div>
+ <div class="row" data-r="u"><div class="k">Roadside</div><div><h3>Jump starts &amp; roadside help</h3><p>They'll try to get you back on the road. When one car needed more than a jump, the driver gave the owner a courtesy ride to work.</p></div><img src="img/p6.jpg" alt="Tow truck with its lights on at night" loading="lazy"></div>
+</div></section>
+<section class="fleet" id="fleet"><div class="wrap"><h2 data-r="u">The trucks</h2>
+ <div class="strip">
+  <figure class="t" data-r="s"><img src="img/p8.jpg" alt="Yellow City Towing flatbed" loading="lazy"></figure>
+  <figure data-r="s" style="--d:60ms"><img src="img/p5.jpg" alt="Vintage teal coupe on a flatbed" loading="lazy"></figure>
+  <figure data-r="s" style="--d:120ms"><img src="img/p3.jpg" alt="Flatbed with a van at sunset" loading="lazy"></figure>
+  <figure data-r="s" style="--d:180ms"><img src="img/p7.jpg" alt="Yellow flatbed by a rail yard" loading="lazy"></figure>
+  <figure data-r="s" style="--d:240ms"><img src="img/p2.jpg" alt="Yellow flatbed with a Cybertruck" loading="lazy"></figure>
+ </div></div></section>
+
+<!--x:start-->
+<section class="x-sec x-about" id="about"><div class="x-w x-ab">
+<div class="x-ab-img" data-r="l"><img src="img/p3.jpg" alt="City Towing flatbed at sunset" loading="lazy"><div class="x-cc"><span>San Bernardino towing, 24/7</span><b>Call for more information today</b><a href="tel:+19093814418">(909) 381-4418</a></div></div>
+<div class="x-ab-txt" data-r="r"><div class="x-eye">Serving San Bernardino and nearby</div><h2 class="x-h">Stuck at 2 AM? Same number.</h2><p>City Towing is based on W 10th St in San Bernardino and is open 24 hours a day, seven days a week.</p><p>Customers keep mentioning the same things: the truck shows up quickly, the driver keeps you updated, and the price is fair.</p><p class="x-strong">Dispatch, any hour: (909) 381-4418.</p></div>
+</div></section>
+<section class="x-sec x-rev" id="reviews"><div class="x-w x-rv">
+<div data-r="l"><div class="x-eye">Reviews</div><h2 class="x-h">Reviews from Google</h2><div class="x-score"><b>4.0</b><div><div class="x-stars">★★★★★</div><small>180 Google reviews</small></div></div><div class="x-arrows"><button class="x-prev" aria-label="Previous review">&larr;</button><button class="x-next" aria-label="Next review">&rarr;</button></div></div>
+<div class="x-view" data-r="r"><div class="x-track"><article class="x-card"><i class="x-av">J</i><h3>“Arrived quickly”</h3><div class="x-st">★★★★★</div><time>a month ago · Google</time><p>My Tesla decided it wasn&#x27;t going anywhere late at night while I was stuck in a casino parking garage. Anthony was dispatched to help and arrived quickly, communicated with me throughout the process, and was extremely professional.</p><strong>John Dahmen</strong></article><article class="x-card"><i class="x-av">E</i><h3>“Incredible service”</h3><div class="x-st">★★★★★</div><time>3 months ago · Google</time><p>They arrived quickly, communicated clearly the entire time, and handled everything with total professionalism. Fair pricing and super reliable. Will definitely call them again if needed!</p><strong>Eseta Lulai</strong></article><article class="x-card"><i class="x-av">D</i><h3>“Above and beyond”</h3><div class="x-st">★★★★★</div><time>3 months ago · Google</time><p>I thought all I needed was a jump. These guys took the time to go above and beyond to see if they could get my car back on the road. Not only was I given a courtesy ride to work on time!!! But I felt good knowing my car was in good hands.</p><strong>daniela castro</strong></article><article class="x-card"><i class="x-av">A</i><h3>“Fast, professional, and reliable”</h3><div class="x-st">★★★★★</div><time>3 months ago · Google</time><p>The staff was respectful, helpful, and handled everything with care. Their prices are very reasonable they made a stressful situation much easier. Definitely recommend their service!</p><strong>Aiaraisa Sosenepepe</strong></article></div></div>
+</div></section>
+<section class="x-sec x-why"><div class="x-w x-wy">
+<div class="x-wy-txt" data-r="l"><div class="x-eye">Why trust us</div><h2 class="x-h">Why drivers call City Towing</h2><p>When you&#x27;re stranded, you want someone who picks up, shows up and tells you what&#x27;s happening. That&#x27;s what the recent reviews describe.</p><ul class="x-list"><li>Open 24 hours, 7 days a week</li><li>180 Google reviews</li><li>Flatbed towing and roadside help</li><li>530 W 10th St, San Bernardino</li></ul></div>
+<div class="x-wcs"><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Any hour</h3><p>Open 24 hours, every day.</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg><h3>Quick arrival</h3><p>&quot;They arrived quickly.&quot;</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg><h3>Kept in the loop</h3><p>&quot;Communicated clearly the entire time.&quot;</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><h3>Fair prices</h3><p>&quot;Their prices are very reasonable.&quot;</p></div></div>
+</div></section>
+<section class="x-sec x-form" id="contact"><div class="x-w x-fm">
+<div class="x-fm-side" data-r="l"><div class="x-eye">Contact</div><h2 class="x-h">Connect with us today</h2><p>Not an emergency? Send the details and they&#x27;ll call you back. If you&#x27;re stranded right now, call.</p><a class="x-big" href="tel:+19093814418">(909) 381-4418</a><small>Open 24 hours, 7 days</small></div>
+<form class="x-f" data-r="r" novalidate>
+<label>First name<input name="first" autocomplete="given-name"></label><label>Last name<input name="last" autocomplete="family-name"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label>Email<input name="email" type="email" autocomplete="email"></label>
+<label class="x-full">Address<input name="address" autocomplete="street-address"></label><label class="x-full">Year, make &amp; model<input name="car"></label><label class="x-full">What do you need?<select name="service"><option>Tow</option><option>Flatbed transport</option><option>Jump start</option><option>Roadside help</option><option>Something else</option></select></label>
+<label class="x-full">How can we help?<textarea name="msg"></textarea></label>
+<button type="submit">Send message</button>
+<p class="x-note" hidden>This is a preview. On the finished site, this form sends straight to City Towing.</p>
+</form>
+</div></section>
+<!--x:end-->
+<section class="visit" id="visit"><div class="wrap vg">
+ <div data-r="u"><h2>Open 24 hours, every day</h2><p class="addr">Open 24 hours a day, 7 days a week.</p>
+  <a class="tel" href="tel:+19093814418">(909) 381-4418</a><p class="addr">530 W 10th St, San Bernardino, CA 92410</p>
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=City%20Towing%2C%20530%20W%2010th%20St%2C%20San%20Bernardino%2C%20CA%2092410" target="_blank" rel="noopener">Get directions</a></div>
+ <iframe class="map" data-r="s" loading="lazy" title="Map to City Towing" src="https://maps.google.com/maps?q=City%20Towing%2C%20530%20W%2010th%20St%2C%20San%20Bernardino%2C%20CA%2092410&z=15&output=embed"></iframe>
+</div></section>
+<footer>City Towing · 530 W 10th St, San Bernardino, CA 92410 · <a href="tel:+19093814418">(909) 381-4418</a></footer>
+<script>
+(()=>{const n=document.querySelector('nav'),t=document.querySelector('.tog');if(t){t.addEventListener('click',()=>{const o=n.classList.toggle('open');t.setAttribute('aria-expanded',o)});n.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');t.setAttribute('aria-expanded',false)}))}
+const d=new Date().getDay();document.querySelectorAll('.hrs [data-day="'+d+'"]').forEach(e=>e.classList.add('today'));
+const R=[...document.querySelectorAll('[data-r]')];const c=()=>{const h=innerHeight;R.forEach(e=>{if(e.getBoundingClientRect().top<h*.94)e.classList.add('in')})};addEventListener('scroll',c,{passive:true});addEventListener('resize',c);addEventListener('load',c);c();setTimeout(()=>R.forEach(e=>e.classList.add('in')),4000)})();
+</script>
+<script id="x-mod">
+(()=>{const v=document.querySelector('.x-view');if(!v)return;const t=v.querySelector('.x-track'),cs=[...t.children],ar=document.querySelector('.x-arrows');let i=0,tm;
+const n=()=>parseInt(getComputedStyle(v).getPropertyValue('--n'))||1;
+const go=d=>{const max=cs.length-n();if(ar)ar.style.display=max>0?'':'none';if(max<=0){i=0;t.style.transform='';return}i=(i+d+max+1)%(max+1);t.style.transform='translateX('+(-cs[i].offsetLeft)+'px)'};
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const start=()=>{clearInterval(tm);if(!rm)tm=setInterval(()=>go(1),5200)};
+document.querySelector('.x-prev')?.addEventListener('click',()=>{go(-1);start()});
+document.querySelector('.x-next')?.addEventListener('click',()=>{go(1);start()});
+v.addEventListener('mouseenter',()=>clearInterval(tm));v.addEventListener('mouseleave',start);
+let sx=0;v.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;clearInterval(tm)},{passive:true});
+v.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(dx<0?1:-1);start()});
+addEventListener('resize',()=>go(0));go(0);start()})();
+document.querySelectorAll('.x-f').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.x-note').hidden=false;f.querySelector('button').textContent='Preview only';}));
+</script>
+</body>
+</html>

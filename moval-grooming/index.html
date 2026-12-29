@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MoVal Dog Grooming · Moreno Valley</title>
+<meta name="description" content="MoVal Dog Grooming on Perris Blvd, Moreno Valley. Full grooms, baths and nail trims. Mon–Sat.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f7f4;--ink:#1d2b2a;--mut:#5e706d;--acc:#5f8f2c;--acc-ink:#fff;--line:#d7e3df;--fd:"Young Serif",serif;--fb:"Nunito Sans",sans-serif;--nav-bg:rgba(244,247,244,.95);--nav-ink:#1d2b2a;--nav-line:#d7e3df;--pv-bg:#1d2b2a;--pv-ink:#e8f1ee;--btn-r:12px;--img-r:16px}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip;-webkit-text-size-adjust:100%}
+body{font-family:var(--fb);color:var(--ink);background:var(--bg);line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+::selection{background:var(--acc);color:var(--acc-ink)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+a{text-underline-offset:.18em}
+.preview{background:var(--pv-bg,#f3f1ec);color:var(--pv-ink,#3a3a3a);font:500 12.5px/1.4 var(--fb);text-align:center;padding:7px 14px}
+nav{position:sticky;top:0;z-index:30;background:var(--nav-bg);color:var(--nav-ink);border-bottom:1px solid var(--nav-line,transparent)}
+.nav{max-width:1200px;margin:auto;display:flex;align-items:center;gap:26px;padding:14px 24px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;line-height:1}
+.links{display:flex;gap:26px;margin-left:auto;font-size:14.5px;font-weight:500}
+.links a{text-decoration:none;opacity:.86;transition:opacity .2s ease}
+.call{text-decoration:none;white-space:nowrap;font-weight:600;font-size:14.5px;padding:10px 16px;border-radius:var(--btn-r,0);background:var(--acc);color:var(--acc-ink);transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.call:active,.btn:active{transform:scale(.97)}
+.tog{display:none;margin-left:auto;background:none;border:1px solid currentColor;color:inherit;padding:8px 13px;font:600 13px var(--fb);border-radius:var(--btn-r,0)}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:var(--btn-r,0);background:var(--acc);color:var(--acc-ink);transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+@media (hover:hover) and (pointer:fine){.links a:hover{opacity:1}.btn:hover,.call:hover{filter:brightness(1.06)}}
+.wrap{max-width:1200px;margin:auto}
+section{padding:96px 24px}
+h1,h2,h3{text-wrap:balance}
+h2{font-family:var(--fd);font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.02em;margin-bottom:34px}
+.visit{background:var(--v-bg,var(--bg));color:var(--v-ink,var(--ink))}
+.vg{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
+.hrs{margin:6px 0 28px;max-width:440px}
+.hrs div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.hrs div.today{font-weight:700}
+.tel{font-family:var(--fd);font-size:clamp(32px,3.6vw,46px);line-height:1.1;text-decoration:none;display:block;margin:4px 0 8px;letter-spacing:-.01em}
+.addr{color:var(--mut);margin-bottom:26px;max-width:42ch}
+.map{width:100%;aspect-ratio:4/3;border:0;border-radius:var(--img-r,0);filter:var(--map-f,none)}
+footer{padding:30px 24px;text-align:center;font-size:13px;color:var(--mut);border-top:1px solid var(--line);background:var(--f-bg,var(--bg))}
+[data-r]{opacity:0;transition:opacity .42s cubic-bezier(.23,1,.32,1),transform .45s cubic-bezier(.23,1,.32,1);transition-delay:var(--d,0ms)}
+[data-r=u]{transform:translateY(18px)}[data-r=l]{transform:translateX(-26px)}[data-r=r]{transform:translateX(26px)}[data-r=s]{transform:scale(.96)}
+[data-r].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){[data-r]{transform:none!important;transition:opacity .3s ease}*{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+@media (max-width:860px){
+ .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--nav-bg);padding:6px 24px 16px;border-bottom:1px solid var(--line)}
+ .links a{padding:12px 0;border-bottom:1px solid var(--line)}
+ nav.open .links{display:flex}
+ .tog{display:block}.call{padding:9px 12px;font-size:13.5px}
+ .nav{gap:12px;position:relative}
+ section{padding:72px 20px}
+ .vg{grid-template-columns:1fr;gap:36px}
+}
+@media (max-width:860px){.call{margin-left:auto}.tog{margin-left:0}}
+@media (max-width:520px){.call .cn{display:none}.call,.tog{flex-shrink:0;white-space:nowrap}}
+
+
+.mv-mark{font:400 27px/1 "Young Serif";color:#2f6e68}
+.mv-sub{font:800 10.5px "Nunito Sans";letter-spacing:.22em;text-transform:uppercase;color:var(--acc)}
+h2{font-weight:400;letter-spacing:-.02em}
+.hero{background:#9fd8d3;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='%237fbdb7'%3E%3Cellipse cx='30' cy='38' rx='7' ry='6'/%3E%3Ccircle cx='21' cy='28' r='3'/%3E%3Ccircle cx='27' cy='23' r='3'/%3E%3Ccircle cx='34' cy='23' r='3'/%3E%3Ccircle cx='40' cy='28' r='3'/%3E%3Cellipse cx='88' cy='94' rx='7' ry='6'/%3E%3Ccircle cx='79' cy='84' r='3'/%3E%3Ccircle cx='85' cy='79' r='3'/%3E%3Ccircle cx='92' cy='79' r='3'/%3E%3Ccircle cx='98' cy='84' r='3'/%3E%3C/g%3E%3C/svg%3E");opacity:.55}
+.hero .hin{position:relative;max-width:1200px;margin:auto;padding:60px 24px 70px;display:grid;grid-template-columns:.95fr 1.05fr;gap:52px;align-items:center}
+.hero h1{font:400 clamp(46px,5.8vw,82px)/1 "Young Serif";letter-spacing:-.025em;color:#16302d}
+.hero p{font-size:18.5px;color:#24403c;max-width:40ch;margin:22px 0 30px}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap}
+.hero .btn.o{color:#16302d}
+.mosaic{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:12px;height:clamp(380px,52vh,520px)}
+.mosaic figure{border-radius:16px;overflow:hidden;background:#cfe9e6;box-shadow:0 18px 36px -22px rgba(22,48,45,.5)}
+.mosaic .big{grid-row:span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.bow{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;background:#fff;padding:7px 14px;border-radius:999px;font-weight:700;font-size:14px;color:#16302d}
+.bow svg{width:22px;height:14px}
+.services .g{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.services .it{background:#fff;border-radius:16px;padding:26px 22px;box-shadow:0 1px 0 var(--line),0 14px 28px -22px rgba(22,48,45,.35)}
+.services h3{font:400 23px/1.15 "Young Serif";margin-bottom:8px}
+.services p{color:var(--mut);font-size:15.5px}
+.services .lady{margin-top:26px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;background:#e4f2ef;border-radius:16px;padding:22px 26px}
+.services .lady img{width:110px;height:110px;border-radius:50%;object-fit:cover;object-position:center 30%}
+.services .lady b{font:400 21px "Young Serif";display:block;margin-bottom:4px}
+.pups{background:#e9f1ee}
+.wall{columns:4 220px;column-gap:14px}
+.wall figure{break-inside:avoid;margin-bottom:14px;border-radius:16px;overflow:hidden;background:#fff}
+.wall img{width:100%}
+@media (max-width:860px){.hero .hin{grid-template-columns:1fr;padding:40px 20px 52px;gap:34px}.mosaic{height:360px}.services .g{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.services .g{grid-template-columns:1fr}.mosaic{height:300px}}
+
+</style>
+<style id="x-mod">:root{--xb:#f4f7f4;--xs:#ffffff;--xs2:#ffffff;--xi:#1d2b2a;--xm:#5e706d;--xa:#5f8f2c;--xai:#fff;--xac:#9fd8d3;--xd:#16302d;--xdi:#eef6f4;--xdm:#a9c3bf;--xl:#d7e3df;--xfd:"Young Serif",serif;--xfb:"Nunito Sans",sans-serif;--xr:16px;--xin:#fff}
+html,body{overflow-x:clip}
+.x-sec{padding:92px 24px}
+.x-w{max-width:1180px;margin:auto}
+.x-eye{font:600 12.5px/1.3 var(--xfb);letter-spacing:.14em;text-transform:uppercase;color:var(--xm);margin-bottom:12px}
+.x-h{font-family:var(--xfd);font-size:clamp(30px,3.7vw,48px);line-height:1.06;margin:0 0 22px;letter-spacing:-.01em;color:inherit}
+.x-about{background:var(--xb);color:var(--xi)}
+.x-ab{display:grid;grid-template-columns:1fr 1.05fr;gap:72px;align-items:center}
+.x-ab-img{position:relative;padding-bottom:78px}
+.x-ab-img img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--xr)}
+.x-cc{position:absolute;left:32px;right:32px;bottom:0;background:var(--xs);color:var(--xi);padding:26px 28px 24px;text-align:center;box-shadow:0 22px 48px rgba(0,0,0,.18);border-radius:var(--xr);border:1px solid var(--xl)}
+.x-cc span{display:block;font:500 13px var(--xfb);letter-spacing:.1em;text-transform:uppercase;color:var(--xm)}
+.x-cc b{display:block;font:500 21px/1.25 var(--xfd);margin:6px 0 8px}
+.x-cc a{font:700 clamp(26px,2.6vw,34px)/1.1 var(--xfd);color:var(--xac);text-decoration:none;letter-spacing:-.01em}
+.x-ab-txt p{font:400 17px/1.75 var(--xfb);color:var(--xm);margin:0 0 16px}
+.x-ab-txt p.x-strong{color:var(--xi);font-weight:600}
+.x-rev{background:var(--xs2);color:var(--xi);overflow:hidden}
+.x-rv{display:grid;grid-template-columns:290px 1fr;gap:56px;align-items:center}
+.x-score{display:flex;align-items:center;gap:14px;margin:4px 0 6px}
+.x-score b{font:700 66px/1 var(--xfd)}
+.x-stars{color:#f2b01e;font-size:19px;letter-spacing:3px;line-height:1}
+.x-score small{display:block;font:500 14px var(--xfb);color:var(--xm);margin-top:6px;letter-spacing:0}
+.x-arrows{display:flex;gap:10px;margin-top:28px}
+.x-arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--xi);background:transparent;color:var(--xi);font-size:18px;cursor:pointer;transition:background .2s,color .2s}
+.x-arrows button:hover{background:var(--xi);color:var(--xs2)}
+.x-view{--n:3;overflow:hidden;padding:26px 2px 8px;margin:-26px -2px -8px}
+.x-track{display:flex;gap:20px;transition:transform .8s cubic-bezier(.65,0,.25,1)}
+.x-card{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:38px 26px 24px;position:relative;display:flex;flex-direction:column;min-height:300px}
+.x-av{position:absolute;top:-22px;left:50%;transform:translateX(-50%);width:44px;height:44px;border-radius:50%;background:var(--xa);color:var(--xai);display:grid;place-items:center;font:700 18px var(--xfb);font-style:normal;border:3px solid var(--xs2)}
+.x-card h3{font:600 20px/1.25 var(--xfd);text-align:center;margin:6px 0 8px;color:var(--xi)}
+.x-card .x-st{text-align:center;color:#f2b01e;font-size:13px;letter-spacing:2px}
+.x-card time{display:block;text-align:center;font:400 13px var(--xfb);color:var(--xm);margin:2px 0 14px}
+.x-card p{font:400 15px/1.65 var(--xfb);color:var(--xm);flex:1;margin:0}
+.x-card strong{display:block;text-align:right;margin-top:18px;font:600 15px var(--xfb);color:var(--xi)}
+.x-ph{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));margin:0;position:relative;border-radius:var(--xr);overflow:hidden;background:var(--xd);aspect-ratio:4/5}
+.x-ph img{width:100%;height:100%;object-fit:cover}
+.x-ph figcaption{position:absolute;left:12px;bottom:12px;background:var(--xd);color:var(--xdi);font:500 12.5px var(--xfb);padding:6px 10px;border-radius:calc(var(--xr)/2)}
+.x-why{background:var(--xd);color:var(--xdi)}
+.x-wy{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+.x-why .x-eye{color:var(--xdm)}
+.x-wy-txt>p{font:400 16.5px/1.75 var(--xfb);color:var(--xdm);margin:0 0 22px;max-width:520px}
+.x-list{list-style:none;margin:0;padding:0;max-width:520px}
+.x-list li{padding:12px 0 12px 30px;position:relative;border-top:1px solid rgba(255,255,255,.14);font:500 15.5px var(--xfb)}
+.x-list li:before{content:"";position:absolute;left:2px;top:17px;width:11px;height:11px;background:var(--xa);transform:rotate(45deg)}
+.x-wcs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.x-wc{background:var(--xs);color:var(--xi);padding:32px 24px 28px;text-align:center;border-radius:var(--xr);border:1px solid var(--xl)}
+.x-wc svg{width:42px;height:42px;stroke:var(--xac);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;display:block;margin:0 auto 16px}
+.x-wc h3{font:600 20px/1.2 var(--xfd);margin:0 0 8px;color:var(--xi)}
+.x-wc p{font:400 14.5px/1.55 var(--xfb);color:var(--xm);margin:0}
+.x-form{background:var(--xb);color:var(--xi)}
+.x-fm{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.x-fm-side>p{font:400 16.5px/1.75 var(--xfb);color:var(--xm);margin:0 0 26px}
+.x-big{display:inline-block;font:700 30px/1.1 var(--xfd);text-decoration:none;color:var(--xi);margin-bottom:6px}
+.x-fm-side small{display:block;font:500 14px var(--xfb);color:var(--xm)}
+.x-f{background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;box-shadow:0 20px 50px rgba(0,0,0,.06)}
+.x-f label{display:flex;flex-direction:column;gap:7px;font:600 13.5px var(--xfb);color:var(--xi)}
+.x-f .x-full{grid-column:1/-1}
+.x-f input,.x-f select,.x-f textarea{font:400 15px var(--xfb);padding:13px 14px;border:1px solid var(--xl);border-radius:calc(var(--xr)/1.5);background:var(--xin);color:var(--xi);width:100%;box-sizing:border-box}
+.x-f input:focus,.x-f select:focus,.x-f textarea:focus{outline:2px solid var(--xac);outline-offset:1px}
+.x-f textarea{min-height:112px;resize:vertical}
+.x-f button{grid-column:1/-1;justify-self:start;background:var(--xa);color:var(--xai);border:0;padding:16px 28px;font:600 15.5px var(--xfb);border-radius:var(--xr);cursor:pointer;letter-spacing:.02em}
+.x-note{grid-column:1/-1;font:400 14px/1.5 var(--xfb);background:var(--xs2);color:var(--xi);padding:12px 14px;border-left:3px solid var(--xa);margin:0}
+.x-note[hidden]{display:none}
+@media (max-width:1100px){.x-view{--n:2}}
+.x-view.n1{--n:1}.x-view.n2{--n:2}.x-view.n1 .x-card{max-width:760px}.x-view.n1 .x-card p{font-size:17px}
+@media (max-width:900px){.x-ab,.x-rv,.x-wy,.x-fm{grid-template-columns:1fr;gap:40px}.x-ab-img{max-width:620px}}
+@media (max-width:640px){.x-sec{padding:66px 20px}.x-view,.x-view.n2{--n:1}.x-f{grid-template-columns:1fr;padding:22px}.x-wcs{grid-template-columns:1fr}.x-wc{padding:24px 20px;display:grid;grid-template-columns:42px 1fr;gap:4px 16px;text-align:left;align-items:start}.x-wc svg{margin:2px 0 0;grid-row:span 2;width:36px;height:36px}.x-cc{left:14px;right:14px;padding:20px 16px}.x-ab-img{padding-bottom:84px}.x-score b{font-size:54px}}
+.x-h{font-weight:400}</style>
+</head>
+<body id="top">
+<div class="preview">Concept preview: a free website design made for MoVal Dog Grooming. Not yet the official site.</div>
+<nav><div class="nav"><a class="brand" href="#top" aria-label="MoVal Dog Grooming home"><span class="mv-mark">MoVal</span><span class="mv-sub">Dog Grooming</span></a>
+<div class="links"><a href="#services">Services</a><a href="#pups">Fresh pups</a><a href="#reviews">Reviews</a><a href="#visit">Hours</a><a href="#contact">Book</a></div><a class="call" href="tel:+19514724522">Call<span class="cn"> (951) 472-4522</span></a><button class="tog" aria-expanded="false" aria-label="Open menu">Menu</button></div></nav>
+<header class="hero"><div class="hin">
+ <div><div class="bow" data-r="u"><svg viewBox="0 0 22 14" aria-hidden="true"><path d="M11 7L2 1v12zM11 7l9-6v12z" fill="#c8302c"/><circle cx="11" cy="7" r="2.4" fill="#9c1f1c"/></svg>Mon–Sat on Perris Blvd</div>
+  <h1 data-r="u" style="--d:60ms">Clean, calm grooming in Moreno Valley.</h1>
+  <p data-r="u" style="--d:120ms">Lady and her team are known for handling hyper pups, nervous first-timers and nail-shy feet with patience.</p>
+  <div class="cta" data-r="u" style="--d:180ms"><a class="btn" href="#contact">Book a groom</a><a class="btn o" href="tel:+19514724522">(951) 472-4522</a></div></div>
+ <div class="mosaic"><figure class="big" data-r="s"><img src="img/p1.jpg" alt="White terrier with a red bandana after a groom"></figure><figure data-r="s" style="--d:80ms"><img src="img/p5.jpg" alt="Fluffy Pomeranian in a red bow tie"></figure><figure data-r="s" style="--d:160ms"><img src="img/p2.jpg" alt="Grey poodle with a fresh teddy cut"></figure></div>
+</div></header>
+<section class="services" id="services"><div class="wrap"><h2 data-r="u">Services</h2>
+ <div class="g">
+  <div class="it" data-r="u"><h3>Full groom</h3><p>Bath, haircut and brush-out. Dogs leave "cute, clean, and happy."</p></div>
+  <div class="it" data-r="u" style="--d:60ms"><h3>Hyper &amp; nervous dogs</h3><p>The team keeps the room calm, even for the wild ones.</p></div>
+  <div class="it" data-r="u" style="--d:120ms"><h3>Nail trims</h3><p>Even for the foot-sensitive ones.</p></div>
+  <div class="it" data-r="u" style="--d:180ms"><h3>First grooms</h3><p>Puppies and first-timers get extra patience.</p></div>
+ </div>
+ <div class="lady" data-r="u"><img src="img/p8.jpg" alt="The grooming room with paw-print walls" loading="lazy"><div><b>Ask for Lady</b>The head groomer. "Normally my dog acts super crazy and hyper but Lady handled her with ease."</div></div>
+</div></section>
+<section class="pups" id="pups"><div class="wrap"><h2 data-r="u">Fresh from the table</h2>
+ <div class="wall">
+  <figure data-r="u"><img src="img/p3.jpg" alt="Fluffy doodle in a tie" loading="lazy"></figure>
+  <figure data-r="u"><img src="img/p4.jpg" alt="Shih tzu with a clean cut" loading="lazy"></figure>
+  <figure data-r="u"><img src="img/p6.jpg" alt="Schnauzer mix on the grooming table" loading="lazy"></figure>
+  <figure data-r="u"><img src="img/p9.jpg" alt="Tan dog in a bow tie" loading="lazy"></figure>
+  <figure data-r="u"><img src="img/p7.jpg" alt="White terrier in a red bandana" loading="lazy"></figure>
+  <figure data-r="u"><img src="img/p2.jpg" alt="Grey poodle with a bandana" loading="lazy"></figure>
+  <figure data-r="u"><img src="img/p8.jpg" alt="Grooming room with green paw-print wall" loading="lazy"></figure>
+  <figure data-r="u"><img src="img/p5.jpg" alt="Pomeranian in a red bow tie" loading="lazy"></figure>
+ </div></div></section>
+
+<!--x:start-->
+<section class="x-sec x-about" id="about"><div class="x-w x-ab">
+<div class="x-ab-img" data-r="l"><img src="img/p9.jpg" alt="Tan dog in a bow tie after a groom" loading="lazy"><div class="x-cc"><span>Moreno Valley dog grooming</span><b>Call for more information today</b><a href="tel:+19514724522">(951) 472-4522</a></div></div>
+<div class="x-ab-txt" data-r="r"><div class="x-eye">Serving Moreno Valley and nearby</div><h2 class="x-h">First groom? They&#x27;ve got it.</h2><p>MoVal Dog Grooming is a grooming salon on Perris Blvd with teal walls, a paw-print room and a team led by head groomer Lady.</p><p>Owners bring first-timers, hyper pups and foot-sensitive dogs, and say the calm room helps them relax.</p><p class="x-strong">Book a groom: (951) 472-4522.</p></div>
+</div></section>
+<section class="x-sec x-rev" id="reviews"><div class="x-w x-rv">
+<div data-r="l"><div class="x-eye">Reviews</div><h2 class="x-h">Reviews from Google</h2><div class="x-score"><b>4.6</b><div><div class="x-stars">★★★★★</div><small>27 Google reviews</small></div></div><div class="x-arrows"><button class="x-prev" aria-label="Previous review">&larr;</button><button class="x-next" aria-label="Next review">&rarr;</button></div></div>
+<div class="x-view" data-r="r"><div class="x-track"><article class="x-card"><i class="x-av">E</i><h3>“Calm and welcoming”</h3><div class="x-st">★★★★★</div><time>a year ago · Google</time><p>This was my dog Whiskey&#x27;s first time here. From the moment we walked in, the energy was calm and welcoming, which helped Whiskey feel relaxed right away. Lady did such a wonderful job grooming him, he came out looking and smelling amazing!</p><strong>Erica Pedroza</strong></article><article class="x-card"><i class="x-av">R</i><h3>“Handled them like champs”</h3><div class="x-st">★★★★★</div><time>2 years ago · Google</time><p>Today was the first time my boys have had a professional grooming and the staff handled them like champs! One of my boys is very hyperactive and they still were able to get him a full service. My other boy is foot sensitive, but they were able to trim his nails anyways.</p><strong>Rho Wakefield</strong></article><article class="x-card"><i class="x-av">C</i><h3>“Cute, clean, and happy”</h3><div class="x-st">★★★★★</div><time>7 months ago · Google</time><p>I&#x27;ve been bringing my chihuahua and my shih tzu/yorkie mix here since I moved to the area. They&#x27;ve always taken such good care of my babies. My dogs always come back looking so cute, clean, and happy.</p><strong>Carolyn Ramirez</strong></article><article class="x-card"><i class="x-av">A</i><h3>“Great with crazy dogs”</h3><div class="x-st">★★★★★</div><time>2 years ago · Google</time><p>Normally my dog acts super crazy and hyper but Lady the head groomer handled her with ease. She is great with crazy dogs. We will definitely be back!!!</p><strong>Andrew Modesti</strong></article><article class="x-card"><i class="x-av">Y</i><h3>“A forever dog groomer”</h3><div class="x-st">★★★★★</div><time>2 years ago · Google</time><p>This is mine and my dog Mylo&#x27;s first time at a groomers and it was the best experience I could ever ask for. I&#x27;m so very happy I have found a forever dog groomer for my little boy!</p><strong>Yvette Castro</strong></article></div></div>
+</div></section>
+<section class="x-sec x-why"><div class="x-w x-wy">
+<div class="x-wy-txt" data-r="l"><div class="x-eye">Why trust us</div><h2 class="x-h">Why Moreno Valley trusts MoVal</h2><p>Owners keep using the same words: calm, patient and caring, even with dogs that are nervous or wild.</p><ul class="x-list"><li>4.6 stars from 27 Google reviews</li><li>Head groomer Lady</li><li>Mon–Fri 8–5 · Sat 9–5</li><li>16110 Perris Blvd, Ste K</li></ul></div>
+<div class="x-wcs"><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-4.9-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.1 12 20 12 20z"/></svg><h3>They care</h3><p>&quot;You can tell she and the rest of her team truly care.&quot;</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v5M12 16v5M3 12h5M16 12h5M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/></svg><h3>Calm room</h3><p>&quot;The energy was calm and welcoming.&quot;</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.7 3 2.4 3.5 5.2"/></svg><h3>First-timers</h3><p>Puppies and first grooms handled with patience.</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="1.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><h3>Flexible</h3><p>Mixed up the date? They still took them in.</p></div></div>
+</div></section>
+<section class="x-sec x-form" id="contact"><div class="x-w x-fm">
+<div class="x-fm-side" data-r="l"><div class="x-eye">Contact</div><h2 class="x-h">Connect with us today</h2><p>Tell them about your dog and the day you&#x27;d like. They&#x27;ll call to confirm.</p><a class="x-big" href="tel:+19514724522">(951) 472-4522</a><small>Mon–Fri 8–5 · Sat 9–5</small></div>
+<form class="x-f" data-r="r" novalidate>
+<label>First name<input name="first" autocomplete="given-name"></label><label>Last name<input name="last" autocomplete="family-name"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label>Email<input name="email" type="email" autocomplete="email"></label>
+<label class="x-full">Dog's name &amp; breed<input name="dog"></label><label class="x-full">What do you need?<select name="service"><option>Full groom</option><option>Bath</option><option>Nail trim</option><option>First groom</option><option>Something else</option></select></label>
+<label class="x-full">How can we help?<textarea name="msg"></textarea></label>
+<button type="submit">Send message</button>
+<p class="x-note" hidden>This is a preview. On the finished site, this form sends straight to MoVal Dog Grooming.</p>
+</form>
+</div></section>
+<!--x:end-->
+<section class="visit" id="visit"><div class="wrap vg">
+ <div data-r="u"><h2>Visit</h2><div class="hrs"><div data-day="1"><span>Monday</span><span>8 AM – 5 PM</span></div><div data-day="2"><span>Tuesday</span><span>8 AM – 5 PM</span></div><div data-day="3"><span>Wednesday</span><span>8 AM – 5 PM</span></div><div data-day="4"><span>Thursday</span><span>8 AM – 5 PM</span></div><div data-day="5"><span>Friday</span><span>8 AM – 5 PM</span></div><div data-day="6"><span>Saturday</span><span>9 AM – 5 PM</span></div><div data-day="0"><span>Sunday</span><span>Closed</span></div></div>
+  <a class="tel" href="tel:+19514724522">(951) 472-4522</a><p class="addr">16110 Perris Blvd, Ste K, Moreno Valley, CA 92551</p>
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=MoVal%20Dog%20Grooming%2C%2016110%20Perris%20Blvd%2C%20Moreno%20Valley%2C%20CA%2092551" target="_blank" rel="noopener">Get directions</a></div>
+ <iframe class="map" data-r="s" loading="lazy" title="Map to MoVal Dog Grooming" src="https://maps.google.com/maps?q=MoVal%20Dog%20Grooming%2C%2016110%20Perris%20Blvd%2C%20Moreno%20Valley%2C%20CA%2092551&z=15&output=embed"></iframe>
+</div></section>
+<footer>MoVal Dog Grooming · 16110 Perris Blvd, Ste K, Moreno Valley, CA 92551 · <a href="tel:+19514724522">(951) 472-4522</a></footer>
+<script>
+(()=>{const n=document.querySelector('nav'),t=document.querySelector('.tog');if(t){t.addEventListener('click',()=>{const o=n.classList.toggle('open');t.setAttribute('aria-expanded',o)});n.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');t.setAttribute('aria-expanded',false)}))}
+const d=new Date().getDay();document.querySelectorAll('.hrs [data-day="'+d+'"]').forEach(e=>e.classList.add('today'));
+const R=[...document.querySelectorAll('[data-r]')];const c=()=>{const h=innerHeight;R.forEach(e=>{if(e.getBoundingClientRect().top<h*.94)e.classList.add('in')})};addEventListener('scroll',c,{passive:true});addEventListener('resize',c);addEventListener('load',c);c();setTimeout(()=>R.forEach(e=>e.classList.add('in')),4000)})();
+</script>
+<script id="x-mod">
+(()=>{const v=document.querySelector('.x-view');if(!v)return;const t=v.querySelector('.x-track'),cs=[...t.children],ar=document.querySelector('.x-arrows');let i=0,tm;
+const n=()=>parseInt(getComputedStyle(v).getPropertyValue('--n'))||1;
+const go=d=>{const max=cs.length-n();if(ar)ar.style.display=max>0?'':'none';if(max<=0){i=0;t.style.transform='';return}i=(i+d+max+1)%(max+1);t.style.transform='translateX('+(-cs[i].offsetLeft)+'px)'};
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const start=()=>{clearInterval(tm);if(!rm)tm=setInterval(()=>go(1),5200)};
+document.querySelector('.x-prev')?.addEventListener('click',()=>{go(-1);start()});
+document.querySelector('.x-next')?.addEventListener('click',()=>{go(1);start()});
+v.addEventListener('mouseenter',()=>clearInterval(tm));v.addEventListener('mouseleave',start);
+let sx=0;v.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;clearInterval(tm)},{passive:true});
+v.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(dx<0?1:-1);start()});
+addEventListener('resize',()=>go(0));go(0);start()})();
+document.querySelectorAll('.x-f').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.x-note').hidden=false;f.querySelector('button').textContent='Preview only';}));
+</script>
+</body>
+</html>

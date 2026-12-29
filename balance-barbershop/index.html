@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Balance Barbershop · Moreno Valley</title>
+<meta name="description" content="Balance Barbershop on Eucalyptus Ave, Moreno Valley. 4.9 stars from 242 Google reviews. Open 7 days.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yellowtail&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fa;--ink:#101a3a;--mut:#5d6684;--acc:#c8302c;--acc-ink:#fff;--line:#dfe3ee;--fd:"Plus Jakarta Sans",sans-serif;--fb:"Plus Jakarta Sans",sans-serif;--nav-bg:rgba(246,247,250,.94);--nav-ink:#101a3a;--nav-line:#dfe3ee;--pv-bg:#101a3a;--pv-ink:#e8ebf4;--btn-r:999px;--img-r:18px}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip;-webkit-text-size-adjust:100%}
+body{font-family:var(--fb);color:var(--ink);background:var(--bg);line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+::selection{background:var(--acc);color:var(--acc-ink)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+a{text-underline-offset:.18em}
+.preview{background:var(--pv-bg,#f3f1ec);color:var(--pv-ink,#3a3a3a);font:500 12.5px/1.4 var(--fb);text-align:center;padding:7px 14px}
+nav{position:sticky;top:0;z-index:30;background:var(--nav-bg);color:var(--nav-ink);border-bottom:1px solid var(--nav-line,transparent)}
+.nav{max-width:1200px;margin:auto;display:flex;align-items:center;gap:26px;padding:14px 24px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;line-height:1}
+.links{display:flex;gap:26px;margin-left:auto;font-size:14.5px;font-weight:500}
+.links a{text-decoration:none;opacity:.86;transition:opacity .2s ease}
+.call{text-decoration:none;white-space:nowrap;font-weight:600;font-size:14.5px;padding:10px 16px;border-radius:var(--btn-r,0);background:var(--acc);color:var(--acc-ink);transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.call:active,.btn:active{transform:scale(.97)}
+.tog{display:none;margin-left:auto;background:none;border:1px solid currentColor;color:inherit;padding:8px 13px;font:600 13px var(--fb);border-radius:var(--btn-r,0)}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:var(--btn-r,0);background:var(--acc);color:var(--acc-ink);transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+@media (hover:hover) and (pointer:fine){.links a:hover{opacity:1}.btn:hover,.call:hover{filter:brightness(1.06)}}
+.wrap{max-width:1200px;margin:auto}
+section{padding:96px 24px}
+h1,h2,h3{text-wrap:balance}
+h2{font-family:var(--fd);font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.02em;margin-bottom:34px}
+.visit{background:var(--v-bg,var(--bg));color:var(--v-ink,var(--ink))}
+.vg{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
+.hrs{margin:6px 0 28px;max-width:440px}
+.hrs div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.hrs div.today{font-weight:700}
+.tel{font-family:var(--fd);font-size:clamp(32px,3.6vw,46px);line-height:1.1;text-decoration:none;display:block;margin:4px 0 8px;letter-spacing:-.01em}
+.addr{color:var(--mut);margin-bottom:26px;max-width:42ch}
+.map{width:100%;aspect-ratio:4/3;border:0;border-radius:var(--img-r,0);filter:var(--map-f,none)}
+footer{padding:30px 24px;text-align:center;font-size:13px;color:var(--mut);border-top:1px solid var(--line);background:var(--f-bg,var(--bg))}
+[data-r]{opacity:0;transition:opacity .42s cubic-bezier(.23,1,.32,1),transform .45s cubic-bezier(.23,1,.32,1);transition-delay:var(--d,0ms)}
+[data-r=u]{transform:translateY(18px)}[data-r=l]{transform:translateX(-26px)}[data-r=r]{transform:translateX(26px)}[data-r=s]{transform:scale(.96)}
+[data-r].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){[data-r]{transform:none!important;transition:opacity .3s ease}*{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+@media (max-width:860px){
+ .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--nav-bg);padding:6px 24px 16px;border-bottom:1px solid var(--line)}
+ .links a{padding:12px 0;border-bottom:1px solid var(--line)}
+ nav.open .links{display:flex}
+ .tog{display:block}.call{padding:9px 12px;font-size:13.5px}
+ .nav{gap:12px;position:relative}
+ section{padding:72px 20px}
+ .vg{grid-template-columns:1fr;gap:36px}
+}
+@media (max-width:860px){.call{margin-left:auto}.tog{margin-left:0}}
+@media (max-width:520px){.call .cn{display:none}.call,.tog{flex-shrink:0;white-space:nowrap}}
+
+
+.bl-mark{font:400 34px/1 Yellowtail;color:#16307a;margin-top:-4px}
+.bl-sub{font:800 10.5px "Plus Jakarta Sans";letter-spacing:.3em;text-transform:uppercase;color:var(--acc)}
+h2{font-weight:800;letter-spacing:-.04em}
+.hero{max-width:1240px;margin:auto;padding:28px 20px 0}
+.hero .ph{position:relative;border-radius:22px;overflow:hidden;height:clamp(360px,58vh,560px)}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:center 60%;transform:scale(1.06);animation:settle 1.1s cubic-bezier(.23,1,.32,1) forwards}
+@keyframes settle{to{transform:none}}
+.card{position:relative;margin:-120px 0 0 48px;max-width:600px;background:#fff;border-radius:20px;padding:36px 38px;box-shadow:0 30px 60px -30px rgba(16,26,58,.35),0 1px 0 var(--line)}
+.card h1{font:800 clamp(38px,4.6vw,60px)/1 "Plus Jakarta Sans";letter-spacing:-.045em}
+.card h1 span{font:400 1.25em/0.8 Yellowtail;letter-spacing:0;color:#16307a;display:inline-block;margin-right:.08em}
+.card p{color:var(--mut);font-size:17.5px;margin:16px 0 26px;max-width:44ch}
+.card .cta{display:flex;gap:10px;flex-wrap:wrap}
+.stats{display:flex;gap:34px;margin-top:26px;padding-top:22px;border-top:1px solid var(--line);font-size:14.5px;color:var(--mut)}
+.stats b{display:block;font-size:22px;color:var(--ink);letter-spacing:-.03em}
+.barbers .g{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.barbers .b{background:#fff;border-radius:18px;padding:28px 26px;box-shadow:0 1px 0 var(--line),0 16px 30px -24px rgba(16,26,58,.3)}
+.barbers .b h3{font-size:24px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px}
+.barbers .b p{color:var(--mut);font-size:15.5px}
+.barbers .b q{display:block;margin-top:14px;font-weight:600;color:#16307a}
+.barbers .note{margin-top:22px;color:var(--mut)}
+.shop{background:#101a3a;color:#eef1f8}
+.shop .g{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-auto-rows:250px;gap:14px}
+.shop figure{border-radius:18px;overflow:hidden}.shop .t{grid-row:span 2}
+.shop img{width:100%;height:100%;object-fit:cover}
+@media (max-width:860px){.card{margin:-70px 12px 0;padding:28px 24px}.stats{gap:22px;flex-wrap:wrap}.barbers .g{grid-template-columns:1fr}.shop .g{grid-template-columns:1fr 1fr;grid-auto-rows:160px}.shop .t{grid-row:span 1;grid-column:span 2}}
+
+</style>
+<style id="x-mod">:root{--xb:#f6f7fa;--xs:#ffffff;--xs2:#ffffff;--xi:#101a3a;--xm:#5d6684;--xa:#c8302c;--xai:#fff;--xac:#ff6b66;--xd:#101a3a;--xdi:#eef1f8;--xdm:#a9b1c9;--xl:#dfe3ee;--xfd:"Plus Jakarta Sans",sans-serif;--xfb:"Plus Jakarta Sans",sans-serif;--xr:18px;--xin:#fff}
+html,body{overflow-x:clip}
+.x-sec{padding:92px 24px}
+.x-w{max-width:1180px;margin:auto}
+.x-eye{font:600 12.5px/1.3 var(--xfb);letter-spacing:.14em;text-transform:uppercase;color:var(--xm);margin-bottom:12px}
+.x-h{font-family:var(--xfd);font-size:clamp(30px,3.7vw,48px);line-height:1.06;margin:0 0 22px;letter-spacing:-.01em;color:inherit}
+.x-about{background:var(--xb);color:var(--xi)}
+.x-ab{display:grid;grid-template-columns:1fr 1.05fr;gap:72px;align-items:center}
+.x-ab-img{position:relative;padding-bottom:78px}
+.x-ab-img img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--xr)}
+.x-cc{position:absolute;left:32px;right:32px;bottom:0;background:var(--xs);color:var(--xi);padding:26px 28px 24px;text-align:center;box-shadow:0 22px 48px rgba(0,0,0,.18);border-radius:var(--xr);border:1px solid var(--xl)}
+.x-cc span{display:block;font:500 13px var(--xfb);letter-spacing:.1em;text-transform:uppercase;color:var(--xm)}
+.x-cc b{display:block;font:500 21px/1.25 var(--xfd);margin:6px 0 8px}
+.x-cc a{font:700 clamp(26px,2.6vw,34px)/1.1 var(--xfd);color:var(--xac);text-decoration:none;letter-spacing:-.01em}
+.x-ab-txt p{font:400 17px/1.75 var(--xfb);color:var(--xm);margin:0 0 16px}
+.x-ab-txt p.x-strong{color:var(--xi);font-weight:600}
+.x-rev{background:var(--xs2);color:var(--xi);overflow:hidden}
+.x-rv{display:grid;grid-template-columns:290px 1fr;gap:56px;align-items:center}
+.x-score{display:flex;align-items:center;gap:14px;margin:4px 0 6px}
+.x-score b{font:700 66px/1 var(--xfd)}
+.x-stars{color:#f2b01e;font-size:19px;letter-spacing:3px;line-height:1}
+.x-score small{display:block;font:500 14px var(--xfb);color:var(--xm);margin-top:6px;letter-spacing:0}
+.x-arrows{display:flex;gap:10px;margin-top:28px}
+.x-arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--xi);background:transparent;color:var(--xi);font-size:18px;cursor:pointer;transition:background .2s,color .2s}
+.x-arrows button:hover{background:var(--xi);color:var(--xs2)}
+.x-view{--n:3;overflow:hidden;padding:26px 2px 8px;margin:-26px -2px -8px}
+.x-track{display:flex;gap:20px;transition:transform .8s cubic-bezier(.65,0,.25,1)}
+.x-card{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:38px 26px 24px;position:relative;display:flex;flex-direction:column;min-height:300px}
+.x-av{position:absolute;top:-22px;left:50%;transform:translateX(-50%);width:44px;height:44px;border-radius:50%;background:var(--xa);color:var(--xai);display:grid;place-items:center;font:700 18px var(--xfb);font-style:normal;border:3px solid var(--xs2)}
+.x-card h3{font:600 20px/1.25 var(--xfd);text-align:center;margin:6px 0 8px;color:var(--xi)}
+.x-card .x-st{text-align:center;color:#f2b01e;font-size:13px;letter-spacing:2px}
+.x-card time{display:block;text-align:center;font:400 13px var(--xfb);color:var(--xm);margin:2px 0 14px}
+.x-card p{font:400 15px/1.65 var(--xfb);color:var(--xm);flex:1;margin:0}
+.x-card strong{display:block;text-align:right;margin-top:18px;font:600 15px var(--xfb);color:var(--xi)}
+.x-ph{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));margin:0;position:relative;border-radius:var(--xr);overflow:hidden;background:var(--xd);aspect-ratio:4/5}
+.x-ph img{width:100%;height:100%;object-fit:cover}
+.x-ph figcaption{position:absolute;left:12px;bottom:12px;background:var(--xd);color:var(--xdi);font:500 12.5px var(--xfb);padding:6px 10px;border-radius:calc(var(--xr)/2)}
+.x-why{background:var(--xd);color:var(--xdi)}
+.x-wy{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+.x-why .x-eye{color:var(--xdm)}
+.x-wy-txt>p{font:400 16.5px/1.75 var(--xfb);color:var(--xdm);margin:0 0 22px;max-width:520px}
+.x-list{list-style:none;margin:0;padding:0;max-width:520px}
+.x-list li{padding:12px 0 12px 30px;position:relative;border-top:1px solid rgba(255,255,255,.14);font:500 15.5px var(--xfb)}
+.x-list li:before{content:"";position:absolute;left:2px;top:17px;width:11px;height:11px;background:var(--xa);transform:rotate(45deg)}
+.x-wcs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.x-wc{background:var(--xs);color:var(--xi);padding:32px 24px 28px;text-align:center;border-radius:var(--xr);border:1px solid var(--xl)}
+.x-wc svg{width:42px;height:42px;stroke:var(--xac);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;display:block;margin:0 auto 16px}
+.x-wc h3{font:600 20px/1.2 var(--xfd);margin:0 0 8px;color:var(--xi)}
+.x-wc p{font:400 14.5px/1.55 var(--xfb);color:var(--xm);margin:0}
+.x-form{background:var(--xb);color:var(--xi)}
+.x-fm{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.x-fm-side>p{font:400 16.5px/1.75 var(--xfb);color:var(--xm);margin:0 0 26px}
+.x-big{display:inline-block;font:700 30px/1.1 var(--xfd);text-decoration:none;color:var(--xi);margin-bottom:6px}
+.x-fm-side small{display:block;font:500 14px var(--xfb);color:var(--xm)}
+.x-f{background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;box-shadow:0 20px 50px rgba(0,0,0,.06)}
+.x-f label{display:flex;flex-direction:column;gap:7px;font:600 13.5px var(--xfb);color:var(--xi)}
+.x-f .x-full{grid-column:1/-1}
+.x-f input,.x-f select,.x-f textarea{font:400 15px var(--xfb);padding:13px 14px;border:1px solid var(--xl);border-radius:calc(var(--xr)/1.5);background:var(--xin);color:var(--xi);width:100%;box-sizing:border-box}
+.x-f input:focus,.x-f select:focus,.x-f textarea:focus{outline:2px solid var(--xac);outline-offset:1px}
+.x-f textarea{min-height:112px;resize:vertical}
+.x-f button{grid-column:1/-1;justify-self:start;background:var(--xa);color:var(--xai);border:0;padding:16px 28px;font:600 15.5px var(--xfb);border-radius:var(--xr);cursor:pointer;letter-spacing:.02em}
+.x-note{grid-column:1/-1;font:400 14px/1.5 var(--xfb);background:var(--xs2);color:var(--xi);padding:12px 14px;border-left:3px solid var(--xa);margin:0}
+.x-note[hidden]{display:none}
+@media (max-width:1100px){.x-view{--n:2}}
+.x-view.n1{--n:1}.x-view.n2{--n:2}.x-view.n1 .x-card{max-width:760px}.x-view.n1 .x-card p{font-size:17px}
+@media (max-width:900px){.x-ab,.x-rv,.x-wy,.x-fm{grid-template-columns:1fr;gap:40px}.x-ab-img{max-width:620px}}
+@media (max-width:640px){.x-sec{padding:66px 20px}.x-view,.x-view.n2{--n:1}.x-f{grid-template-columns:1fr;padding:22px}.x-wcs{grid-template-columns:1fr}.x-wc{padding:24px 20px;display:grid;grid-template-columns:42px 1fr;gap:4px 16px;text-align:left;align-items:start}.x-wc svg{margin:2px 0 0;grid-row:span 2;width:36px;height:36px}.x-cc{left:14px;right:14px;padding:20px 16px}.x-ab-img{padding-bottom:84px}.x-score b{font-size:54px}}
+.x-h{font-weight:800;letter-spacing:-.04em}</style>
+</head>
+<body id="top">
+<div class="preview">Concept preview: a free website design made for Balance Barbershop. Not yet the official site.</div>
+<nav><div class="nav"><a class="brand" href="#top" aria-label="Balance Barbershop home"><span class="bl-mark">Balance</span><span class="bl-sub">Barbershop</span></a>
+<div class="links"><a href="#barbers">Barbers</a><a href="#shop">Shop</a><a href="#reviews">Reviews</a><a href="#visit">Hours</a><a href="#contact">Book</a></div><a class="call" href="tel:+19512080469">Call<span class="cn"> (951) 208-0469</span></a><button class="tog" aria-expanded="false" aria-label="Open menu">Menu</button></div></nav>
+<header class="hero">
+ <div class="ph"><img src="img/p1.jpg" alt="Inside Balance Barbershop: blue marble floors and ring-light mirrors"></div>
+ <div class="card" data-r="u"><h1><span>Balance</span> Barbershop</h1>
+  <p>A very clean shop on Eucalyptus Ave where some regulars have kept the same barber for more than ten years.</p>
+  <div class="cta"><a class="btn" href="#contact">Book a cut</a><a class="btn o" href="tel:+19512080469">(951) 208-0469</a></div>
+  <div class="stats"><div><b>4.9</b>242 Google reviews</div><div><b>7 days</b>Open every day</div><div><b>Moreno Valley</b>Eucalyptus Ave</div></div></div>
+</header>
+<section class="barbers" id="barbers"><div class="wrap"><h2 data-r="u">Ask for them by name</h2>
+ <div class="g">
+  <div class="b" data-r="u"><h3>Miriam</h3><p>Regulars drive 30 minutes for her. Great with toddlers' first cuts.</p><q>Fast, precise, consistent.</q></div>
+  <div class="b" data-r="u" style="--d:60ms"><h3>Hector</h3><p>Sharp fades and precise beard work.</p><q>Every cut comes out clean.</q></div>
+  <div class="b" data-r="u" style="--d:120ms"><h3>Daniel M</h3><p>The kids' favorite.</p><q>Makes him feel like one of the guys.</q></div>
+ </div><p class="note" data-r="u">Fades, beard and mustache work, kids' cuts and the VIP treatment for longtime regulars.</p></div></section>
+<section class="shop" id="shop"><div class="wrap"><h2 data-r="u">The shop</h2>
+ <div class="g">
+  <figure class="t" data-r="s"><img src="img/p2.jpg" alt="Balance Barbershop storefront with its logo sign" loading="lazy"></figure>
+  <figure data-r="s" style="--d:60ms"><img src="img/p3.jpg" alt="Row of black barber chairs" loading="lazy"></figure>
+  <figure data-r="s" style="--d:120ms"><img src="img/p5.jpg" alt="Hot towel and razor shave" loading="lazy"></figure>
+  <figure data-r="s" style="--d:180ms"><img src="img/p4.jpg" alt="Balance Barbershop business card" loading="lazy"></figure>
+  <figure data-r="s" style="--d:240ms"><img src="img/p8.jpg" alt="Long view of the stations" loading="lazy"></figure>
+ </div></div></section>
+
+<!--x:start-->
+<section class="x-sec x-about" id="about"><div class="x-w x-ab">
+<div class="x-ab-img" data-r="l"><img src="img/p7.jpg" alt="Barber finishing a cut at Balance Barbershop" loading="lazy"><div class="x-cc"><span>Eucalyptus Ave barbers</span><b>Call for more information today</b><a href="tel:+19512080469">(951) 208-0469</a></div></div>
+<div class="x-ab-txt" data-r="r"><div class="x-eye">Serving Moreno Valley and nearby</div><h2 class="x-h">The same barber for ten years.</h2><p>Balance Barbershop sits on Eucalyptus Ave in Moreno Valley: white walls, blue marble floors and a row of ring-light mirrors.</p><p>Customers stay loyal to their barber, whether that&#x27;s Miriam, Hector or Daniel M, and families bring toddlers in for their very first cut.</p><p class="x-strong">Book a cut: (951) 208-0469.</p></div>
+</div></section>
+<section class="x-sec x-rev" id="reviews"><div class="x-w x-rv">
+<div data-r="l"><div class="x-eye">Reviews</div><h2 class="x-h">Reviews from Google</h2><div class="x-score"><b>4.9</b><div><div class="x-stars">★★★★★</div><small>242 Google reviews</small></div></div><div class="x-arrows"><button class="x-prev" aria-label="Previous review">&larr;</button><button class="x-next" aria-label="Next review">&rarr;</button></div></div>
+<div class="x-view" data-r="r"><div class="x-track"><article class="x-card"><i class="x-av">J</i><h3>“One of the best barbershop experiences”</h3><div class="x-st">★★★★★</div><time>7 months ago · Google</time><p>Hector takes his time, pays attention to detail, and makes sure every cut comes out clean and exactly how you want it. His fades are sharp, beard work is precise. The shop atmosphere is welcoming, appointments run smoothly.</p><strong>Jonathan Santillan</strong></article><article class="x-card"><i class="x-av">J</i><h3>“Worth the drive every time”</h3><div class="x-st">★★★★★</div><time>a month ago · Google</time><p>Miriam gave my son his very first haircut, and I&#x27;ve been coming back ever since! I drive 30 minutes just for her to cut my boys&#x27; hair. She&#x27;s fast, precise, consistent, and always makes my 4 year old and 2 year old feel comfortable in her chair.</p><strong>Jocelyn Vergara</strong></article><article class="x-card"><i class="x-av">K</i><h3>“Feel young again”</h3><div class="x-st">★★★★★</div><time>3 months ago · Google</time><p>Thank you, Miriam, for always being my best and only barber for over 10+ years! You always give me and your other customers the VIP treatment.</p><strong>Kevin Ho</strong></article><article class="x-card"><i class="x-av">B</i><h3>“They always impress”</h3><div class="x-st">★★★★★</div><time>6 months ago · Google</time><p>A very clean barbershop, they always impress. Little guy has his favorite barber, Daniel M always makes him feel like one of the guys.</p><strong>Brad Lancaster</strong></article><article class="x-card"><i class="x-av">G</i><h3>“A+ rated barber”</h3><div class="x-st">★★★★★</div><time>2 months ago · Google</time><p>Best barber place and highly recommend Miriam, you will not regret it, professional and stylist. I always do my mustache and hair.</p><strong>Gilberto Pichardo</strong></article></div></div>
+</div></section>
+<section class="x-sec x-why"><div class="x-w x-wy">
+<div class="x-wy-txt" data-r="l"><div class="x-eye">Why trust us</div><h2 class="x-h">Why Moreno Valley trusts Balance</h2><p>242 Google reviews average 4.9 stars, and plenty of them come from customers who have stayed with the same barber for a decade.</p><ul class="x-list"><li>4.9 stars from 242 Google reviews</li><li>Open 7 days</li><li>Fades, beard and mustache work, kids</li><li>Appointments that run smoothly</li></ul></div>
+<div class="x-wcs"><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><h3>4.9 on Google</h3><p>From 242 reviews.</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.7 3 2.4 3.5 5.2"/></svg><h3>Loyal regulars</h3><p>&quot;My best and only barber for over 10+ years.&quot;</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-4.9-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.1 12 20 12 20z"/></svg><h3>First haircuts</h3><p>Toddlers feel comfortable in the chair.</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v5M12 16v5M3 12h5M16 12h5M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/></svg><h3>Very clean</h3><p>&quot;A very clean barbershop.&quot;</p></div></div>
+</div></section>
+<section class="x-sec x-form" id="contact"><div class="x-w x-fm">
+<div class="x-fm-side" data-r="l"><div class="x-eye">Contact</div><h2 class="x-h">Connect with us today</h2><p>Ask for your barber and a time. The shop will confirm your appointment.</p><a class="x-big" href="tel:+19512080469">(951) 208-0469</a><small>Mon–Fri 9–6:30 · Sat 8:30–5 · Sun 9:30–3</small></div>
+<form class="x-f" data-r="r" novalidate>
+<label>First name<input name="first" autocomplete="given-name"></label><label>Last name<input name="last" autocomplete="family-name"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label>Email<input name="email" type="email" autocomplete="email"></label>
+<label class="x-full">What do you need?<select name="service"><option>Haircut</option><option>Fade</option><option>Beard / mustache</option><option>Kids cut</option><option>Something else</option></select></label>
+<label class="x-full">How can we help?<textarea name="msg"></textarea></label>
+<button type="submit">Send message</button>
+<p class="x-note" hidden>This is a preview. On the finished site, this form sends straight to Balance Barbershop.</p>
+</form>
+</div></section>
+<!--x:end-->
+<section class="visit" id="visit"><div class="wrap vg">
+ <div data-r="u"><h2>Visit</h2><div class="hrs"><div data-day="1"><span>Monday</span><span>9 AM – 6:30 PM</span></div><div data-day="2"><span>Tuesday</span><span>9 AM – 6:30 PM</span></div><div data-day="3"><span>Wednesday</span><span>9 AM – 6:30 PM</span></div><div data-day="4"><span>Thursday</span><span>9 AM – 6:30 PM</span></div><div data-day="5"><span>Friday</span><span>9 AM – 6:30 PM</span></div><div data-day="6"><span>Saturday</span><span>8:30 AM – 5 PM</span></div><div data-day="0"><span>Sunday</span><span>9:30 AM – 3 PM</span></div></div>
+  <a class="tel" href="tel:+19512080469">(951) 208-0469</a><p class="addr">27110 Eucalyptus Ave, Ste D, Moreno Valley, CA 92555</p>
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Balance%20Barbershop%2C%2027110%20Eucalyptus%20Ave%2C%20Moreno%20Valley%2C%20CA%2092555" target="_blank" rel="noopener">Get directions</a></div>
+ <iframe class="map" data-r="s" loading="lazy" title="Map to Balance Barbershop" src="https://maps.google.com/maps?q=Balance%20Barbershop%2C%2027110%20Eucalyptus%20Ave%2C%20Moreno%20Valley%2C%20CA%2092555&z=15&output=embed"></iframe>
+</div></section>
+<footer>Balance Barbershop · 27110 Eucalyptus Ave, Ste D, Moreno Valley, CA 92555 · <a href="tel:+19512080469">(951) 208-0469</a></footer>
+<script>
+(()=>{const n=document.querySelector('nav'),t=document.querySelector('.tog');if(t){t.addEventListener('click',()=>{const o=n.classList.toggle('open');t.setAttribute('aria-expanded',o)});n.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');t.setAttribute('aria-expanded',false)}))}
+const d=new Date().getDay();document.querySelectorAll('.hrs [data-day="'+d+'"]').forEach(e=>e.classList.add('today'));
+const R=[...document.querySelectorAll('[data-r]')];const c=()=>{const h=innerHeight;R.forEach(e=>{if(e.getBoundingClientRect().top<h*.94)e.classList.add('in')})};addEventListener('scroll',c,{passive:true});addEventListener('resize',c);addEventListener('load',c);c();setTimeout(()=>R.forEach(e=>e.classList.add('in')),4000)})();
+</script>
+<script id="x-mod">
+(()=>{const v=document.querySelector('.x-view');if(!v)return;const t=v.querySelector('.x-track'),cs=[...t.children],ar=document.querySelector('.x-arrows');let i=0,tm;
+const n=()=>parseInt(getComputedStyle(v).getPropertyValue('--n'))||1;
+const go=d=>{const max=cs.length-n();if(ar)ar.style.display=max>0?'':'none';if(max<=0){i=0;t.style.transform='';return}i=(i+d+max+1)%(max+1);t.style.transform='translateX('+(-cs[i].offsetLeft)+'px)'};
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const start=()=>{clearInterval(tm);if(!rm)tm=setInterval(()=>go(1),5200)};
+document.querySelector('.x-prev')?.addEventListener('click',()=>{go(-1);start()});
+document.querySelector('.x-next')?.addEventListener('click',()=>{go(1);start()});
+v.addEventListener('mouseenter',()=>clearInterval(tm));v.addEventListener('mouseleave',start);
+let sx=0;v.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;clearInterval(tm)},{passive:true});
+v.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(dx<0?1:-1);start()});
+addEventListener('resize',()=>go(0));go(0);start()})();
+document.querySelectorAll('.x-f').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.x-note').hidden=false;f.querySelector('button').textContent='Preview only';}));
+</script>
+</body>
+</html>

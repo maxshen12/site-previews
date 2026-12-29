@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pure Roots Wellness Center · Yucaipa</title>
+<meta name="description" content="Pure Roots Wellness Center in Uptown Yucaipa. Relaxing and therapeutic massage, plus a small wellness market.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Great+Vibes&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1e9;--ink:#1f2b47;--mut:#66708a;--acc:#1f2b47;--acc-ink:#f6f1e9;--line:#e2d8c8;--fd:"Cormorant Garamond",serif;--fb:Karla,sans-serif;--nav-bg:rgba(246,241,233,.95);--nav-ink:#1f2b47;--nav-line:#e2d8c8;--pv-bg:#1f2b47;--pv-ink:#f6f1e9;--btn-r:999px;--img-r:14px}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip;-webkit-text-size-adjust:100%}
+body{font-family:var(--fb);color:var(--ink);background:var(--bg);line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+::selection{background:var(--acc);color:var(--acc-ink)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+a{text-underline-offset:.18em}
+.preview{background:var(--pv-bg,#f3f1ec);color:var(--pv-ink,#3a3a3a);font:500 12.5px/1.4 var(--fb);text-align:center;padding:7px 14px}
+nav{position:sticky;top:0;z-index:30;background:var(--nav-bg);color:var(--nav-ink);border-bottom:1px solid var(--nav-line,transparent)}
+.nav{max-width:1200px;margin:auto;display:flex;align-items:center;gap:26px;padding:14px 24px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;line-height:1}
+.links{display:flex;gap:26px;margin-left:auto;font-size:14.5px;font-weight:500}
+.links a{text-decoration:none;opacity:.86;transition:opacity .2s ease}
+.call{text-decoration:none;white-space:nowrap;font-weight:600;font-size:14.5px;padding:10px 16px;border-radius:var(--btn-r,0);background:var(--acc);color:var(--acc-ink);transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.call:active,.btn:active{transform:scale(.97)}
+.tog{display:none;margin-left:auto;background:none;border:1px solid currentColor;color:inherit;padding:8px 13px;font:600 13px var(--fb);border-radius:var(--btn-r,0)}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:var(--btn-r,0);background:var(--acc);color:var(--acc-ink);transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+@media (hover:hover) and (pointer:fine){.links a:hover{opacity:1}.btn:hover,.call:hover{filter:brightness(1.06)}}
+.wrap{max-width:1200px;margin:auto}
+section{padding:96px 24px}
+h1,h2,h3{text-wrap:balance}
+h2{font-family:var(--fd);font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.02em;margin-bottom:34px}
+.visit{background:var(--v-bg,var(--bg));color:var(--v-ink,var(--ink))}
+.vg{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
+.hrs{margin:6px 0 28px;max-width:440px}
+.hrs div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.hrs div.today{font-weight:700}
+.tel{font-family:var(--fd);font-size:clamp(32px,3.6vw,46px);line-height:1.1;text-decoration:none;display:block;margin:4px 0 8px;letter-spacing:-.01em}
+.addr{color:var(--mut);margin-bottom:26px;max-width:42ch}
+.map{width:100%;aspect-ratio:4/3;border:0;border-radius:var(--img-r,0);filter:var(--map-f,none)}
+footer{padding:30px 24px;text-align:center;font-size:13px;color:var(--mut);border-top:1px solid var(--line);background:var(--f-bg,var(--bg))}
+[data-r]{opacity:0;transition:opacity .42s cubic-bezier(.23,1,.32,1),transform .45s cubic-bezier(.23,1,.32,1);transition-delay:var(--d,0ms)}
+[data-r=u]{transform:translateY(18px)}[data-r=l]{transform:translateX(-26px)}[data-r=r]{transform:translateX(26px)}[data-r=s]{transform:scale(.96)}
+[data-r].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){[data-r]{transform:none!important;transition:opacity .3s ease}*{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+@media (max-width:860px){
+ .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--nav-bg);padding:6px 24px 16px;border-bottom:1px solid var(--line)}
+ .links a{padding:12px 0;border-bottom:1px solid var(--line)}
+ nav.open .links{display:flex}
+ .tog{display:block}.call{padding:9px 12px;font-size:13.5px}
+ .nav{gap:12px;position:relative}
+ section{padding:72px 20px}
+ .vg{grid-template-columns:1fr;gap:36px}
+}
+@media (max-width:860px){.call{margin-left:auto}.tog{margin-left:0}}
+@media (max-width:520px){.call .cn{display:none}.call,.tog{flex-shrink:0;white-space:nowrap}}
+
+
+.pr-mark{font:400 32px/1 "Great Vibes"}
+.pr-sub{font:600 10px Karla;letter-spacing:.3em;text-transform:uppercase;color:var(--mut)}
+h2{font-weight:500;letter-spacing:-.01em;font-size:clamp(36px,4.4vw,58px)}
+h2 em{color:#b8452f}
+.hero{max-width:1200px;margin:auto;padding:64px 24px 96px;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.hero .k{font-size:13px;letter-spacing:.26em;text-transform:uppercase;color:var(--mut);margin-bottom:18px}
+.hero h1{font:500 clamp(46px,5.6vw,80px)/1.02 "Cormorant Garamond";letter-spacing:-.015em}
+.hero h1 em{color:#b8452f}
+.hero p{color:#4a5470;font-size:18px;max-width:40ch;margin:24px 0 32px}
+.stack{position:relative;padding:0 0 70px 50px}
+.stack .a{border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(31,43,71,.4)}
+.stack .a img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.stack .b{position:absolute;left:0;bottom:0;width:46%;border-radius:12px;overflow:hidden;border:6px solid #f6f1e9;box-shadow:0 18px 40px -20px rgba(31,43,71,.45)}
+.stack .b img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.massage{background:#fffaf2}
+.massage .g{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.massage .it{padding-top:22px;border-top:1px solid var(--line)}
+.massage h3{font:600 28px/1.1 "Cormorant Garamond";margin-bottom:10px}
+.massage p{color:var(--mut)}
+.massage q{display:block;font:italic 500 19px/1.4 "Cormorant Garamond";color:var(--ink);margin-top:12px}
+.market .g{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:center}
+.market .ims{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.market .ims img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+.market .ims img:last-child{margin-top:44px}
+.market p{color:#4a5470;font-size:17.5px;max-width:44ch;margin-bottom:16px}
+@media (max-width:860px){.hero{grid-template-columns:1fr;padding:40px 20px 64px;gap:40px}.stack{padding:0 0 56px 26px}.massage .g{grid-template-columns:1fr}.market .g{grid-template-columns:1fr;gap:32px}}
+
+</style>
+<style id="x-mod">:root{--xb:#f6f1e9;--xs:#fffaf2;--xs2:#fffaf2;--xi:#1f2b47;--xm:#66708a;--xa:#1f2b47;--xai:#f6f1e9;--xac:#e9a08f;--xd:#1f2b47;--xdi:#f6f1e9;--xdm:#b7bfd3;--xl:#e2d8c8;--xfd:"Cormorant Garamond",serif;--xfb:Karla,sans-serif;--xr:14px;--xin:#fffdf8}
+html,body{overflow-x:clip}
+.x-sec{padding:92px 24px}
+.x-w{max-width:1180px;margin:auto}
+.x-eye{font:600 12.5px/1.3 var(--xfb);letter-spacing:.14em;text-transform:uppercase;color:var(--xm);margin-bottom:12px}
+.x-h{font-family:var(--xfd);font-size:clamp(30px,3.7vw,48px);line-height:1.06;margin:0 0 22px;letter-spacing:-.01em;color:inherit}
+.x-about{background:var(--xb);color:var(--xi)}
+.x-ab{display:grid;grid-template-columns:1fr 1.05fr;gap:72px;align-items:center}
+.x-ab-img{position:relative;padding-bottom:78px}
+.x-ab-img img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--xr)}
+.x-cc{position:absolute;left:32px;right:32px;bottom:0;background:var(--xs);color:var(--xi);padding:26px 28px 24px;text-align:center;box-shadow:0 22px 48px rgba(0,0,0,.18);border-radius:var(--xr);border:1px solid var(--xl)}
+.x-cc span{display:block;font:500 13px var(--xfb);letter-spacing:.1em;text-transform:uppercase;color:var(--xm)}
+.x-cc b{display:block;font:500 21px/1.25 var(--xfd);margin:6px 0 8px}
+.x-cc a{font:700 clamp(26px,2.6vw,34px)/1.1 var(--xfd);color:var(--xac);text-decoration:none;letter-spacing:-.01em}
+.x-ab-txt p{font:400 17px/1.75 var(--xfb);color:var(--xm);margin:0 0 16px}
+.x-ab-txt p.x-strong{color:var(--xi);font-weight:600}
+.x-rev{background:var(--xs2);color:var(--xi);overflow:hidden}
+.x-rv{display:grid;grid-template-columns:290px 1fr;gap:56px;align-items:center}
+.x-score{display:flex;align-items:center;gap:14px;margin:4px 0 6px}
+.x-score b{font:700 66px/1 var(--xfd)}
+.x-stars{color:#f2b01e;font-size:19px;letter-spacing:3px;line-height:1}
+.x-score small{display:block;font:500 14px var(--xfb);color:var(--xm);margin-top:6px;letter-spacing:0}
+.x-arrows{display:flex;gap:10px;margin-top:28px}
+.x-arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--xi);background:transparent;color:var(--xi);font-size:18px;cursor:pointer;transition:background .2s,color .2s}
+.x-arrows button:hover{background:var(--xi);color:var(--xs2)}
+.x-view{--n:3;overflow:hidden;padding:26px 2px 8px;margin:-26px -2px -8px}
+.x-track{display:flex;gap:20px;transition:transform .8s cubic-bezier(.65,0,.25,1)}
+.x-card{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:38px 26px 24px;position:relative;display:flex;flex-direction:column;min-height:300px}
+.x-av{position:absolute;top:-22px;left:50%;transform:translateX(-50%);width:44px;height:44px;border-radius:50%;background:var(--xa);color:var(--xai);display:grid;place-items:center;font:700 18px var(--xfb);font-style:normal;border:3px solid var(--xs2)}
+.x-card h3{font:600 20px/1.25 var(--xfd);text-align:center;margin:6px 0 8px;color:var(--xi)}
+.x-card .x-st{text-align:center;color:#f2b01e;font-size:13px;letter-spacing:2px}
+.x-card time{display:block;text-align:center;font:400 13px var(--xfb);color:var(--xm);margin:2px 0 14px}
+.x-card p{font:400 15px/1.65 var(--xfb);color:var(--xm);flex:1;margin:0}
+.x-card strong{display:block;text-align:right;margin-top:18px;font:600 15px var(--xfb);color:var(--xi)}
+.x-ph{flex:0 0 calc((100% - (var(--n) - 1)*20px)/var(--n));margin:0;position:relative;border-radius:var(--xr);overflow:hidden;background:var(--xd);aspect-ratio:4/5}
+.x-ph img{width:100%;height:100%;object-fit:cover}
+.x-ph figcaption{position:absolute;left:12px;bottom:12px;background:var(--xd);color:var(--xdi);font:500 12.5px var(--xfb);padding:6px 10px;border-radius:calc(var(--xr)/2)}
+.x-why{background:var(--xd);color:var(--xdi)}
+.x-wy{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+.x-why .x-eye{color:var(--xdm)}
+.x-wy-txt>p{font:400 16.5px/1.75 var(--xfb);color:var(--xdm);margin:0 0 22px;max-width:520px}
+.x-list{list-style:none;margin:0;padding:0;max-width:520px}
+.x-list li{padding:12px 0 12px 30px;position:relative;border-top:1px solid rgba(255,255,255,.14);font:500 15.5px var(--xfb)}
+.x-list li:before{content:"";position:absolute;left:2px;top:17px;width:11px;height:11px;background:var(--xa);transform:rotate(45deg)}
+.x-wcs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.x-wc{background:var(--xs);color:var(--xi);padding:32px 24px 28px;text-align:center;border-radius:var(--xr);border:1px solid var(--xl)}
+.x-wc svg{width:42px;height:42px;stroke:var(--xac);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;display:block;margin:0 auto 16px}
+.x-wc h3{font:600 20px/1.2 var(--xfd);margin:0 0 8px;color:var(--xi)}
+.x-wc p{font:400 14.5px/1.55 var(--xfb);color:var(--xm);margin:0}
+.x-form{background:var(--xb);color:var(--xi)}
+.x-fm{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.x-fm-side>p{font:400 16.5px/1.75 var(--xfb);color:var(--xm);margin:0 0 26px}
+.x-big{display:inline-block;font:700 30px/1.1 var(--xfd);text-decoration:none;color:var(--xi);margin-bottom:6px}
+.x-fm-side small{display:block;font:500 14px var(--xfb);color:var(--xm)}
+.x-f{background:var(--xs);border:1px solid var(--xl);border-radius:var(--xr);padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;box-shadow:0 20px 50px rgba(0,0,0,.06)}
+.x-f label{display:flex;flex-direction:column;gap:7px;font:600 13.5px var(--xfb);color:var(--xi)}
+.x-f .x-full{grid-column:1/-1}
+.x-f input,.x-f select,.x-f textarea{font:400 15px var(--xfb);padding:13px 14px;border:1px solid var(--xl);border-radius:calc(var(--xr)/1.5);background:var(--xin);color:var(--xi);width:100%;box-sizing:border-box}
+.x-f input:focus,.x-f select:focus,.x-f textarea:focus{outline:2px solid var(--xac);outline-offset:1px}
+.x-f textarea{min-height:112px;resize:vertical}
+.x-f button{grid-column:1/-1;justify-self:start;background:var(--xa);color:var(--xai);border:0;padding:16px 28px;font:600 15.5px var(--xfb);border-radius:var(--xr);cursor:pointer;letter-spacing:.02em}
+.x-note{grid-column:1/-1;font:400 14px/1.5 var(--xfb);background:var(--xs2);color:var(--xi);padding:12px 14px;border-left:3px solid var(--xa);margin:0}
+.x-note[hidden]{display:none}
+@media (max-width:1100px){.x-view{--n:2}}
+.x-view.n1{--n:1}.x-view.n2{--n:2}.x-view.n1 .x-card{max-width:760px}.x-view.n1 .x-card p{font-size:17px}
+@media (max-width:900px){.x-ab,.x-rv,.x-wy,.x-fm{grid-template-columns:1fr;gap:40px}.x-ab-img{max-width:620px}}
+@media (max-width:640px){.x-sec{padding:66px 20px}.x-view,.x-view.n2{--n:1}.x-f{grid-template-columns:1fr;padding:22px}.x-wcs{grid-template-columns:1fr}.x-wc{padding:24px 20px;display:grid;grid-template-columns:42px 1fr;gap:4px 16px;text-align:left;align-items:start}.x-wc svg{margin:2px 0 0;grid-row:span 2;width:36px;height:36px}.x-cc{left:14px;right:14px;padding:20px 16px}.x-ab-img{padding-bottom:84px}.x-score b{font-size:54px}}
+.x-h{font-weight:500}</style>
+</head>
+<body id="top">
+<div class="preview">Concept preview: a free website design made for Pure Roots Wellness Center. Not yet the official site.</div>
+<nav><div class="nav"><a class="brand" href="#top" aria-label="Pure Roots Wellness Center home"><span class="pr-mark">Pure Roots</span><span class="pr-sub">Wellness Center</span></a>
+<div class="links"><a href="#massage">Massage</a><a href="#market">Market</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a><a href="#contact">Book</a></div><a class="call" href="tel:+19518429696">Book<span class="cn"> (951) 842-9696</span></a><button class="tog" aria-expanded="false" aria-label="Open menu">Menu</button></div></nav>
+<header class="hero">
+ <div><div class="k" data-r="u">Uptown Yucaipa</div><h1 data-r="u" style="--d:60ms">Massage that's <em>relaxing</em> and actually helps.</h1>
+  <p data-r="u" style="--d:120ms">Sara and Lisa listen to what your body needs, adjust the pressure, and send you home with tips for between visits.</p>
+  <a class="btn" data-r="u" style="--d:180ms" href="#contact">Request a massage</a></div>
+ <div class="stack" data-r="s"><div class="a"><img src="img/p1.jpg" alt="Pure Roots Wellness Center sign over the storefront"></div><div class="b"><img src="img/p3.jpg" alt="Front room with a tree-of-life mirror and display case"></div></div>
+</header>
+<section class="massage" id="massage"><div class="wrap"><h2 data-r="u">Massage</h2>
+ <div class="g">
+  <div class="it" data-r="u"><h3>Relaxing massage</h3><p>A calm room, a spotless table and time to unwind.</p><q>Every massage is relaxing, therapeutic, and tailored.</q></div>
+  <div class="it" data-r="u" style="--d:70ms"><h3>Therapeutic work</h3><p>For backs that went out and shoulders that won't let go.</p><q>He couldn't stand upright… after, he was back to normal.</q></div>
+  <div class="it" data-r="u" style="--d:140ms"><h3>Care after</h3><p>Advice on shoes, sitting and standing, and stretches to do at home.</p><q>Gave me tips of things I can do at home.</q></div>
+ </div></div></section>
+<section class="market" id="market"><div class="wrap g">
+ <div class="ims"><img data-r="u" src="img/p5.jpg" alt="Wellness market shelf with lotions and bath products" loading="lazy"><img data-r="u" style="--d:80ms" src="img/p4.jpg" alt="Front room with rugs and gift shelves" loading="lazy"></div>
+ <div data-r="u"><h2>The <em>market</em></h2><p>Up front there's a small market of lotions, oils, bath soaks and gifts, so you can take a little of the calm home.</p><p>Find it on Yucaipa Blvd in Uptown Yucaipa.</p></div>
+</div></section>
+
+<!--x:start-->
+<section class="x-sec x-about" id="about"><div class="x-w x-ab">
+<div class="x-ab-img" data-r="l"><img src="img/p2.jpg" alt="Namaste letters over the Pure Roots sign inside the center" loading="lazy"><div class="x-cc"><span>Uptown Yucaipa massage</span><b>Call for more information today</b><a href="tel:+19518429696">(951) 842-9696</a></div></div>
+<div class="x-ab-txt" data-r="r"><div class="x-eye">Serving Yucaipa and nearby</div><h2 class="x-h">A calm room in Uptown Yucaipa.</h2><p>Pure Roots Wellness Center is a small massage and wellness studio on Yucaipa Blvd, with a little market of lotions, oils and gifts up front.</p><p>Clients book Sara and Lisa for both relaxing and therapeutic massage, and say they&#x27;ll squeeze you in when your back gives out.</p><p class="x-strong">Book a massage: (951) 842-9696.</p></div>
+</div></section>
+<section class="x-sec x-rev" id="reviews"><div class="x-w x-rv">
+<div data-r="l"><div class="x-eye">Reviews</div><h2 class="x-h">Reviews from Google</h2><div class="x-score"><b>5.0</b><div><div class="x-stars">★★★★★</div><small>7 Google reviews</small></div></div><div class="x-arrows"><button class="x-prev" aria-label="Previous review">&larr;</button><button class="x-next" aria-label="Next review">&rarr;</button></div></div>
+<div class="x-view" data-r="r"><div class="x-track"><article class="x-card"><i class="x-av">S</i><h3>“The best massage therapist I&#x27;ve ever been to”</h3><div class="x-st">★★★★★</div><time>5 months ago · Google</time><p>Sara is incredibly skilled, professional, and truly cares about her clients. Every massage is relaxing, therapeutic, and tailored to exactly what my body needs. The treatment room is always spotless, peaceful, and inviting.</p><strong>Stephen Moore</strong></article><article class="x-card"><i class="x-av">S</i><h3>“Back to normal”</h3><div class="x-st">★★★★★</div><time>a year ago · Google</time><p>They were very friendly, professional, and were able to squeeze my husband into their booked schedule. When he left the house he couldn&#x27;t stand upright. After his massage, he was back to normal and feeling so comfortable and relaxed.</p><strong>S Ramirez</strong></article><article class="x-card"><i class="x-av">R</i><h3>“The most relaxing massage”</h3><div class="x-st">★★★★★</div><time>2 years ago · Google</time><p>Lisa gave the most relaxing massage and patiently sat with me after to ask about shoes I wear to work and gave me tips of things I can do at home. She listened when I needed more or less pressure.</p><strong>R L (Faithfor3)</strong></article><article class="x-card"><i class="x-av">S</i><h3>“Charm and wonderful service”</h3><div class="x-st">★★★★★</div><time>4 years ago · Google</time><p>Talk about a cute location. Uptown Yucaipa, charm and wonderful service. See Sara if you need a relaxing/therapeutic massage.</p><strong>Sarah Michelle</strong></article></div></div>
+</div></section>
+<section class="x-sec x-why"><div class="x-w x-wy">
+<div class="x-wy-txt" data-r="l"><div class="x-eye">Why trust us</div><h2 class="x-h">Why Yucaipa books Pure Roots</h2><p>Every Google review is five stars. Clients describe a spotless, peaceful room and therapists who listen.</p><ul class="x-list"><li>5.0 stars on Google</li><li>Relaxing and therapeutic massage</li><li>Therapists Sara and Lisa</li><li>Uptown Yucaipa, on Yucaipa Blvd</li></ul></div>
+<div class="x-wcs"><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-4.9-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.1 12 20 12 20z"/></svg><h3>They listen</h3><p>&quot;Listened when I needed more or less pressure.&quot;</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v5M12 16v5M3 12h5M16 12h5M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/></svg><h3>Spotless</h3><p>&quot;Always spotless, peaceful, and inviting.&quot;</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="1.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><h3>Squeezed in</h3><p>Booked schedule? They made room for a back emergency.</p></div><div class="x-wc" data-r="u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15"/><path d="M5 19l7-7"/></svg><h3>Care at home</h3><p>Tips to keep you feeling better between visits.</p></div></div>
+</div></section>
+<section class="x-sec x-form" id="contact"><div class="x-w x-fm">
+<div class="x-fm-side" data-r="l"><div class="x-eye">Contact</div><h2 class="x-h">Connect with us today</h2><p>Tell them what&#x27;s bothering you and the day that works. They&#x27;ll call to confirm.</p><a class="x-big" href="tel:+19518429696">(951) 842-9696</a><small>By appointment</small></div>
+<form class="x-f" data-r="r" novalidate>
+<label>First name<input name="first" autocomplete="given-name"></label><label>Last name<input name="last" autocomplete="family-name"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label>Email<input name="email" type="email" autocomplete="email"></label>
+<label class="x-full">What do you need?<select name="service"><option>Relaxing massage</option><option>Therapeutic massage</option><option>Not sure yet</option><option>Something else</option></select></label>
+<label class="x-full">How can we help?<textarea name="msg"></textarea></label>
+<button type="submit">Send message</button>
+<p class="x-note" hidden>This is a preview. On the finished site, this form sends straight to Pure Roots Wellness Center.</p>
+</form>
+</div></section>
+<!--x:end-->
+<section class="visit" id="visit"><div class="wrap vg">
+ <div data-r="u"><h2>Visit Uptown Yucaipa</h2><p class="addr">By appointment. Call or send a request to book a time.</p>
+  <a class="tel" href="tel:+19518429696">(951) 842-9696</a><p class="addr">34974 Yucaipa Blvd, Yucaipa, CA 92399</p>
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Pure%20Roots%20Wellness%20Center%2C%2034974%20Yucaipa%20Blvd%2C%20Yucaipa%2C%20CA%2092399" target="_blank" rel="noopener">Get directions</a></div>
+ <iframe class="map" data-r="s" loading="lazy" title="Map to Pure Roots Wellness Center" src="https://maps.google.com/maps?q=Pure%20Roots%20Wellness%20Center%2C%2034974%20Yucaipa%20Blvd%2C%20Yucaipa%2C%20CA%2092399&z=15&output=embed"></iframe>
+</div></section>
+<footer>Pure Roots Wellness Center · 34974 Yucaipa Blvd, Yucaipa, CA 92399 · <a href="tel:+19518429696">(951) 842-9696</a></footer>
+<script>
+(()=>{const n=document.querySelector('nav'),t=document.querySelector('.tog');if(t){t.addEventListener('click',()=>{const o=n.classList.toggle('open');t.setAttribute('aria-expanded',o)});n.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');t.setAttribute('aria-expanded',false)}))}
+const d=new Date().getDay();document.querySelectorAll('.hrs [data-day="'+d+'"]').forEach(e=>e.classList.add('today'));
+const R=[...document.querySelectorAll('[data-r]')];const c=()=>{const h=innerHeight;R.forEach(e=>{if(e.getBoundingClientRect().top<h*.94)e.classList.add('in')})};addEventListener('scroll',c,{passive:true});addEventListener('resize',c);addEventListener('load',c);c();setTimeout(()=>R.forEach(e=>e.classList.add('in')),4000)})();
+</script>
+<script id="x-mod">
+(()=>{const v=document.querySelector('.x-view');if(!v)return;const t=v.querySelector('.x-track'),cs=[...t.children],ar=document.querySelector('.x-arrows');let i=0,tm;
+const n=()=>parseInt(getComputedStyle(v).getPropertyValue('--n'))||1;
+const go=d=>{const max=cs.length-n();if(ar)ar.style.display=max>0?'':'none';if(max<=0){i=0;t.style.transform='';return}i=(i+d+max+1)%(max+1);t.style.transform='translateX('+(-cs[i].offsetLeft)+'px)'};
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const start=()=>{clearInterval(tm);if(!rm)tm=setInterval(()=>go(1),5200)};
+document.querySelector('.x-prev')?.addEventListener('click',()=>{go(-1);start()});
+document.querySelector('.x-next')?.addEventListener('click',()=>{go(1);start()});
+v.addEventListener('mouseenter',()=>clearInterval(tm));v.addEventListener('mouseleave',start);
+let sx=0;v.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;clearInterval(tm)},{passive:true});
+v.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(dx<0?1:-1);start()});
+addEventListener('resize',()=>go(0));go(0);start()})();
+document.querySelectorAll('.x-f').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.x-note').hidden=false;f.querySelector('button').textContent='Preview only';}));
+</script>
+</body>
+</html>
