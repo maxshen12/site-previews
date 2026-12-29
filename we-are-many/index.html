@@ -6,9 +6,9 @@
 <title>We Are Many Tattoo · Moreno Valley</title>
 <meta name="description" content="We Are Many Tattoo on Day St, Moreno Valley. Tattoos, lettering and piercing. Walk-ins welcome, open 7 days.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a0a0a;--ink:#f1efea;--mut:#9b978f;--acc:#d01f2f;--acc-ink:#fff;--line:#262626;--fd:"Instrument Serif",serif;--fb:"Inter Tight",sans-serif;--nav-bg:rgba(10,10,10,.94);--nav-ink:#f1efea;--nav-line:#262626;--pv-bg:#f1efea;--pv-ink:#111;--map-f:grayscale(1) invert(.92) contrast(.9)}
+:root{--bg:#0b0b0b;--ink:#f1efea;--mut:#a29e96;--acc:#d01f2f;--acc-ink:#fff;--line:#262626;--fd:"DM Serif Display",serif;--fb:Inter,sans-serif;--nav-bg:rgba(11,11,11,.94);--nav-ink:#f1efea;--nav-line:#262626;--pv-bg:#f1efea;--pv-ink:#111;--btn-r:4px;--img-r:6px;--map-f:grayscale(1) invert(.92) contrast(.9)}
 
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:clip;-webkit-text-size-adjust:100%}
@@ -59,40 +59,33 @@ footer{padding:30px 24px;text-align:center;font-size:13px;color:var(--mut);borde
 @media (max-width:520px){.call .cn{display:none}.call,.tog{flex-shrink:0;white-space:nowrap}}
 
 
-.wm-mark{font:400 26px/1 "Instrument Serif";letter-spacing:-.01em}.wm-mark i{color:var(--acc)}
-h2{font-weight:400;font-size:clamp(40px,5vw,68px);letter-spacing:-.025em}
+.wm-mark{font:400 24px/1 "DM Serif Display"}.wm-mark i{color:var(--acc)}
+h2{font-weight:400;font-size:clamp(36px,4.2vw,54px);letter-spacing:-.01em}
 h2 i{color:var(--acc)}
-.hero{position:relative;min-height:clamp(540px,calc(100vh - 140px),720px);display:grid;grid-template-columns:1fr 1fr}
-.hero .t{padding:60px 48px 60px max(24px,calc((100vw - 1200px)/2 + 24px));display:flex;flex-direction:column;justify-content:center;background:#0a0a0a;position:relative;z-index:2}
-.hero h1{font:400 clamp(64px,8.6vw,132px)/.86 "Instrument Serif";letter-spacing:-.035em}
-.hero h1 i{display:block;color:var(--acc);padding-left:.5em}
-.hero p{color:#c9c5bd;font-size:18px;max-width:38ch;margin:28px 0 32px}
+.hero{max-width:1200px;margin:auto;padding:56px 24px 72px;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.hero h1{font:400 clamp(56px,6.6vw,92px)/1 "DM Serif Display";letter-spacing:-.015em}
+.hero h1 i{color:var(--acc)}
+.hero p{color:#cfcbc3;font-size:19px;max-width:40ch;margin:22px 0 30px}
 .hero .cta{display:flex;gap:10px;flex-wrap:wrap}
-.hero .wall{position:relative;overflow:hidden}
-.hero .wall img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1);transform:scale(1.08);animation:drift 1.2s cubic-bezier(.23,1,.32,1) forwards}
-@keyframes drift{to{transform:none}}
-.hero .wall figcaption{position:absolute;right:16px;bottom:14px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#ddd;background:rgba(0,0,0,.6);padding:6px 10px}
-.facts{display:flex;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.facts div{flex:1 1 220px;padding:20px 24px;font-size:15px;color:#c9c5bd}.facts div+div{border-left:1px solid var(--line)}
-.facts b{color:var(--ink);display:block;font-size:16px}
-.work .g{columns:3 280px;column-gap:14px}
-.work figure{break-inside:avoid;margin-bottom:14px;overflow:hidden;position:relative}
-.work img{width:100%;transition:transform .5s cubic-bezier(.23,1,.32,1)}
-.work figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.75));font-size:13px;letter-spacing:.06em;opacity:0;transition:opacity .25s ease}
-@media (hover:hover) and (pointer:fine){.work figure:hover img{transform:scale(1.03)}.work figure:hover figcaption{opacity:1}}
-@media (hover:none){.work figcaption{opacity:1}}
-.artists{background:#f1efea;color:#111}
-.artists h2{color:#111}
-.artists .g{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #111}
-.artists .a{padding:26px 26px 30px 0;border-bottom:1px solid #cfcbc2}
-.artists .a:nth-child(3n+2),.artists .a:nth-child(3n){padding-left:26px;border-left:1px solid #cfcbc2}
-.artists h3{font:400 34px/1 "Instrument Serif";margin-bottom:8px}
-.artists p{color:#55524c;font-size:15.5px}
-.artists .note{margin-top:24px;color:#55524c}
-@media (max-width:860px){.hero{grid-template-columns:1fr}.hero .t{padding:44px 20px 48px}.hero .wall{height:280px;order:-1}.facts div+div{border-left:0;border-top:1px solid var(--line)}.artists .g{grid-template-columns:1fr}.artists .a,.artists .a:nth-child(3n+2),.artists .a:nth-child(3n){padding:22px 0;border-left:0}}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:30px}
+.chips span{font-size:13.5px;border:1px solid var(--line);padding:7px 12px;border-radius:999px;color:#cfcbc3}
+.hero .wall{border-radius:8px;overflow:hidden}
+.hero .wall img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+.work .g{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.work figure{border-radius:6px;overflow:hidden;position:relative}
+.work img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .5s cubic-bezier(.23,1,.32,1)}
+.work figcaption{margin-top:10px;font-size:14px;color:var(--mut)}
+.work figure{overflow:visible}.work figure>img{border-radius:6px}
+@media (hover:hover) and (pointer:fine){.work figure:hover img{transform:scale(1.02)}}
+.artists{background:#121212}
+.artists .g{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.artists .a{background:#181818;border:1px solid var(--line);border-radius:8px;padding:24px 24px 26px}
+.artists h3{font:400 28px/1.1 "DM Serif Display";margin-bottom:8px}
+.artists p{color:#b6b2aa;font-size:16px}
+@media (max-width:860px){.hero{grid-template-columns:1fr;padding:36px 20px 56px;gap:32px}.hero .wall{order:-1}.hero .wall img{aspect-ratio:4/3}.work .g{grid-template-columns:1fr 1fr}.artists .g{grid-template-columns:1fr}}
 
 </style>
-<style id="x-mod">:root{--xb:#0a0a0a;--xs:#141414;--xs2:#141414;--xi:#f1efea;--xm:#9b978f;--xa:#d01f2f;--xai:#fff;--xac:#d01f2f;--xd:#f1efea;--xdi:#111;--xdm:#55524c;--xl:#262626;--xfd:"Instrument Serif",serif;--xfb:"Inter Tight",sans-serif;--xr:0px;--xin:#111}
+<style id="x-mod">:root{--xb:#0a0a0a;--xs:#141414;--xs2:#141414;--xi:#f1efea;--xm:#9b978f;--xa:#d01f2f;--xai:#fff;--xac:#d01f2f;--xd:#f1efea;--xdi:#111;--xdm:#55524c;--xl:#262626;--xfd:"DM Serif Display",serif;--xfb:Inter,sans-serif;--xr:0px;--xin:#111}
 html,body{overflow-x:clip}
 .x-sec{padding:92px 24px}
 .x-w{max-width:1180px;margin:auto}
@@ -166,20 +159,20 @@ html,body{overflow-x:clip}
 <nav><div class="nav"><a class="brand" href="#top" aria-label="We Are Many Tattoo home"><span class="wm-mark">We Are <i>Many</i></span></a>
 <div class="links"><a href="#work">Work</a><a href="#artists">Artists</a><a href="#reviews">Reviews</a><a href="#visit">Hours</a><a href="#contact">Book</a></div><a class="call" href="tel:+19513768274">Call<span class="cn"> (951) 376-8274</span></a><button class="tog" aria-expanded="false" aria-label="Open menu">Menu</button></div></nav>
 <header class="hero">
- <div class="t"><h1 data-r="u">We Are <i>Many</i></h1>
-  <p data-r="u" style="--d:100ms">Tattoos, lettering and piercing on Day St. Walk in or bring your idea, and work it out with the artist before the first line.</p>
-  <div class="cta" data-r="u" style="--d:160ms"><a class="btn" href="#contact">Book a consult</a><a class="btn o" href="tel:+19513768274">(951) 376-8274</a></div></div>
- <figure class="wall"><img src="img/p1.jpg" alt="Black and white calligraphy mural inside the shop"><figcaption>The shop wall</figcaption></figure>
+ <div><h1 data-r="u">We Are <i>Many</i></h1>
+  <p data-r="u" style="--d:100ms">Tattoos, lettering and piercing on Day St in Moreno Valley. Walk in or bring your idea, and work it out with the artist before the first line.</p>
+  <div class="cta" data-r="u" style="--d:160ms"><a class="btn" href="#contact">Book a consult</a><a class="btn o" href="tel:+19513768274">(951) 376-8274</a></div>
+  <div class="chips" data-r="u" style="--d:220ms"><span>Walk-ins welcome</span><span>Open 7 days</span><span>4.5 ★ from 150 reviews</span></div></div>
+ <figure class="wall" data-r="s"><img src="img/p1.jpg" alt="Black and white calligraphy mural inside the shop"></figure>
 </header>
-<div class="facts"><div data-r="u"><b>Walk-ins welcome</b>Greeted at the door, no appointment needed.</div><div data-r="u" style="--d:60ms"><b>Open 7 days</b>11 AM to 9 PM, Sundays to 7.</div><div data-r="u" style="--d:120ms"><b>4.5 on Google</b>From 150 reviews.</div></div>
 <section class="work" id="work"><div class="wrap"><h2 data-r="u">The <i>work</i></h2>
  <div class="g">
   <figure data-r="u"><img src="img/p5.jpg" alt="Black and grey Jesus portrait sleeve" loading="lazy"><figcaption>Black &amp; grey portrait</figcaption></figure>
-  <figure data-r="u"><img src="img/p2.jpg" alt="Color rose tattoo with a name banner" loading="lazy"><figcaption>Roses &amp; lettering</figcaption></figure>
+  <figure data-r="u" style="--d:60ms"><img src="img/p6.jpg" alt="Lion forearm tattoo" loading="lazy"><figcaption>Realism</figcaption></figure>
+  <figure data-r="u" style="--d:120ms"><img src="img/p2.jpg" alt="Color rose tattoo with a name banner" loading="lazy"><figcaption>Roses &amp; lettering</figcaption></figure>
   <figure data-r="u"><img src="img/p3.jpg" alt="Black and grey Virgin Mary forearm piece" loading="lazy"><figcaption>Fine black &amp; grey</figcaption></figure>
-  <figure data-r="u"><img src="img/p6.jpg" alt="Lion forearm tattoo" loading="lazy"><figcaption>Realism</figcaption></figure>
-  <figure data-r="u"><img src="img/p4.jpg" alt="Friday the 13th flash sheet" loading="lazy"><figcaption>Friday the 13th flash</figcaption></figure>
-  <figure data-r="u"><img src="img/p7.jpg" alt="Leg sleeve in progress in front of the mural" loading="lazy"><figcaption>Sleeves</figcaption></figure>
+  <figure data-r="u" style="--d:60ms"><img src="img/p7.jpg" alt="Leg sleeve in progress in front of the mural" loading="lazy"><figcaption>Sleeves</figcaption></figure>
+  <figure data-r="u" style="--d:120ms"><img src="img/p4.jpg" alt="Friday the 13th flash sheet" loading="lazy"><figcaption>Friday the 13th flash</figcaption></figure>
  </div></div></section>
 <section class="artists" id="artists"><div class="wrap"><h2 data-r="u">Artists</h2>
  <div class="g">
